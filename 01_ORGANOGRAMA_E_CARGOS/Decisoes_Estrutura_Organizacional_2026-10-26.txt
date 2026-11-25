@@ -1,0 +1,42 @@
+PROJETO 2027 — MARCOS OTERO IMÓVEIS
+REGISTRO DE DECISÕES: ESTRUTURA ORGANIZACIONAL
+Data do registro: 26/10/2026
+Status: decisões informadas pelo usuário; devem orientar as próximas versões do organograma e da matriz de responsabilidades.
+
+1. HIERARQUIA DEFINIDA
+A Supervisão de Locação, a Supervisão Financeiro/RH e a Supervisão Comercial de Locação ficam subordinadas à Gerência Administrativo-Financeira.
+
+2. ESCOPO DA SUPERVISÃO FINANCEIRO/RH
+A Supervisão Financeiro/RH abrangerá ambos os grupos de atividades financeiras:
+- Financeiro da empresa: contas a pagar, fluxo de caixa, despesas, orçamento e controles financeiros.
+- Financeiro operacional da locação: conferências, valores de proprietários, repasses e rotinas financeiras relacionadas à operação da locação.
+
+Também coordenará as rotinas de Recursos Humanos, incluindo ponto, férias, admissões, desligamentos, treinamentos e avaliações de desempenho, com apoio contábil quando necessário.
+
+3. SETOR DE CONTAS
+O Setor de Contas fica subordinado à Supervisão de Locação.
+
+4. ORGANIZAÇÃO DE TRABALHO
+- Essas definições são premissas de trabalho para a elaboração do organograma, descrições de cargos, matriz de responsabilidades e documentação alinhada à ISO 9001 e à Gestão da Qualidade Total (GQT).
+- Não presumir que a Supervisão Comercial de Locação também se subordina à Gerência Comercial; a definição atual do usuário é subordinação à Gerência Administrativo-Financeira.
+- A relação funcional entre Gerência Comercial e Supervisão Comercial de Locação ainda precisa ser esclarecida.
+- Não registrar nomes individuais nas responsabilidades dos POPs; identificar responsáveis pelo setor/cargo.
+- Supervisão de Locação tem como áreas-base já discutidas: Cobrança, Contas, Encerramento, Manutenção, Contratos e Recepção.
+- A Supervisão Comercial de Locação está prevista/pendente de contratação, conforme contexto anterior do projeto.
+
+5. PRÓXIMAS QUESTÕES PARA DEFINIR
+A. Gerência Comercial: permanece como cargo separado? Quais processos e equipes ficam sob sua responsabilidade se a Supervisão Comercial de Locação reporta à Gerência Administrativo-Financeira?
+B. Supervisão Comercial de Locação: reporta hierarquicamente à Gerência Administrativo-Financeira e funcionalmente à Gerência Comercial, ou não haverá reporte funcional? Definir autoridade sobre metas, CRM Loft, distribuição de leads, corretores e conversão.
+C. Limites de decisão: quais decisões podem ser tomadas pelas três supervisões sem aprovação da Gerência Administrativo-Financeira? Definir limites para despesas, contratação de serviços, acordos com clientes e exceções operacionais.
+D. Responsabilidade por processos: para cada processo, identificar responsável, aprovador, consultados, informados, substituto e evidência de conclusão.
+E. Financeiro operacional da locação: definir a divisão entre Supervisão Financeiro/RH e Supervisão de Locação, mantendo o Setor de Contas subordinado à Supervisão de Locação; distinguir execução operacional, conferência, aprovação e controle financeiro.
+F. RH: confirmar se a Supervisão Financeiro/RH terá autoridade direta sobre todos os colaboradores em assuntos de ponto, férias, admissões, desligamentos, treinamentos e avaliações, ou se as gerências/supervisões participarão da avaliação e aprovação.
+G. Terceirizados: definir quem acompanha tecnicamente, quem administra contratos, quem aprova despesas e quem avalia o desempenho de contabilidade, jurídico, TI, marketing, NiaTech/Bitrix e Upstage.
+H. Substituição e continuidade: definir substitutos e procedimentos para processos críticos.
+I. Qualidade/GQT: definir donos de processos, indicadores, metas, riscos, controle documental, tratamento de não conformidades e rotina de análise gerencial.
+
+6. PRINCÍPIOS PARA O DESENVOLVIMENTO
+- Alinhar a estrutura à ISO 9001 aplicável e à GQT, sem declarar conformidade/certificação antes de existir evidência objetiva.
+- Evitar sobreposição de autoridade e responsabilidade sem poder de decisão.
+- Definir processos de ponta a ponta, com foco no cliente, evidências, indicadores e melhoria contínua.
+- Distinguir organograma hierárquico de relações funcionais e apoio terceirizado.
