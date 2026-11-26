@@ -1,0 +1,117 @@
+<PARSED TEXT FOR PAGE: 1 / 2>
+                           PROJETO 2027 — MARCOS OTERO IMÓVEIS
+                PAUTA 2 — LEVANTAMENTO DE FORNECEDORES, CUSTOS E DESPESAS
+
+Status: proposta para discussão e validação na reunião. Responsáveis e prazos são sugestões, não decisões aprovadas.
+
+1. Objetivo
+Concluir o levantamento e a classificação das despesas, estruturar o cadastro de fornecedores e definir critérios para
+atualização, conferência e aprovação das informações financeiras.
+
+2. Plano de trabalho — responsáveis e prazos sugeridos
+            Etap   Atividade                                         Responsável por setor/função            Prazo sugerido
+            a
+
+            1      Reunir a relação de despesas e fornecedores       Gerência Administrativo-Financeira      Até 2 dias úteis após a
+                   já identificados.                                                                         reunião
+
+            2      Conferir fornecedores, contratos, serviços e      Setor Administrativo-Financeiro         Até 5 dias úteis
+                   documentos de cobrança.
+
+            3      Classificar despesas fixas, variáveis,            Setor Administrativo-Financeiro         Até 5 dias úteis
+                   eventuais, tributos e licenças conforme os
+                   documentos disponíveis.
+
+            4      Levantar despesas variáveis, começando            Setores envolvidos; consolidação pela   Até 7 dias úteis
+                   pelas relacionadas ao vistoriador, e              Gerência Administrativo-Financeira
+                   consolidar os dados.
+
+            5      Identificar valores, periodicidade, vencimentos   Setor responsável por cada despesa      Até 7 dias úteis
+                   e eventuais reajustes.
+
+            6      Conferir duplicidades, lacunas e itens sem        Gerência Administrativo-Financeira      Até 8 dias úteis
+                   classificação.
+
+            7      Apresentar a base consolidada para                Gerência Administrativo-Financeira      Até 10 dias úteis após a
+                   validação.                                                                                reunião
+
+
+3. Relação inicial para conferência
+Itens recuperados do histórico do projeto; precisam ser conferidos e não têm classificação, valor ou periodicidade definitiva.
+
+•   CDL
+
+•   “3 CE” — descrição a confirmar
+
+•   “3 Corsan” — confirmar contratos ou unidades
+
+•   Claro
+
+•   Aluguel da sede de Itajaí
+
+•   Estacionamento da base central
+
+•   Marketing recorrente
+
+•   Portal “Procura-se Imóvel”
+
+•   Loft e filmagem
+
+•   Meta e WhatsApp
+
+•   Jardinagem do Cassino
+
+•   Rocket — site
+
+•   Evoluxion — impressoras
+
+•   CRECI
+
+•   SECOV
+
+•   Estimapa
+
+•   Extintores
+
+•   IPVA
+
+•   Microsoft — três licenças
+<PARSED TEXT FOR PAGE: 2 / 2>
+•   Certificado digital
+
+•   Despesas relacionadas ao vistoriador
+
+•   NiaTech/Bitrix e Upstage — confirmar inclusão na base financeira
+
+4. Critérios de classificação e controle
+•   Registrar fornecedor/beneficiário e descrição da despesa.
+
+•   Indicar categoria financeira e setor relacionado.
+
+•   Registrar valor, periodicidade, vencimento e reajuste, quando confirmados.
+
+•   Vincular contrato, nota fiscal, boleto ou outro comprovante disponível.
+
+•   Identificar o setor responsável pela conferência.
+
+•   Marcar a situação como confirmada, pendente ou em validação.
+
+•   Classificar conforme a natureza e o comportamento efetivo do gasto.
+
+5. Decisões necessárias na reunião
+1    Aprovar ou ajustar os prazos propostos.
+
+2    Confirmar os setores responsáveis pela coleta e conferência.
+
+3    Definir a função/setor que aprovará a classificação final.
+
+4    Estabelecer a periodicidade de atualização da base.
+
+5    Definir como os dados serão conciliados com os lançamentos financeiros.
+
+6. Resultado esperado
+Obter uma base única e conferida de fornecedores, custos e despesas, com classificação financeira, documentos de suporte
+e pendências identificadas.
+
+
+Registro: pauta pendente de validação até que os participantes aprovem responsáveis, prazos e critérios de controle.
