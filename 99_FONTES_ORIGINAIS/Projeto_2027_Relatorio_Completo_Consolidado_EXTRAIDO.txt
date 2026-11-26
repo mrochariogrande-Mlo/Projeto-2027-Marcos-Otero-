@@ -1,0 +1,418 @@
+<PARSED TEXT FOR PAGE: 1 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+PROJETO 2027
+RELATÓRIO COMPLETO E CONSOLIDADO
+Planejamento Estratégico, Organizacional, Operacional e Financeiro
+Marcos Otero Imóveis / MLO Administradora de Imóveis
+Documento de continuidade — consolidação das decisões já registradas
+Data-base: 27 de setembro de 2026
+<PARSED TEXT FOR PAGE: 2 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+1. Finalidade e status do Projeto 2027
+Este relatório consolida, em um único documento, o que já foi definido, encaminhado ou 
+identificado durante a construção do Projeto 2027 da empresa. O objetivo é transformar as 
+decisões dispersas em uma base única de continuidade, permitindo que o planejamento avance 
+por áreas, processos, pessoas, custos, indicadores e controles sem perda de histórico.
+O documento deve ser entendido como uma BASE MESTRA em construção. Onde houve decisão 
+ou direcionamento já registrado, isso é apresentado como definição. Onde ainda faltam 
+documentos, números, validação ou decisão, o item permanece explicitamente como pendência. 
+Não foram criados dados financeiros ou regras operacionais que não tenham sido efetivamente 
+discutidos.
+Campo Situação
+Projeto Projeto 2027 — Planejamento estratégico e 
+operacional
+Status Base consolidada / em construção
+Data-base 27/09/2026
+Regra de continuidade Novas decisões e materiais devem ser 
+incorporados a esta base
+Objetivo final Plano Diretor / Manual de Gestão 2027
+2. Diretrizes gerais já estabelecidas
+ Organizar a empresa com clareza de responsabilidades, evitando sobreposição de funções e 
+tarefas sem responsável definido.
+ Desenhar processos e fluxos antes de cobrar resultados, deixando claro quem executa, quem 
+confere, quem aprova e quem acompanha.
+ Definir KPIs por área e por função, permitindo acompanhamento objetivo do desempenho.
+ Valorizar o patrimônio humano da empresa e estruturar funções de acordo com 
+responsabilidade, capacidade e perfil.
+ Buscar uma operação rápida, ágil e eficaz, sem perder controle, qualidade e segurança.
+ Fortalecer missão, visão e valores como referência para decisões, comportamento e cultura 
+interna.
+ Transformar o planejamento em rotina de gestão, com acompanhamento periódico e revisão 
+dos indicadores.
+ Separar claramente atividades operacionais, financeiras, de cobrança, contas a pagar, 
+administrativo, comercial e gestão.
+ Evitar que uma pessoa acumule tarefas sem que a responsabilidade, a conferência e a alçada 
+estejam formalmente definidas.
+<PARSED TEXT FOR PAGE: 3 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+3. Estrutura organizacional — desenho de referência
+A estrutura abaixo reúne as áreas e funções que apareceram no projeto. Ela ainda depende de 
+validação final de organograma, responsáveis e distribuição definitiva das atribuições.
+Área / função Papel no desenho do Projeto 
+2027 Status
+Direção / CEO Direção estratégica, decisões e 
+acompanhamento geral Identificado
+Gerência Administrativa e 
+Financeira
+Integração administrativa, 
+financeira e controles Identificado / em validação
+Supervisão Coordenação, conferência e 
+acompanhamento dos processos Identificado / em validação
+RH / Pessoas
+Pessoas, rotinas de RH e 
+atividades administrativas que 
+precisam ser redistribuídas
+Em detalhamento
+Comercial Captação, atendimento, 
+vendas/locações e fechamento Identificado
+SDR / Prospecção Prospecção e alimentação do 
+Comercial Identificado
+Fechamento e Vistorias Fechamentos, encerramentos e 
+vistorias Identificado
+Financeiro Fluxo financeiro, conciliações, 
+repasses e controles Identificado
+Contas a Pagar Fornecedores, despesas e 
+pagamentos
+Identificado / em detalhamento
+Cobrança Acompanhamento de 
+inadimplência e recuperação Trabalho já avançado
+Administrativo Rotinas administrativas e 
+suporte aos demais setores Identificado
+Jurídico / Assistência Jurídica Apoio jurídico e tratamento de 
+demandas Identificado
+Recepção Atendimento e suporte inicial Identificado
+Manutenção Demandas e acompanhamento 
+de manutenção Identificado
+4. Organização das áreas — detalhamento já recuperado
+4.1 Direção / gestão
+A Direção deve permanecer como instância de orientação estratégica, definição de prioridades, 
+decisões de maior impacto e acompanhamento do desempenho global. O Projeto 2027 busca 
+retirar da gestão tarefas que possam ser padronizadas e delegadas, sem retirar os mecanismos de
+conferência e controle.
+<PARSED TEXT FOR PAGE: 4 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+4.2 Supervisão / Gerência
+A supervisão aparece como elemento de coordenação e conferência. Em especial, foi registrada a 
+necessidade de integração entre Supervisão, Financeiro, Contas e Cobrança para reconferência 
+dos lançamentos e fechamento dos ciclos financeiros.
+4.3 RH e atividades atualmente acumuladas
+Na retomada mais recente, foi esclarecido que o setor ligado ao RH também vinha executando 
+atividades que ultrapassam o RH estrito. Entre elas foram mencionados lançamentos de vendas e
+emissão de notas fiscais. Também foi lembrado que esse setor cuidava de despesas fixas da 
+imobiliária, controle de fornecedores e Contas a Pagar.
+NOTA: Essa informação é importante para o redesenho de 2027: antes de simplesmente 
+transferir tarefas, será necessário mapear o processo atual, identificar quem executa, quem 
+confere e para qual área cada atividade deverá ficar. A distribuição definitiva ainda não foi 
+formalizada.
+5. Financeiro, Contas a Pagar e Cobrança
+5.1 Financeiro
+ O Financeiro deve ser tratado como área própria, separada de Cobrança e de Contas a Pagar, 
+mas integrada às duas.
+ Responsabilidades previstas: fluxo financeiro, repasses aos proprietários, conciliações, 
+controles bancários, caixa, fechamentos e indicadores.
+ A Supervisora Financeira aparece como responsável pela coordenação/controle, 
+permanecendo pendente o fechamento das atribuições exatas da função.
+ O fluxo deve estabelecer claramente execução, conferência, aprovação e acompanhamento.
+5.2 Contas a Pagar
+ Controle de despesas e fornecedores.
+ Organização dos pagamentos e respectivos vencimentos.
+ Conferência dos documentos que originam o pagamento.
+ Integração com Financeiro e Supervisão.
+ Registro e controle das despesas fixas e variáveis, após classificação definitiva.
+5.3 Cobrança — área já bastante desenvolvida
+Dimensão Diretriz já registrada
+Missão
+Contribuir para a saúde financeira e a qualidade 
+da administração por meio do acompanhamento e 
+recuperação de valores em atraso.
+Atribuições Responsabilidades operacionais e de 
+acompanhamento relacionadas à cobrança.
+Processos Organização das rotinas, fluxos, prazos e pontos de
+controle.
+<PARSED TEXT FOR PAGE: 5 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+KPIs Indicadores para medir desempenho, eficiência e 
+resultados.
+Perfil Características e competências esperadas do 
+profissional.
+Integração Interface com Financeiro, Contas, Administrativo, 
+Comercial, proprietários e demais envolvidos.
+Também foi definida a necessidade de padronizar os processos de cobrança e o 
+acompanhamento de recorrências, evitando que cada situação seja tratada de forma isolada.
+6. Rotinas e controles financeiros/administrativos já identificados
+ Janela de reconferência dos lançamentos entre os dias 20 e 30.
+ Participação integrada de Contas, Cobrança e Supervisora nessa reconferência.
+ Atenção aos vencimentos e lançamentos de condomínios.
+ Necessidade de consolidar atas/tabelas com os vencimentos dos condomínios.
+ Regras e tratamento dos casos em que o proprietário mantém a água em seu nome.
+ Padronização dos processos de cobrança e acompanhamento de recorrências.
+ Controles bancários, conciliações, caixa e repasses como elementos centrais do Financeiro.
+7. Custos e despesas — estrutura para 2027
+Este foi o ponto em que o projeto estava sendo retomado na conversa mais recente. A 
+classificação deve ser feita com cuidado, pois o objetivo não é apenas saber quanto a empresa 
+gasta, mas entender quais despesas são recorrentes, quais dependem do volume de operações e 
+quais estão diretamente ligadas à prestação do serviço.
+7.1 Despesas fixas
+O bloco das despesas fixas já havia sido trabalhado anteriormente, mas ficou registrada a 
+necessidade de acrescentar posteriormente alguns itens. Portanto, a lista deve ser considerada 
+como 'estrutura já definida + itens complementares pendentes de inclusão', e não como relação 
+definitiva.
+ Despesas fixas da imobiliária — base já trabalhada anteriormente.
+ Necessidade de acrescentar itens adicionais que o usuário ficou de informar.
+ Controle de fornecedores e Contas a Pagar como instrumentos para administrar essas 
+despesas.
+NOTA: A relação completa dos valores e de todos os fornecedores não deve ser considerada 
+fechada até a revisão final.
+<PARSED TEXT FOR PAGE: 6 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+7.2 Despesas variáveis
+Na retomada mais recente, o único item de despesa variável que estava efetivamente 
+identificado no projeto era o VISTORIADOR.
+Item Classificação no estado atual Observação
+Vistoriador Despesa variável
+Foi o item expressamente 
+identificado até o ponto de 
+parada.
+A lista de despesas variáveis permanece aberta para inclusão de outros itens após o 
+levantamento de fornecedores e dos custos vinculados ao volume de locações, vendas, vistorias, 
+encerramentos e demais operações.
+7.3 Fornecedores
+A etapa seguinte do projeto é construir o mapa de fornecedores e classificá-los por natureza da 
+despesa. A classificação deverá considerar, no mínimo: fornecedor, serviço/produto, área 
+usuária, periodicidade, valor fixo ou variável, forma de contratação, vencimento, responsável 
+pela conferência, responsável pelo pagamento e impacto operacional.
+Campo a controlar Objetivo
+Fornecedor Identificação e cadastro
+Serviço / produto Entender exatamente o que está sendo comprado
+Área responsável Definir o setor que utiliza e acompanha
+Natureza Fixa, variável ou outra classificação a validar
+Periodicidade Mensal, eventual, por operação etc.
+Valor Controle financeiro
+Vencimento Prevenção de atrasos
+Documento Nota fiscal, boleto, contrato ou comprovante
+Conferência Quem valida a despesa
+Pagamento Quem executa e quem autoriza
+Indicador Impacto no custo operacional
+8. Matriz de Garantidoras e Seguro-Fiança
+Foi definida como pendência estratégica a reunião das orientações gerais de cada garantidora e 
+seguradora utilizada pela empresa para construir uma matriz comparativa e operacional.
+ Critérios de aceitação.
+ Perfil e requisitos do locatário.
+ Documentação exigida.
+ Critérios de renda e análise.
+ Restrições cadastrais e situações especiais.
+ Percentuais, custos e condições comerciais, quando aplicáveis.
+ Coberturas e limites.
+<PARSED TEXT FOR PAGE: 7 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+ Procedimentos em caso de inadimplência.
+ Procedimentos para acionamento da garantia.
+ Exoneração, manutenção ou encerramento da garantia.
+ Observações operacionais para Comercial, Administrativo, Financeiro e Cobrança.
+NOTA: Material pendente: orientações gerais de cada garantidora e seguradora.
+9. Condomínios — base de controle
+A empresa precisa transformar os vencimentos e regras de condomínios em uma base 
+padronizada de controle. O material que ficou pendente para isso é composto por atas e/ou 
+tabela contendo os vencimentos dos condomínios.
+ Cadastrar cada condomínio e respectivo vencimento.
+ Relacionar a unidade/imóvel e a responsabilidade operacional correspondente.
+ Criar mecanismo de conferência antes do vencimento.
+ Integrar a informação ao Financeiro, Contas e Cobrança.
+ Reduzir risco de atraso, lançamento incorreto ou cobrança indevida.
+10. Comercial, SDR, Fechamento e Vistorias
+O Comercial foi identificado como núcleo próprio, com equipe anteriormente descrita como três 
+pessoas e um supervisor. O desenho final deverá estabelecer claramente as etapas de prospecção,
+atendimento, negociação, fechamento e transferência para as áreas responsáveis pela operação.
+ SDR / prospecção: geração e organização de oportunidades.
+ Comercial: atendimento, negociação e fechamento.
+ Fechamento e Vistorias: formalização das etapas finais e realização/controle das vistorias.
+ Lançamentos de vendas: atividade que, no modelo atual, também vinha sendo executada 
+pelo setor ligado ao RH; deve ser mapeada e redistribuída no desenho 2027.
+ Emissão de notas fiscais: atividade igualmente mencionada como parte do escopo atual desse 
+setor; precisa ter responsável formal definido.
+ Integração com Financeiro e Administrativo para que a operação comercial gere 
+corretamente seus reflexos financeiros e documentais.
+11. Modelo padrão de ficha de cada setor/função
+Cada área deverá ser formalizada seguindo o mesmo padrão:
+ Nome da área/função.
+ Objetivo e missão.
+ Responsável direto.
+ Subordinação e interfaces.
+<PARSED TEXT FOR PAGE: 8 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+ Responsabilidades.
+ Rotinas diárias, semanais e mensais.
+ Processos e fluxos.
+ Entradas e saídas.
+ Documentos e sistemas utilizados.
+ Pontos de controle.
+ KPIs e metas.
+ Alçadas de decisão.
+ Riscos e pontos críticos.
+ Perfil e competências.
+ Critérios de avaliação.
+ Plano de desenvolvimento.
+12. Pessoas, RH e patrimônio humano
+O projeto parte do princípio de que o patrimônio humano da empresa deve ser organizado de 
+forma coerente com responsabilidade, capacidade e perfil. A estrutura de 2027 deverá evitar 
+tanto a sobrecarga de uma pessoa quanto a duplicidade de tarefas entre setores.
+ Definir claramente a função de cada colaborador.
+ Separar responsabilidade de execução, conferência e aprovação.
+ Formalizar rotinas e expectativas.
+ Criar critérios objetivos de avaliação.
+ Definir KPIs e metas compatíveis com cada função.
+ Identificar necessidades de treinamento e desenvolvimento.
+ Revisar atividades atualmente concentradas em setores que acumulam RH, vendas, notas 
+fiscais, fornecedores e Contas a Pagar.
+13. Missão, Visão e Valores
+A definição de Missão, Visão e Valores permanece como material estratégico pendente. Esses 
+elementos deverão ser utilizados como referência para cultura, atendimento, gestão, 
+contratação, treinamento e avaliação de desempenho.
+Elemento Função no Projeto 2027 Status
+Missão
+Razão de existir da empresa e 
+valor entregue a clientes e 
+parceiros.
+Pendente de consolidação
+Visão
+Direção estratégica e 
+posicionamento que a empresa 
+pretende alcançar.
+Pendente de consolidação
+Valores
+Princípios que orientam 
+comportamento, decisões, 
+relacionamento e execução.
+Pendente de consolidação
+<PARSED TEXT FOR PAGE: 9 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+14. KPIs e gestão por indicadores
+O Projeto 2027 prevê gestão por indicadores, mas as metas numéricas definitivas ainda não 
+foram fechadas. A lógica deverá ser: cada setor terá poucos indicadores relevantes, com 
+responsável, periodicidade, fonte do dado e ação esperada.
+Área Indicadores a estruturar Situação
+Comercial
+Prospecções, oportunidades, 
+conversões, fechamentos e 
+produtividade
+A definir
+SDR
+Leads, contatos, 
+reuniões/oportunidades e 
+conversões
+A definir
+Cobrança Inadimplência, recuperação, 
+recorrência e prazos
+Estrutura já encaminhada; metas
+a definir
+Financeiro Conciliação, repasses, 
+fechamento, fluxo e divergências A definir
+Contas a Pagar Pagamentos no prazo, despesas, 
+fornecedores e divergências A definir
+Vistorias Quantidade, prazo, retrabalho e 
+encerramentos
+A definir
+RH Absenteísmo, movimentações, 
+treinamento e desempenho A definir
+Gestão Indicadores consolidados da 
+empresa
+A definir
+15. Fluxos e integração entre áreas
+Um dos objetivos centrais do projeto é deixar de tratar cada setor como uma ilha. Os processos 
+devem ter início, meio e fim, com passagem formal de responsabilidade.
+Fluxo Áreas envolvidas Ponto de atenção
+Captação Comercial → →
+Fechamento SDR / Comercial / Fechamento Critérios claros de passagem
+Locação Cadastro/garantia → →
+Financeiro
+Comercial / Administrativo / 
+Financeiro Documentação e lançamentos
+Inadimplência Cobrança → →
+Financeiro Cobrança / Financeiro Atualização e reconciliação
+Despesa Conferência Contas → →
+a Pagar Financeiro →
+Área solicitante / Contas / 
+Financeiro Alçada e documentação
+Condomínio Conferência → →
+Lançamento
+Administrativo / Financeiro / 
+Cobrança Vencimentos e regras
+Encerramento Vistoria → →
+Acertos
+Fechamento/Vistorias / 
+Financeiro / Cobrança Fechamento completo
+Fornecedor Documento → → Área usuária / Contas / Controle de fornecedor
+<PARSED TEXT FOR PAGE: 10 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+Pagamento Financeiro
+16. Riscos e pontos críticos a enfrentar em 2027
+ Sobreposição de funções entre RH, Financeiro, Administrativo e Contas a Pagar.
+ Falta de definição formal de quem executa, confere e aprova.
+ Dependência de conhecimento individual não documentado.
+ Ausência de matriz completa de garantidoras/seguradoras.
+ Ausência da base consolidada de vencimentos de condomínios.
+ Classificação incompleta dos custos e despesas fixas e variáveis.
+ Falta de cadastro e classificação estruturada de fornecedores.
+ KPIs ainda sem metas numéricas definitivas.
+ Necessidade de consolidar Missão, Visão e Valores.
+ Necessidade de transformar procedimentos em rotina de gestão, e não apenas em 
+documentos.
+17. Pendências prioritárias — lista de retomada
+1. Receber/anexar atas ou tabela com os vencimentos dos condomínios.
+2. Receber/anexar orientações gerais de cada garantidora e seguradora.
+3. Receber/consolidar Missão, Visão e Valores.
+4. Validar a estrutura organizacional completa e os responsáveis por cada área.
+5. Concluir e formalizar a ficha do setor de Cobrança.
+6. Replicar a ficha-padrão para as demais áreas.
+7. Revisar e completar a relação de despesas fixas.
+8. Levantar e classificar as despesas variáveis, partindo do vistoriador já identificado.
+9. Levantar e classificar todos os fornecedores.
+10. Mapear as atividades hoje executadas pelo setor ligado ao RH, incluindo lançamentos de 
+vendas, emissão de notas fiscais, despesas fixas, fornecedores e Contas a Pagar.
+11. Definir KPIs e metas de acompanhamento por área.
+12. Estabelecer rotina de reuniões e revisão dos indicadores.
+13. Desenhar os fluxos de interação entre áreas.
+14. Consolidar políticas e procedimentos.
+15. Fechar o organograma e as responsabilidades.
+16. Transformar o conjunto em Plano Diretor / Manual de Gestão 2027.
+18. Sequência recomendada para continuidade do trabalho
+17. Incorporar os materiais pendentes: condomínios, garantidoras/seguradoras e 
+Missão/Visão/Valores.
+<PARSED TEXT FOR PAGE: 11 / 11>
+Projeto 2027 — Base de Planejamento | 27/09/2026
+18. Fechar definitivamente a estrutura do setor de Cobrança.
+19. Concluir o mapa de custos e despesas: fixas, variáveis e demais classificações necessárias.
+20. Levantar fornecedores e classificar cada contrato/serviço.
+21. Mapear as atividades atualmente acumuladas pelo setor de RH e redistribuí-las formalmente.
+22. Mapear área por área usando a ficha-padrão.
+23. Desenhar os fluxos de interação entre áreas.
+24. Definir KPIs, metas e responsáveis.
+25. Estabelecer reuniões periódicas de gestão e acompanhamento.
+26. Consolidar políticas e procedimentos em documentos operacionais.
+27. Fechar organograma, alçadas e responsabilidades.
+28. Consolidar tudo em um Plano Diretor / Manual de Gestão 2027.
+19. Critério de governança do documento
+A partir desta consolidação, novas decisões do Projeto 2027 deverão ser registradas neste 
+documento ou em seus anexos. O objetivo é impedir que decisões importantes fiquem espalhadas
+em conversas e sejam posteriormente perdidas.
+ Toda nova definição deve indicar a área afetada.
+ Toda alteração de responsabilidade deve registrar quem executa, quem confere e quem 
+aprova.
+ Toda nova despesa ou fornecedor deve ser classificado antes de entrar na estrutura 
+financeira.
+ Toda meta deve possuir responsável e periodicidade de acompanhamento.
+ Itens ainda não decididos devem permanecer marcados como pendentes, sem preenchimento
+por suposição.
+20. Registro final desta versão
+Campo Registro
+Documento Projeto 2027 — Relatório Completo e Consolidado
+Data-base 27/09/2026
+Status Consolidado / em construção
+Origem Decisões, estruturas e pendências já registradas no 
+Projeto 2027
+Próximo foco imediato Custos/despesas, fornecedores e validação da 
+estrutura de responsabilidades
+Documento final pretendido Plano Diretor / Manual de Gestão 2027
+NOTA: Este relatório foi construído preservando a distinção entre o que já foi registrado como 
+definição, o que foi identificado na retomada e o que continua pendente. Não foram criados 
+valores, fornecedores ou regras que não constavam do material recuperado.
