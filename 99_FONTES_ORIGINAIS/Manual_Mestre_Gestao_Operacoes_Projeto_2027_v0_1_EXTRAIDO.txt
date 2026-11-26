@@ -1,0 +1,1646 @@
+<PARSED TEXT FOR PAGE: 1 / 24>
+                                        MARCOS OTERO IMÓVEIS | PROJETO 2027
+
+
+
+
+                                   MANUAL MESTRE
+                                DE GESTÃO E OPERAÇÕES
+          PROJETO 2027 | MARCOS OTERO IMÓVEIS / MLO ADMINISTRADORA DE IMÓVEIS
+
+
+
+ Campo de controle                                             Preenchimento
+ Código do documento                                           MM-GO-2027 — código provisório; confirmar no controle mestre
+ Versão                                                        0.1 — minuta de consolidação
+ Data de emissão                                               28/10/2026
+ Elaboração                                                    Gerência Administrativo-Financeira / coordenação do Projeto 2027
+ Conferência                                                   ____________________________________________
+ Revisão 1                                                     ____________________________________________
+ Revisão 2                                                     ____________________________________________
+ Aprovação                                                     Direção — ____________________________________
+ Data de aprovação / vigência                                  ____________________________________________
+ Local oficial do arquivo                                      Servidor corporativo — preencher caminho oficial
+ Situação                                                      MINUTA NÃO APROVADA — não substitui procedimentos vigentes
+
+
+Orientação de uso: este arquivo reúne a arquitetura do manual, as decisões recuperadas e os modelos necessários para
+completar a documentação. Campos em branco são intencionais para resposta manual, validação ou assinatura. Não
+preencher lacunas por suposição.
+
+
+
+
+                      DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 2 / 24>
+                                      MARCOS OTERO IMÓVEIS | PROJETO 2027
+CONTROLE DE VERSÕES E APROVAÇÕES
+                                          Descrição da
+ Versão               Data                                         Elaboração            Conferência             Aprovação
+                                          alteração
+                                          Estrutura inicial
+                                          consolidada com
+                                                                   Gerência
+                                          base nos materiais
+ 0.1                  28/10/2026                                   Administrativo-       Pendente                Pendente
+                                          localizados e
+                                                                   Financeira
+                                          decisões
+                                          registradas.
+
+
+
+
+COMO LER OS STATUS
+ Marca textual                            Significado                                    Regra
+                                          Há decisão registrada no                       Incorporar e conferir consistência entre
+ DEFINIDO / REGISTRADO
+                                          histórico/documento.                           documentos.
+                                          Existe material, mas falta concluir, validar   Não tratar como vigente apenas por existir
+ EM ANDAMENTO
+                                          ou aprovar.                                    um rascunho.
+                                          Falta material, decisão, elaboração ou
+ PENDENTE                                                                                Deixar registrado e indicar próxima ação.
+                                          evidência.
+                                          Há proposta ou definição parcial que exige
+ VALIDAR                                                                                 Manter campo de resposta/decisão aberto.
+                                          confirmação.
+                                          Aprovação e versão controlada                  Somente usar após registro formal da
+ APROVADO / VIGENTE
+                                          comprovadas.                                   aprovação.
+
+
+
+
+ÍNDICE GERAL PROPOSTO
+1. Apresentação, finalidade, escopo e princípios de gestão
+2. Identidade institucional: missão, visão e valores
+3. Governança, estrutura organizacional e alçadas
+4. Sistema de Gestão da Qualidade orientado à ISO 9001
+5. Gestão documental e controle de registros
+6. Cargos, funções, competências e substituições
+7. Treinamento, integração e avaliação de desempenho
+8. Mapa de processos e interfaces entre áreas
+9. Procedimentos operacionais padrão (POPs)
+10. Gestão comercial, locação, vendas, SDR e CRM
+11. Financeiro, Contas, Cobrança, pagamentos e reconferência
+12. Fornecedores, despesas, contratos e orçamento
+13. Manutenção e encerramento de locação
+14. Indicadores, metas, riscos e ações corretivas
+15. Auditoria interna, análise gerencial e melhoria contínua
+16. Plano de implantação do Projeto 2027
+17. Anexos: formulários, checklists, matrizes e fichas para preenchimento
+
+
+
+
+                   DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 3 / 24>
+                                       MARCOS OTERO IMÓVEIS | PROJETO 2027
+1. APRESENTAÇÃO, FINALIDADE E ESCOPO
+Este Manual Mestre organiza a documentação estratégica, organizacional e operacional do Projeto 2027 da Marcos Otero
+Imóveis / MLO Administradora de Imóveis. Seu propósito é reunir em uma estrutura coerente as diretrizes da empresa, a
+governança, os processos, os procedimentos, os controles e as evidências de gestão.
+O manual é uma base de consolidação. A existência deste documento não significa que todos os processos estejam
+aprovados, implementados ou certificados. Cada tema mantém o status indicado até haver evidência suficiente.
+
+1.1 Objetivos
+   Centralizar decisões e referências para reduzir dispersão entre conversas, arquivos e planilhas.
+   Definir claramente quem executa, confere, aprova e acompanha cada processo.
+   Padronizar procedimentos, registros e controles sem retirar as particularidades necessárias de cada setor.
+   Criar uma base para indicadores, treinamento, substituição e continuidade operacional.
+   Preparar o sistema de gestão para avaliação interna e eventual processo de certificação, sem declarar certificação
+    existente.
+
+1.2 Escopo organizacional preliminar
+O escopo contempla a Direção, Gerência Administrativo-Financeira, Gerência Comercial, supervisões, setores operacionais e
+administrativos, colaboradores e prestadores terceirizados que participem dos processos da empresa. A relação final de
+áreas, serviços e eventuais exclusões deverá ser confirmada pela Direção.
+Escopo aprovado pela Direção:
+________________________________________________________________________________________
+________________________________________________________________________________________
+Unidades, serviços ou atividades excluídas e justificativa (se houver):
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+2. MISSÃO, VISÃO E VALORES
+O material de base identifica missão, visão e valores como conteúdo estratégico ainda sujeito à consolidação e aprovação
+formal. Os campos abaixo ficam abertos para resposta manual; nenhuma redação provisória é apresentada como decisão já
+tomada.
+
+2.1 Missão
+Orientação: registrar a razão de existir da empresa, o valor entregue a proprietários, inquilinos, compradores, vendedores,
+parceiros e demais partes interessadas.
+Redação proposta para a MISSÃO:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+2.2 Visão
+Orientação: registrar o posicionamento que a empresa pretende alcançar, o horizonte temporal e as características que
+deseja consolidar.
+Redação proposta para a VISÃO:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+                   DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 4 / 24>
+                                           MARCOS OTERO IMÓVEIS | PROJETO 2027
+2.3 Valores
+Orientação: selecionar princípios que orientem decisões, comportamento, atendimento, relacionamento, ética, segurança,
+qualidade e responsabilidade.
+    Valor / princípio                          Comportamento esperado no dia a dia        Exemplo de aplicação
+                                               ___________________________________        ___________________________________
+    1. ____________________
+                                               _____                                      _____
+                                               ___________________________________        ___________________________________
+    2. ____________________
+                                               _____                                      _____
+                                               ___________________________________        ___________________________________
+    3. ____________________
+                                               _____                                      _____
+                                               ___________________________________        ___________________________________
+    4. ____________________
+                                               _____                                      _____
+                                               ___________________________________        ___________________________________
+    5. ____________________
+                                               _____                                      _____
+                                               ___________________________________        ___________________________________
+    6. ____________________
+                                               _____                                      _____
+
+
+Aprovação da Missão, Visão e Valores pela Direção — data/registro:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+3. GOVERNANÇA E ESTRUTURA ORGANIZACIONAL
+3.1 Princípios de governança registrados
+       Direção e Gerência Administrativo-Financeira são instâncias paralelas de gestão, com a Direção responsável pelas
+        decisões estratégicas e exceções de maior impacto.
+       A Gerência Administrativo-Financeira coordena a integração administrativa, financeira, controles e sistema de gestão da
+        qualidade.
+       A Gerência Comercial conduz a operação comercial de vendas de imóveis, incluindo equipe, corretores, CRM, captação,
+        propostas e fechamento.
+       As supervisões de Locação, Financeiro e RH, e Comercial de Locação reportam à Gerência Administrativo-Financeira,
+        conforme decisão registrada em 26/10/2026.
+       O Setor de Contas reporta à Supervisão de Locação, conforme decisão registrada em 26/10/2026.
+       O Supervisor Financeiro e RH concentra as rotinas financeiras corporativas definidas e as rotinas de RH: ponto, férias,
+        admissões, desligamentos, treinamentos e avaliações, com apoio contábil quando necessário.
+       A Direção aprova admissões, desligamentos e alterações salariais; o Supervisor Financeiro e RH organiza os
+        procedimentos correspondentes.
+       Gestores solicitam despesas e contratações; a Gerência Administrativo-Financeira controla o orçamento e a Direção
+        aprova exceções.
+       Supervisores respondem pelos resultados dos processos sob sua responsabilidade; a Gerência acompanha ações
+        corretivas.
+
+3.2 Organograma textual de referência — sujeito à conferência visual
+    Nível                           Área / função                  Reporte / relação                Status / observação
+                                                                                                    Definição de decisões
+    1                               Direção / CEO                  Instância superior
+                                                                                                    estratégicas e exceções.
+                                    Gerência Administrativo-                                        Integração administrativa,
+    2                                                              Reporta à Direção
+                                    Financeira                                                      financeira e controles.
+                                                                   Reporta à Direção; paralela à
+                                                                                                    Vendas de imóveis; interfaces a
+    2                               Gerência Comercial             Gerência Administrativo-
+                                                                                                    documentar.
+                                                                   Financeira
+                                                                                                    Inclui coordenação de
+                                                                   Gerência Administrativo-
+    3                               Supervisão de Locação                                           processos de locação; escopo
+                                                                   Financeira
+                                                                                                    detalhado por função.
+    3                               Supervisor Financeiro e RH     Gerência Administrativo-         Financeiro corporativo e rotinas
+                        DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 5 / 24>
+                                                MARCOS OTERO IMÓVEIS | PROJETO 2027
+                                                                         Financeira                            de RH definidas.
+                                                                                                               Vaga/contratação indicada
+                                      Supervisão Comercial de            Gerência Administrativo-              como prioritária; relação
+ 3
+                                      Locação                            Financeira                            funcional com Comercial
+                                                                                                               precisa ser fechada.
+                                                                                                               Subordinação registrada em
+ 4                                    Setor de Contas                    Supervisão de Locação
+                                                                                                               26/10/2026.
+                                                                                                               Escopo e evidências contratuais
+ Apoio                                Contabilidade terceirizada         Apoio técnico
+                                                                                                               a manter.
+ Apoio                                Escritório Jurídico terceirizado   Apoio técnico/jurídico                Formalizar interfaces e alçadas.
+                                      TI, Marketing, NiaTech/Bitrix e                                          Definir acesso, entregas,
+ Apoio                                                                   Prestadores / parceiros
+                                      parceiros                                                                avaliação e registros.
+
+
+
+3.3 Decisões de governança ainda abertas
+ Tema                                             Opções / decisão a marcar manualmente            Registro / justificativa
+                                                  ☐ Comercial define orientação técnica; ☐
+ Relação entre Gerência Comercial e                                                                ___________________________________
+                                                  Adm.-Financeira define autoridade
+ Supervisão Comercial de Locação                                                                   _____
+                                                  hierárquica; ☐ Outra solução: __________
+                                                  ☐ Adm.-Financeira; ☐ Comercial; ☐                ___________________________________
+ Quem define metas de locação
+                                                  Compartilhado com aprovação da Direção           _____
+                                                  ☐ Supervisor Comercial de Locação; ☐
+                                                                                                   ___________________________________
+ Distribuição de leads e uso do CRM               Gerência Comercial; ☐ Regra
+                                                                                                   _____
+                                                  compartilhada documentada
+                                                  ☐ Conforme matriz de alçadas anexa; ☐            ___________________________________
+ Alçadas financeiras e exceções
+                                                  Matriz ainda precisa ser elaborada               _____
+                                                  ☐ Aprovar após revisão; ☐ Revisar antes          ___________________________________
+ Organograma final
+                                                  da aprovação                                     _____
+
+
+
+3.4 Matriz de autoridade — modelo
+ Decisão / atividade     Executa                  Confere                Aprova                    Acompanha                  Limite / evidência
+                                                                         Conforme alçada /         Gerência
+ Solicitação de                                                                                                               Orçamento, nota,
+                         Gestor solicitante       Setor responsável      Direção para              Administrativo-
+ despesa                                                                                                                      boleto ou contrato
+                                                                         exceções                  Financeira
+                         Supervisor               Gestor da área /                                 Gerência
+ Admissão /                                                                                                                   Registro formal e
+                         Financeiro e RH          apoio contábil         Direção                   Administrativo-
+ desligamento                                                                                                                 documentação
+                         organiza o processo      quando necessário                                Financeira
+                                                                                                   Gerência
+ Aprovação de POP        Setor responsável        Supervisão /           Conforme matriz                                      Versão aprovada e
+                                                                                                   Administrativo-
+ operacional             prepara                  Gerência               documental                                           data de vigência
+                                                                                                   Financeira
+                                                  Gerência
+ Ação corretiva                                   Administrativo-        Conforme impacto e        Gerência e Direção         Registro de causa,
+                         Gestor do processo
+ intersetorial                                    Financeira coordena    alçada                    quando aplicável           ação e eficácia
+                                                  verificação
+                                                                                                   Gerência                   Matriz de
+ Substituição            Titular / substituto     Supervisor             Gestor conforme
+                                                                                                   Administrativo-            substituição e
+ temporária              designado                responsável            alçada
+                                                                                                   Financeira                 acessos
+
+
+
+
+3.5 Prestadores terceirizados
+Os serviços terceirizados devem possuir escopo, responsável interno pela interface, critérios de avaliação, evidências de
+entrega, controles de acesso e tratamento de falhas. O registro de nomes comerciais e contratos deve ser mantido na base
+de fornecedores, sem presumir que a lista atual esteja completa.
+Prestadores a incluir / conferir e respectivos responsáveis internos:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+                       DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 6 / 24>
+                                           MARCOS OTERO IMÓVEIS | PROJETO 2027
+4. SISTEMA DE GESTÃO DA QUALIDADE — REFERÊNCIA ISO 9001
+Esta seção estrutura o trabalho de gestão da qualidade em linguagem operacional. Ela não constitui declaração de
+conformidade integral nem de certificação. Os requisitos aplicáveis, o escopo e a versão normativa adotada devem ser
+confirmados com a Direção e com apoio técnico competente.
+
+4.1 Componentes a formalizar
+ Componente                         Conteúdo esperado                   Evidência mínima                    Situação inicial
+                                    Partes interessadas, serviços,
+                                                                        Escopo aprovado e registro de       Pendente de
+ Contexto e escopo                  limites do sistema e questões
+                                                                        análise.                            consolidação/aprovação
+                                    internas/externas.
+                                    Política da qualidade, papéis,
+                                                                        Política aprovada e
+ Liderança e política               responsabilidades e                                                     Em desenvolvimento
+                                                                        comunicada.
+                                    compromisso da Direção.
+                                    Riscos, oportunidades, objetivos    Matriz com responsável, prazo
+ Planejamento e riscos                                                                                      Em andamento
+                                    e planos de ação.                   e verificação.
+                                    Pessoas, infraestrutura,            Matriz de competências e
+ Recursos e competências                                                                                    Pendente de formalização
+                                    conhecimento e capacitação.         registros de treinamento.
+                                    Processos, critérios, controles e   POPs vigentes, registros e
+ Operação                                                                                                   Em andamento
+                                    fornecedores externos.              evidências operacionais.
+                                    KPIs, monitoramento, auditoria      Painel, atas, auditorias e
+ Avaliação de desempenho                                                                                    Em andamento
+                                    interna e análise gerencial.        decisões registradas.
+                                    Não conformidades, correção,        Registro rastreável e verificação   Pendente de implantação
+ Melhoria
+                                    causa, ação corretiva e eficácia.   posterior.                          completa
+
+
+
+4.2 Política da qualidade — campo para elaboração
+Orientação: a política deve refletir o contexto da empresa, compromisso com clientes e requisitos aplicáveis, qualidade dos
+serviços, melhoria contínua e objetivos mensuráveis. Deve ser aprovada pela Direção, comunicada e revisada quando
+necessário.
+Texto da Política da Qualidade:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+Responsável por elaborar / conferir / aprovar e data:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+4.3 Partes interessadas e necessidades
+                                    Necessidades / requisitos
+ Parte interessada                                                      Como monitorar                      Responsável
+                                    relevantes
+                                    _________________________           _________________________
+ Proprietários                                                                                              ________________
+                                    _______                             _______
+                                    _________________________           _________________________
+ Inquilinos                                                                                                 ________________
+                                    _______                             _______
+                                    _________________________           _________________________
+ Compradores / vendedores                                                                                   ________________
+                                    _______                             _______
+                                    _________________________           _________________________
+ Colaboradores                                                                                              ________________
+                                    _______                             _______
+                                    _________________________           _________________________
+ Prestadores / parceiros                                                                                    ________________
+                                    _______                             _______
+                                    _________________________           _________________________
+ Direção / sócios                                                                                           ________________
+                                    _______                             _______
+ Órgãos / requisitos legais         _________________________           _________________________           ________________
+
+                        DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 7 / 24>
+                                               MARCOS OTERO IMÓVEIS | PROJETO 2027
+    aplicáveis                           _______                           _______
+
+
+
+4.4 Análise gerencial
+      Revisar resultados dos indicadores e tendências.
+      Avaliar reclamações, desvios, retrabalho, riscos e ações corretivas.
+      Avaliar adequação de recursos, competências, sistemas e fornecedores.
+      Registrar decisões, responsáveis, prazos e recursos necessários.
+      Verificar posteriormente se as decisões foram executadas e se produziram o resultado esperado.
+Periodicidade da análise gerencial: ☐ mensal ☐ trimestral ☐ outra: ____________________
+________________________________________________________________________________________
+Participantes obrigatórios e forma de registro:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+5. CONTROLE DOCUMENTAL E REGISTROS
+5.1 Regras gerais
+      Manter uma localização oficial no servidor para documentos vigentes.
+      Controlar permissões individuais de acesso conforme necessidade de trabalho.
+      Usar backup automático do servidor e documentar a forma de verificar a execução e testar a recuperação.
+      Identificar documentos por código, título, versão, status, responsável, aprovação e data de vigência.
+      Distinguir minuta, documento em validação, aprovado/vigente e obsoleto/substituído.
+      Retirar documentos obsoletos dos pontos de uso ou identificá-los claramente para impedir uso acidental.
+      Alterações devem ser revisadas e aprovadas por função autorizada antes de se tornarem vigentes.
+      O contato realizado não equivale ao processo concluído; a conclusão precisa de registro e evidência quando aplicável.
+
+5.2 Lista mestra de documentos — modelo
+                                                              Elaborado    Conferênc   Aprovaçã                  Local         Próxima
+    Código          Título         Versão      Status                                               Vigência
+                                                              r/setor      ia          o                         oficial       revisão
+                    Manual
+                                                              Gerência
+    MM-             Mestre de                                                                       Não          A             Após
+                                   0.1         Minuta         Adm.-        Pendente    Pendente
+    GO-2027         Gestão e                                                                        vigente      preencher     aprovação
+                                                              Financeira
+                    Operações
+                                                              Recepção
+                    POP            A           Em             / setor                               Não          A
+    POP-REC                                                                Pendente    Pendente                                A definir
+                    Recepção       confirmar   validação      responsáv                             confirmar    preencher
+                                                              el
+                    POP Setor      A           Em             Setor de                              Não          A
+    POP-CON                                                                Pendente    Pendente                                A definir
+                    de Contas      confirmar   validação      Contas                                confirmar    preencher
+                    POP                                       Supervisã
+                                   A criar /                                                        Não          A
+    POP-MAN         Manutençã                  Pendente       o de         Pendente    Pendente                                A definir
+                                   confirmar                                                        confirmado   preencher
+                    o                                         Locação
+                    POP
+                                                              Setor de
+                    Encerrame      A criar /                                                        Não          A
+    POP-ENC                                    Pendente       Encerrame    Pendente    Pendente                                A definir
+                    nto de         confirmar                                                        confirmado   preencher
+                                                              nto
+                    Locação
+
+
+
+
+5.3 Histórico de revisão — formulário
+                       Versão                              Motivo da
+    Código/título                        Nova versão                       Elaborou      Conferiu         Aprovou            Data
+                       anterior                            alteração
+
+
+                             DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 8 / 24>
+                                             MARCOS OTERO IMÓVEIS | PROJETO 2027
+
+
+
+
+5.4 Backup, acesso e recuperação
+Há registro de que a empresa utiliza servidor próprio, backup automático, permissões individuais e recuperação conhecida. A
+rotina deve ser documentada e comprovada, não apenas presumida.
+ Controle                      Responsável                Frequência                 Evidência / registro         Resultado / ação
+ Verificação do backup         TI                         A definir                  Log / relatório do sistema   ________________
+ Teste de recuperação          TI + responsável de área   A definir                  Registro do teste            ________________
+                                                          Trimestral sugerido;       Lista de acessos
+ Revisão de permissões         Gestor da área + TI                                                                ________________
+                                                          confirmar                  autorizados
+ Acesso de desligado /         Supervisor Financeiro e                               Checklist de
+                                                          A cada evento                                           ________________
+ mudança de função             RH + TI                                               revogação/alteração
+
+
+
+
+6. CARGOS, FUNÇÕES E SUBSTITUIÇÕES
+6.1 Modelo padrão de descrição de cargo
+ Campo                                                                  Preencher / validar
+                                                                        ______________________________________________________
+ Nome do cargo / função
+                                                                        ______
+                                                                        ______________________________________________________
+ Área / setor
+                                                                        ______
+                                                                        ______________________________________________________
+ Superior imediato
+                                                                        ______
+                                                                        ______________________________________________________
+ Objetivo do cargo
+                                                                        ______
+                                                                        ______________________________________________________
+                                                                        ______
+ Responsabilidades principais
+                                                                        ______________________________________________________
+                                                                        ______
+                                                                        ______________________________________________________
+                                                                        ______
+ Rotinas diárias / semanais / mensais
+                                                                        ______________________________________________________
+                                                                        ______
+                                                                        ______________________________________________________
+ Alçadas e limites de decisão
+                                                                        ______
+                                                                        ______________________________________________________
+ Interfaces internas e externas
+                                                                        ______
+                                                                        ______________________________________________________
+ Sistemas e documentos utilizados
+                                                                        ______
+                                                                        ______________________________________________________
+ Competências técnicas
+                                                                        ______
+                                                                        ______________________________________________________
+ Competências comportamentais
+                                                                        ______
+                                                                        ______________________________________________________
+ KPIs e metas
+                                                                        ______
+                                                                        ______________________________________________________
+ Riscos / pontos de controle
+                                                                        ______
+                                                                        ______________________________________________________
+ Substituto designado
+                                                                        ______
+                                                                        ______________________________________________________
+ Elaboração / conferência / aprovação
+                                                                        ______
+
+
+
+6.2 Fichas de funções prioritárias — resumo inicial
+ Função                                Escopo registrado / preliminar          Detalhamento ainda necessário
+                     DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 9 / 24>
+                                           MARCOS OTERO IMÓVEIS | PROJETO 2027
+
+                                               Integração administrativa, financeira,
+                                               controles, coordenação do sistema da           Alçadas, rotina de análise, KPIs, interfaces
+ Gerência Administrativo-Financeira
+                                               qualidade; controle orçamentário e             e delegações.
+                                               coordenação de ações intersetoriais.
+                                               Vendas de imóveis, equipe/corretores,          Interfaces com locação, metas, registros e
+ Gerência Comercial
+                                               CRM, captação, propostas e fechamento.         limites técnicos.
+                                               Coordenação de processos de locação;
+                                               escopo inclui interfaces com Contas,
+                                                                                              Rotinas, alçadas, indicadores, conferência e
+ Supervisão de Locação                         Cobrança, Encerramento, Manutenção,
+                                                                                              substituições.
+                                               Contratos e Recepção, conforme estrutura
+                                               registrada.
+                                               Financeiro corporativo conforme desenho
+                                               final e rotinas de RH: ponto, férias,
+                                                                                              Distribuição final das tarefas financeiras,
+ Supervisor Financeiro e RH                    admissões, desligamentos, treinamentos e
+                                                                                              conciliações, pagamentos, KPIs e alçadas.
+                                               avaliações; apoio contábil quando
+                                               necessário.
+                                               Gestão pretendida do funil de locação,         Autoridade funcional, metas, comissões,
+ Supervisão Comercial de Locação               leads, SDR, conversão, CRM e eficiência        crédito/garantias e relação com Gerência
+                                               comercial.                                     Comercial.
+                                               Acompanhamento de solicitações e
+                                               comunicações com proprietários/inquilinos,
+                                                                                              Prompts originais, prazos finais, matriz de
+ Setor de Contas                               portais, WhatsApp/e-mail, Vista Locação,
+                                                                                              conferência e aprovação.
+                                               Bitrix e planilhas conforme POP em
+                                               validação.
+                                               Triagem inicial, registro de demandas,
+                                               encaminhamento, controle de
+                                                                                              Metas, exceções, evidências e aprovação
+ Recepção                                      chaves/placas/visitantes e
+                                                                                              final.
+                                               abertura/fechamento conforme POP em
+                                               validação.
+
+
+
+6.3 Matriz de substituição e continuidade
+ Atividade                               Substituto /       Atividades          Acessos             Limites /            Registro de
+                      Titular / função
+ crítica                                 função             autorizadas         necessários         escalonamento        transição
+ Recepção /
+                      ____________       ____________       ____________        ____________        ____________         ____________
+ triagem
+ Setor de Contas      ____________       ____________       ____________        ____________        ____________         ____________
+ Cobrança             ____________       ____________       ____________        ____________        ____________         ____________
+ Financeiro /
+                      ____________       ____________       ____________        ____________        ____________         ____________
+ conciliações
+ Contas a pagar       ____________       ____________       ____________        ____________        ____________         ____________
+ Manutenção           ____________       ____________       ____________        ____________        ____________         ____________
+ Encerramento
+                      ____________       ____________       ____________        ____________        ____________         ____________
+ de locação
+ Comercial de
+                      ____________       ____________       ____________        ____________        ____________         ____________
+ locação / SDR
+
+
+Regra: substituição não significa transferência irrestrita de autoridade. A matriz deve indicar atividades autorizadas, limites,
+acessos necessários, prazo da substituição e quem acompanha a execução.
+
+
+
+7. TREINAMENTO, INTEGRAÇÃO E AVALIAÇÃO DE DESEMPENHO
+7.1 Fluxo mínimo de treinamento
+18. Identificar a necessidade (admissão, mudança de processo, revisão de POP, desvio, atualização de sistema ou
+    desenvolvimento).
+19. Definir objetivo, conteúdo, instrutor, público, método e critério de eficácia.
+20. Realizar treinamento e registrar presença, data, versão do material e responsável.
+21. Verificar entendimento por demonstração, teste, observação no trabalho ou análise de resultado.
+                      DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 10 / 24>
+                                       MARCOS OTERO IMÓVEIS | PROJETO 2027
+22. Registrar reforço necessário e prazo para nova verificação.
+23. O Supervisor Financeiro e RH mantém os registros de treinamento; os supervisores treinam ou designam instrutores
+    para os processos de sua área.
+
+7.2 Registro individual de treinamento
+ Colaborador /         Tema / POP e                                                                     Verificação de      Assinatura /
+                                           Instrutor           Data                  Método
+ função                versão                                                                           eficácia            evidência
+
+
+
+
+7.3 Avaliação de desempenho
+A avaliação de desempenho está identificada como rotina necessária, mas a sistemática completa ainda precisa de
+aprovação. O modelo abaixo é uma estrutura de trabalho, não uma política aprovada.
+ Dimensão                             Critério / exemplo                 Peso (se aplicável)                 Evidência / observação
+                                      Segue POPs, registra                                                   _________________________
+ Qualidade e conformidade                                                ________
+                                      evidências e reduz retrabalho.                                         ___
+                                      Cumpre prazos e SLAs                                                   _________________________
+ Produtividade / prazos                                                  ________
+                                      aprovados.                                                             ___
+                                      Clareza, cordialidade e retorno                                        _________________________
+ Atendimento / comunicação                                               ________
+                                      ao solicitante.                                                        ___
+                                      Domínio das rotinas e sistemas                                         _________________________
+ Conhecimento técnico                                                    ________
+                                      necessários.                                                           ___
+                                      Encaminha corretamente e                                               _________________________
+ Colaboração / interfaces                                                ________
+                                      coopera entre setores.                                                 ___
+                                      Aplica orientações e conclui                                           _________________________
+ Desenvolvimento                                                         ________
+                                      treinamentos.                                                          ___
+
+
+Periodicidade proposta: ☐ trimestral ☐ semestral ☐ anual ☐ outra: ____________________
+________________________________________________________________________________________
+Quem avalia, quem valida e como se registra o plano de desenvolvimento:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+8. MAPA DE PROCESSOS E INTERFACES
+ Processo                    Entrada principal             Atividades / controle        Saída / evidência           Interface principal
+                                                           Classificar, registrar,
+                             Contato presencial,           encaminhar,                  Registro no sistema,
+                                                                                                                    Áreas operacionais /
+ Recepção e triagem          telefone, e-mail ou canal     acompanhar até o             responsável, providência
+                                                                                                                    Bitrix
+                             digital                       encerramento conforme        e retorno ao solicitante.
+                                                           regra aprovada.
+                                                           Registrar, qualificar,
+                             Lead de site, WhatsApp,
+                                                           distribuir conforme regra,   Cartão/registro no CRM,     Comercial / locação /
+ SDR e leads                 e-mail, Instagram,
+                                                           acompanhar tentativas e      histórico e próxima ação.   Bitrix / Loft
+                             indicação ou presencial
+                                                           motivo de perda.
+                                                           Análise, garantia,
+                                                                                                                    Supervisão Comercial de
+                             Lead qualificado,             proposta, contrato,          Contrato e evidências
+ Locação e contratos                                                                                                Locação / Contratos /
+                             documentos e proposta         assinatura e passagem        aprovadas.
+                                                                                                                    Contas
+                                                           operacional.
+                                                           Registrar, verificar
+                             Solicitações de               documentos,                  Registro atualizado,
+                                                                                                                    Supervisão de Locação /
+ Setor de Contas             proprietários/inquilinos e    acompanhar retorno,          documento e
+                                                                                                                    Financeiro
+                             portais                       escalar pendências e         comunicação rastreável.
+                                                           comunicar conclusão.
+ Financeiro                  Lançamentos,                  Executar e conferir          Conciliação,                Contas / Cobrança /
+                       DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 11 / 24>
+                                             MARCOS OTERO IMÓVEIS | PROJETO 2027
+                              recebimentos, despesas,    conforme segregação de       comprovante, relatório e
+                                                                                                                 Gerência
+                              repasses e conciliações    funções e alçadas.           fechamento.
+                                                         Contato, negociação
+                              Valores vencidos e                                      Histórico, acordos e
+                                                         dentro da alçada,                                       Financeiro / Contas /
+ Cobrança                     informações de                                          resultado de
+                                                         acompanhamento e                                        Supervisão
+                              pagamento                                               recuperação.
+                                                         escalonamento.
+                                                         Classificar urgência,
+                                                                                      Orçamento, autorização,
+                              Solicitação, vistoria ou   obter autorização,                                      Proprietário / inquilino /
+ Manutenção                                                                           execução, retorno e
+                              ocorrência                 acompanhar fornecedor,                                  fornecedor / Supervisão
+                                                                                      evidência.
+                                                         conferir e fechar.
+                                                         Agendar vistoria, conferir
+                                                                                      Checklist de
+ Encerramento de              Aviso de saída e           encargos, reparos,                                      Contas / Manutenção /
+                                                                                      encerramento e acerto
+ locação                      devolução de chaves        acertos e comunicação                                   Contratos / Financeiro
+                                                                                      documentado.
+                                                         final.
+                                                         Cadastrar, classificar,      Base mestra,
+ Fornecedores e               Demanda, contrato,         conferir documento,          documento-fonte e          Gestor solicitante /
+ despesas                     fatura ou boleto           centro de custo,             comprovante de             Financeiro / Direção
+                                                         vencimento e aprovação.      pagamento.
+
+
+
+8.1 Regra comum de encerramento de demanda
+Nenhuma demanda deve ser marcada como concluída apenas porque houve contato ou encaminhamento. O registro de
+conclusão deve conter, conforme aplicável: providência tomada, responsável, data, documento ou evidência, situação final e
+confirmação ao solicitante.
+Exceções à regra e forma de aprovação:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+9. MODELO PADRÃO DE POP
+Cada POP operacional deverá ser mantido como documento controlado próprio, ligado a este manual por código e versão. O
+modelo abaixo pode ser copiado para novos procedimentos.
+ Campo de cabeçalho                                                    Preenchimento
+ Empresa                                                               Marcos Otero Imóveis / MLO Administradora de Imóveis
+ Título do POP                                                         ________________________________________________
+ Código                                                                POP-____
+                                                                       ________ / ☐ minuta ☐ em validação ☐ aprovado/vigente ☐
+ Versão / status
+                                                                       obsoleto
+ Elaboração / setor                                                    ________________________________________________
+ Conferência                                                           ________________________________________________
+ Revisão 1                                                             ________________________________________________
+ Revisão 2                                                             ________________________________________________
+ Aprovação                                                             ________________________________________________
+ Data de emissão / vigência                                            ________________________________________________
+ Próxima revisão                                                       ________________________________________________
+
+
+
+9.1 Objetivo
+Qual resultado o procedimento busca assegurar?
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.2 Escopo
+Quais atividades, setores, pessoas e situações estão incluídos/excluídos?
+                      DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 12 / 24>
+                                       MARCOS OTERO IMÓVEIS | PROJETO 2027
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.3 Definições e sistemas
+Termos, sistemas e documentos utilizados.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.4 Responsabilidades e alçadas
+Quem executa, confere, aprova, acompanha e substitui.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.5 Entradas e requisitos
+Solicitação, documentos, dados e condições necessários.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.6 Procedimento passo a passo
+Etapas numeradas com responsável, prazo, controle, exceção e evidência.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.7 Prazos / SLA
+Prazo por tipo de ocorrência, forma de contagem e regra de escalonamento.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.8 Registros obrigatórios
+Sistema, campos, anexos, retenção e localização oficial.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.9 Indicadores
+Nome, fórmula, fonte, frequência, meta, responsável e reação ao desvio.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.10 Riscos e contingência
+Falhas possíveis, prevenção, resposta e continuidade.
+
+                   DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 13 / 24>
+                                             MARCOS OTERO IMÓVEIS | PROJETO 2027
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.11 Treinamento
+Quem precisa ser treinado, como verificar eficácia e registrar.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.12 Anexos
+Formulários, mensagens aprovadas, checklists e fluxogramas.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+9.13 Histórico de revisão
+Versão, data, mudança, elaboração, conferência e aprovação.
+Conteúdo / decisão:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+10. POP RECEPÇÃO — ESTADO ATUAL E FECHAMENTO
+Status inicial recuperado: documento estruturado para validação. Há conteúdo sobre triagem, registro de demandas, chaves,
+placas, visitantes e abertura/fechamento. A aprovação final, metas e itens de validação devem ser confirmados.
+      Manter registro de cada demanda com categoria, solicitante, responsável, prazo, providência e situação.
+      Registrar a passagem para outro setor e acompanhar até haver evidência de encerramento.
+      Controlar chaves, placas, visitantes e rotinas de abertura/fechamento conforme procedimento aprovado.
+      Definir tratamento para urgências, reclamações, contatos sem retorno e falhas de sistema.
+    Item a validar                                                Opções / campo manual
+    Canal oficial para registrar demanda                          ☐ Bitrix ☐ outro: ______________________________
+    Responsável por monitorar fila e pendências                   _______________________________________________
+    Prazo de primeira resposta                                    _______________________________________________
+    Critério para considerar demanda encerrada                    _______________________________________________
+    Metas / KPIs aprovados                                        _______________________________________________
+    Data e autoridade de aprovação                                _______________________________________________
+
+
+Pendências do Anexo de Validação do POP Recepção:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+11. POP SETOR DE CONTAS — ESTADO ATUAL E FECHAMENTO
+Status inicial recuperado: POP estruturado, em validação. O material menciona portais de administradoras, WhatsApp, e-mail,
+Vista Locação, Bitrix e Excel. Os textos integrais dos prompts originais para proprietários e inquilinos não foram recuperados
+no material disponível e não serão inventados.
+
+
+                        DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 14 / 24>
+                                               MARCOS OTERO IMÓVEIS | PROJETO 2027
+11.1 Controles mínimos a validar
+      Registrar solicitação, imóvel/contrato quando aplicável, solicitante, data, documentos e responsável.
+      Controlar prazo de retorno e acompanhar pendências com registro das tentativas.
+      Conferir a informação antes de comunicar valores, providências ou decisões.
+      Definir quais dados são registrados em Vista Locação, Bitrix e Excel para evitar duplicidade e lacunas.
+      Escalar divergências financeiras, falta de documentação e ausência de retorno conforme matriz aprovada.
+      Não encerrar a solicitação sem registrar a solução ou o motivo pelo qual permanece pendente.
+    Decisão / validação                                           Resposta manual
+    Prazo de primeiro retorno                                     _______________________________________________
+    Periodicidade de acompanhamento de pendências                 _______________________________________________
+    Quando escalar para Supervisão de Locação                     _______________________________________________
+    Qual sistema é a fonte oficial por tipo de informação         _______________________________________________
+    Quem confere lançamentos e documentos                         _______________________________________________
+    Localização dos prompts originais                             _______________________________________________
+
+
+Texto original para proprietários — inserir literalmente após recuperação:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+Texto original para inquilinos — inserir literalmente após recuperação:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+12. POP MANUTENÇÃO — MODELO PARA DESENVOLVIMENTO
+Status inicial recuperado: há descrição de processo e riscos na matriz, mas não foi comprovado um POP final aprovado. O
+conteúdo abaixo é uma estrutura para completar, não uma regra operacional já aprovada.
+24. Receber e registrar a solicitação, identificando imóvel, solicitante, ocorrência, data e evidências disponíveis.
+25. Classificar prioridade e risco, com critérios objetivos aprovados para urgência e segurança.
+26. Definir necessidade de vistoria, orçamento e autorização conforme alçada.
+27. Selecionar fornecedor e registrar escopo, preço, prazo e autorização.
+28. Acompanhar agendamento, acesso ao imóvel, execução e eventuais mudanças de escopo.
+29. Conferir serviço executado e documentação; registrar pendências ou retrabalho.
+30. Comunicar as partes envolvidas, obter retorno de satisfação quando aplicável e encerrar com evidência.
+    Campo de validação                                            Resposta manual
+    Categorias de prioridade e critérios                          _______________________________________________
+    Quem autoriza orçamento / exceções                            _______________________________________________
+    SLA de primeira resposta por prioridade                       _______________________________________________
+    Prazo-alvo por tipo de serviço                                _______________________________________________
+    Critério de conferência e aceite                              _______________________________________________
+    Indicador de tempo e satisfação                               _______________________________________________
+
+
+Exceções, emergências e escalonamento:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+                         DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 15 / 24>
+                                              MARCOS OTERO IMÓVEIS | PROJETO 2027
+13. POP ENCERRAMENTO DE LOCAÇÃO — MODELO PARA
+DESENVOLVIMENTO
+Status inicial recuperado: processo identificado na jornada de locação, mas é necessário confirmar o POP formal vigente.
+Prazos citados em conversas anteriores devem ser reconciliados com contratos, legislação aplicável e regras aprovadas
+antes de serem publicados como padrão.
+31. Receber aviso de saída, registrar data e confirmar requisitos contratuais e comunicações necessárias.
+32. Orientar sobre entrega de chaves, vistoria, documentos e eventuais obrigações finais.
+33. Agendar e realizar vistoria, registrando evidências e divergências em relação à vistoria inicial.
+34. Consolidar leituras e encargos aplicáveis, incluindo água, energia, condomínio e outros itens pertinentes.
+35. Definir reparos, orçamentos, autorizações e responsabilidades conforme contrato e regras aplicáveis.
+36. Conferir acerto financeiro, valores pendentes, caução ou garantia quando aplicável e alçadas de aprovação.
+37. Comunicar o resultado, registrar documentos, providências e pendências remanescentes.
+38. Encerrar somente após checklist completo ou registrar formalmente exceção, pendência e responsável.
+ Campo de validação                                                    Resposta manual
+ Prazo de aviso e forma de contagem                                    _______________________________________________
+ Prazo de agendamento da vistoria                                      _______________________________________________
+ Checklist obrigatório de chaves e leituras                            _______________________________________________
+ Tratamento de reparos e divergências                                  _______________________________________________
+ Responsável pelo acerto financeiro                                    _______________________________________________
+ Critério de encerramento definitivo                                   _______________________________________________
+
+
+Exceções e aprovações necessárias:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+14. COMERCIAL, SDR, CRM, GARANTIAS E COMISSÕES
+14.1 Funil de leads
+A jornada preliminar inclui recebimento do lead, registro, qualificação, distribuição, contato, visita, proposta, análise/garantia,
+contrato e fechamento. A política final deve identificar responsável por etapa, SLA, campos obrigatórios, tentativas de contato,
+motivo de perda e reativação.
+                               Responsável por
+ Etapa                                                   Prazo / SLA              Registro oficial         Critério de passagem
+                               função
+ Recebimento e registro        ____________              ____________             ____________             ____________
+ Qualificação                  ____________              ____________             ____________             ____________
+ Distribuição / roleta         ____________              ____________             ____________             ____________
+ Contato e agendamento         ____________              ____________             ____________             ____________
+ Visita / proposta             ____________              ____________             ____________             ____________
+ Crédito / garantia            ____________              ____________             ____________             ____________
+ Contrato / fechamento         ____________              ____________             ____________             ____________
+ Perda / remarketing           ____________              ____________             ____________             ____________
+
+
+
+14.2 Sistemas
+Loft e Bitrix aparecem nos materiais do projeto. A definição de fonte oficial deve ser feita por tipo de informação, para evitar
+duplicidade, registros divergentes ou encerramento sem evidência.
+                                                                                                     Responsável pela qualidade
+ Informação / processo                 Sistema oficial                 Campos obrigatórios
+                                                                                                     do dado
+
+                         DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 16 / 24>
+                                                 MARCOS OTERO IMÓVEIS | PROJETO 2027
+    Lead de locação                        ____________               ____________                   ____________
+    Lead de venda                          ____________               ____________                   ____________
+    Solicitação operacional                ____________               ____________                   ____________
+    Comunicação com
+                                           ____________               ____________                   ____________
+    proprietário/inquilino
+    Indicadores e relatórios               ____________               ____________                   ____________
+
+
+14.3 Garantias locatícias
+A matriz comparativa deve reunir, para cada garantidora/seguradora utilizada, critérios de aceitação, documentação, renda,
+restrições, custos, coberturas, limites, inadimplência, acionamento, exoneração e encerramento. Dados comerciais devem ser
+conferidos com fontes atuais.
+    Garantidora /                                                     Custos /             Acionamento /        Fonte e data de
+                               Critérios            Documentos
+    produto                                                           coberturas           restrições           conferência
+    ____________               ____________         ____________      ____________         ____________         ____________
+    ____________               ____________         ____________      ____________         ____________         ____________
+    ____________               ____________         ____________      ____________         ____________         ____________
+
+
+
+14.4 Política de comissões
+Há cenários e parâmetros discutidos anteriormente, incluindo percentuais sobre captação e fechamento. Eles não devem ser
+tratados como política aprovada sem validação final de elegibilidade, base de cálculo, momento de pagamento, estornos,
+metas e exceções.
+Política final aprovada — critérios, percentuais e base de cálculo:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+Aprovação da Direção e data:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+15. FINANCEIRO, CONTAS, COBRANÇA E RECONFERÊNCIA
+15.1 Princípios de controle
+      Separar, sempre que viável, execução, conferência, aprovação e acompanhamento.
+      Vincular lançamentos a documentos-fonte e evidências de pagamento/recebimento.
+      Manter critérios claros para despesas fixas, variáveis, eventuais, tributos e licenças.
+      Registrar divergências, responsável pela solução, prazo e evidência de correção.
+      Manter a janela de reconferência entre os dias 20 e 30 como rotina registrada no projeto, sujeita à validação do fluxo
+       definitivo.
+
+15.2 Reconferência entre os dias 20 e 30
+                                                                                   Aprova / decide
+    Etapa                          Executa                 Confere                                         Evidência
+                                                                                   divergência
+    Preparar base de
+                                   ____________            ____________            ____________            ____________
+    lançamentos
+    Conferir condomínios e
+                                   ____________            ____________            ____________            ____________
+    vencimentos
+    Conferir água em nome
+    do proprietário quando         ____________            ____________            ____________            ____________
+    aplicável
+
+                             DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 17 / 24>
+                                           MARCOS OTERO IMÓVEIS | PROJETO 2027
+ Conferir valores, rateios
+                                ____________            ____________                   ____________                 ____________
+ e documentos
+ Registrar e tratar
+                                ____________            ____________                   ____________                 ____________
+ divergências
+ Fechar ciclo e reportar
+                                ____________            ____________                   ____________                 ____________
+ resultados
+
+
+
+15.3 Cobrança
+A base mestra registra que Cobrança é uma das áreas mais desenvolvidas anteriormente, com missão de contribuir para a
+saúde financeira e a qualidade da administração por meio do acompanhamento e recuperação de valores em atraso. A ficha
+final deve detalhar procedimentos, prazos, comunicação, recorrências, negociação, escalonamento, limites e indicadores.
+ Controle de cobrança                                                  Regra aprovada / preencher
+ Gatilho de início e lista de títulos                                  _______________________________________________
+ Cadência de contatos e canais                                         _______________________________________________
+ Alçada para negociação / acordo                                       _______________________________________________
+ Critério de escalonamento jurídico                                    _______________________________________________
+ Registro obrigatório e prova de contato                               _______________________________________________
+ Indicadores e frequência de revisão                                   _______________________________________________
+
+
+
+15.4 Pagamentos e aprovação de despesas
+ Etapa                                         Controle obrigatório                             Responsável / alçada
+                                               Motivo, fornecedor, centro de custo e
+ Solicitação                                                                                    ____________
+                                               orçamento.
+                                               Contrato/pedido, nota/fatura, boleto,
+ Conferência documental                                                                         ____________
+                                               vencimento e dados do favorecido.
+                                               Dentro da alçada ou encaminhamento à
+ Aprovação                                                                                      ____________
+                                               Direção para exceção.
+                                               Execução por pessoa autorizada e
+ Pagamento                                                                                      ____________
+                                               comprovante preservado.
+                                               Conferência entre lançamento, documento
+ Conciliação                                                                                    ____________
+                                               e movimento bancário.
+                                               Salvar na localização oficial, com referência
+ Arquivo                                                                                        ____________
+                                               rastreável.
+
+
+
+
+16. FORNECEDORES, CUSTOS, DESPESAS E ORÇAMENTO
+Existe uma base preliminar de fornecedores e despesas, mas os cadastros, valores, periodicidades e classificações precisam
+ser conferidos com documentos-fonte. A presença de um item em uma lista não comprova a correção do valor ou da
+classificação.
+ Campo obrigatório                                                     Orientação
+ Fornecedor / razão social                                             Conferir em documento ou cadastro confiável.
+ Serviço contratado                                                    Descrever objetivamente o que é fornecido.
+                                                                       Fixa, variável, eventual, tributo, licença ou outra categoria
+ Categoria
+                                                                       aprovada.
+ Centro de custo / setor atendido                                      Confirmar quem utiliza o serviço e como é apropriado.
+                                                                       Registrar valor comprovado, data-base e eventual imposto/taxa
+ Valor e moeda
+                                                                       incluída.
+ Periodicidade / vencimento                                            Mensal, anual, por demanda ou outra; confirmar calendário.
+ Contrato / renovação / reajuste                                       Indicar referência, prazo e condição de renovação quando houver.
+ Responsável pela conferência                                          Setor/função, não nome pessoal no POP.
+ Documento-fonte                                                       Fatura, boleto, contrato, nota fiscal ou comprovante.
+ Status e pendências                                     Confirmado, pendente de documento, divergente ou encerrado.
+                       DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 18 / 24>
+                                       MARCOS OTERO IMÓVEIS | PROJETO 2027
+
+
+
+ Fornecedor /                        Valor                                                 Documento-       Pendência /
+                   Categoria                           Periodicidade     Centro de custo
+ despesa                             confirmado                                            fonte            próxima ação
+ ____________      ____________      ____________      ____________      ____________      ____________     ____________
+ ____________      ____________      ____________      ____________      ____________      ____________     ____________
+ ____________      ____________      ____________      ____________      ____________      ____________     ____________
+ ____________      ____________      ____________      ____________      ____________      ____________     ____________
+ ____________      ____________      ____________      ____________      ____________      ____________     ____________
+
+
+Critérios oficiais de classificação de despesas e data de aprovação:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+17. INDICADORES, METAS E REAÇÃO A DESVIOS
+A matriz executiva já identificou indicadores prioritários, mas diversos campos de meta, fórmula e responsável ainda precisam
+ser definidos. Indicadores devem ser poucos o suficiente para permitir acompanhamento consistente e suficientemente claros
+para gerar ação.
+                   Definição /                                                                              Ação quando
+ Indicador                           Fonte             Frequência        Responsável       Meta aprovada
+                   fórmula                                                                                  fora da meta
+ Tempo de
+                   _____________     _____________     _____________     _____________     _____________    _____________
+ primeira
+                   ___               ___               ___               ___               ___              ___
+ resposta
+ Tempo de
+                   _____________     _____________     _____________     _____________     _____________    _____________
+ resolução /
+                   ___               ___               ___               ___               ___              ___
+ encerramento
+ Demandas
+                   _____________     _____________     _____________     _____________     _____________    _____________
+ vencidas /
+                   ___               ___               ___               ___               ___              ___
+ pendentes
+ Satisfação do     _____________     _____________     _____________     _____________     _____________    _____________
+ cliente           ___               ___               ___               ___               ___              ___
+ Conversão de      _____________     _____________     _____________     _____________     _____________    _____________
+ leads             ___               ___               ___               ___               ___              ___
+ Contratos         _____________     _____________     _____________     _____________     _____________    _____________
+ fechados          ___               ___               ___               ___               ___              ___
+ Inadimplência /   _____________     _____________     _____________     _____________     _____________    _____________
+ recuperação       ___               ___               ___               ___               ___              ___
+ Erros /
+                   _____________     _____________     _____________     _____________     _____________    _____________
+ retrabalho
+                   ___               ___               ___               ___               ___              ___
+ financeiro
+ Prazo de          _____________     _____________     _____________     _____________     _____________    _____________
+ manutenção        ___               ___               ___               ___               ___              ___
+ Conformidade      _____________     _____________     _____________     _____________     _____________    _____________
+ de treinamento    ___               ___               ___               ___               ___              ___
+
+
+
+17.1 Tratamento de desvios
+39. Registrar o desvio com data, processo, evidência e impacto.
+40. Conter o problema imediato quando necessário.
+41. Identificar causa provável e, quando apropriado, causa-raiz.
+42. Definir ação, responsável por função, prazo e recursos.
+43. Verificar conclusão com evidência.
+44. Verificar eficácia após período adequado e registrar se o problema voltou a ocorrer.
+45. Escalar desvios sistêmicos, recorrentes ou fora da alçada.
+                   DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 19 / 24>
+                                           MARCOS OTERO IMÓVEIS | PROJETO 2027
+18. RISCOS, NÃO CONFORMIDADES E AÇÕES CORRETIVAS
+ Processo /        Causa /                            Controle         Resposta /                                          Evidência /
+                                    Impacto                                              Responsável      Prazo
+ risco             cenário                            preventivo       contingência                                        eficácia
+                                                                       Solicitar
+                                                                       correção
+                                                                       imediata à TI,
+                                                                       registrar
+                                                                       ocorrência,
+ Acesso            Permissão                          Permissões                                                           Registro da
+                                                                       identificar                        Imediato
+ indevido a        inadequada       Exposição de      individuais e                      TI + gestor da                    ocorrência,
+                                                                       alcance e                          conforme
+ documento         ou falha de      informação.       revisão de                         área                              correção e
+                                                                       comunicar                          procedimento
+ confidencial      controle.                          acessos.                                                             verificação.
+                                                                       gestor
+                                                                       responsável e
+                                                                       Gerência
+                                                                       Administrativo
+                                                                       -Financeira.
+                                                      Fila             Redistribuir
+ Lead sem                           Perda de          monitorada,      conforme
+                   Falha de
+ contato ou                         oportunidade      campos           alçada,           ___________      ___________      ___________
+                   registro ou
+ sem próximo                        e experiência     obrigatórios e   registrar         _                _                _
+                   distribuição.
+ passo                              ruim.             alertas          causa e
+                                                      aprovados.       revisar regra.
+                                                                       Bloquear
+                   Dados
+                                    Erro de                            conclusão até
+ Divergência       incompletos,                       Reconferência
+                                    repasse/cobra                      esclarecer;       ___________      ___________      ___________
+ financeira /      prazo ou                           e evidência
+                                    nça e                              escalar           _                _                _
+ rateio            conferência                        documental.
+                                    retrabalho.                        conforme
+                   insuficiente.
+                                                                       alçada.
+                   Falta de                           Classificação    Escalonar,
+                   orçamento,       Risco ao          de prioridade    informar
+ Atraso em                                                                               ___________      ___________      ___________
+                   acesso ou        imóvel e          e                partes e
+ manutenção                                                                              _                _                _
+                   acompanham       insatisfação.     acompanham       registrar plano
+                   ento.                              ento.            de ação.
+                                                                       Retirar versão
+                   Falta de                                            obsoleta,
+ Documento                          Execução
+                   controle de                        Lista mestra e   comunicar         ___________      ___________      ___________
+ obsoleto em                        incorreta / não
+                   versão ou                          local oficial.   usuários e        _                _                _
+ uso                                conformidade.
+                   retirada.                                           avaliar
+                                                                       impacto.
+                                                                       Ativar
+                                                      Matriz de
+ Dependência       Ausência sem                                        substituto
+                                    Interrupção de    substituição e                     ___________      ___________      ___________
+ de pessoa-        substituto                                          autorizado e
+                                    processo.         treinamento                        _                _                _
+ chave             habilitado.                                         registrar
+                                                      cruzado.
+                                                                       transição.
+
+
+Outros riscos prioritários identificados pela Direção:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+19. AUDITORIA INTERNA E VERIFICAÇÃO
+A auditoria interna deve avaliar se os processos definidos são executados conforme planejado e se os controles funcionam. O
+programa, os critérios, a frequência e a independência dos avaliadores devem ser formalizados. A auditoria não deve ser
+confundida com a simples conferência do próprio trabalho executado.
+                     Critério /          Avaliador                                                   Ação /              Verificação de
+ Processo / área                                             Data prevista       Constatações
+                     documentos          independente                                                responsável         eficácia
+ ____________        ____________        ____________        ____________        ____________        ____________        ____________
+ ____________        ____________        ____________        ____________        ____________        ____________        ____________
+ ____________        ____________        ____________        ____________        ____________        ____________        ____________
+
+
+
+                      DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 20 / 24>
+                                     MARCOS OTERO IMÓVEIS | PROJETO 2027
+Critérios para seleção de avaliadores e independência:
+________________________________________________________________________________________
+________________________________________________________________________________________
+Periodicidade do programa de auditoria:
+________________________________________________________________________________________
+
+
+
+20. PLANO DE IMPLANTAÇÃO DO PROJETO 2027
+Os prazos abaixo são referências de organização e não compromissos aprovados, salvo confirmação expressa da Direção.
+Ajustar após avaliação de capacidade e dependências.
+                                                           Responsável
+                                       Dependência /                                          Evidência de
+ Prioridade       Entrega                                  por               Prazo sugerido                       Status
+                                       próximo passo                                          conclusão
+                                                           função/setor
+                                       Resolver
+                                       interface entre
+                                                                                              Organograma
+                  Consolidar           Gerência
+                                                           Direção +                          aprovado e          Em andamento /
+ P1               organograma e        Comercial e                           30/10/2026
+                                                           Gerências                          matriz de           validar
+                  alçadas              Supervisão
+                                                                                              alçadas.
+                                       Comercial de
+                                       Locação.
+                                       Resolver
+                  Fechar POP
+                                       anexos, prazos,     Setores +
+                  Recepção e                                                                  POPs aprovados
+ P1                                    responsáveis,       Supervisão de     30/10/2026                           Em validação
+                  POP Setor de                                                                e versão vigente.
+                                       metas e             Locação
+                  Contas
+                                       aprovação.
+                                       Definir códigos,
+                                                           Gerência                           Planilha
+                  Criar lista mestra   versão, status,
+ P1                                                        Administrativo-   03/11/2026       preenchida e        Pendente
+                  de documentos        aprovadores e
+                                                           Financeira + TI                    controlada.
+                                       local oficial.
+                                       Conciliar           Gerência
+                  Conferir
+                                       registros com       Administrativo-                    Base validada
+ P1               fornecedores e                                             05/11/2026                           Em andamento
+                                       documentos-         Financeira +                       com evidências.
+                  despesas
+                                       fonte.              setores
+                                       Definir titular,
+                  Formalizar                                                                  Matriz aprovada
+                                       substituto,         Gerência +
+ P1               matriz de                                                  05/11/2026       e treinamentos      Pendente
+                                       escopo, limites e   supervisões
+                  substituição                                                                registrados.
+                                       acessos.
+                                       Fórmula, fonte,
+                                                                                              Matriz de
+                  Definir KPIs e       linha de base,      Gerência +
+ P1                                                                          05/11/2026       indicadores         Em andamento
+                  metas                frequência e        gestores
+                                                                                              aprovada.
+                                       reação.
+                  Elaborar POP         Mapear fluxo
+                                                                                              POPs aprovados
+                  Manutenção e         real, controles,    Supervisão de
+ P1                                                                          05/11/2026       e treinamento       Pendente
+                  POP                  prazos e            Locação
+                                                                                              realizado.
+                  Encerramento         evidências.
+                                       Preencher
+                  Aprovar Missão,      proposta e                                             Registro de
+ P2                                                        Direção           A definir                            Pendente
+                  Visão e Valores      deliberar                                              aprovação.
+                                       formalmente.
+                                       Validar base,
+                                                                                              Política
+                  Aprovar política     elegibilidade,      Direção +
+ P2                                                                          A definir        assinada/aprova     Validar
+                  de comissões         pagamento e         Gerências
+                                                                                              da.
+                                       exceções.
+                                       Conferir
+                                                           Supervisão
+                                       condições atuais
+                  Concluir matriz                          Comercial de                       Matriz com fonte
+ P2                                    das                                   A definir                            Pendente
+                  de garantias                             Locação +                          e data.
+                                       seguradoras/gar
+                                                           Contratos
+                                       antidoras.
+                  Estruturar           Definir
+                                                           Direção +
+                  auditoria interna    programa,                                              Programa e
+ P2                                                        coordenação da    A definir                            Pendente
+                  e análise            critérios e                                            atas/registros.
+                                                           qualidade
+                  gerencial            registros.
+
+
+                  DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 21 / 24>
+                                           MARCOS OTERO IMÓVEIS | PROJETO 2027
+20.1 Registro de reunião e decisões
+                                                        Alternativas                                             Evidência /
+                                         Decisão
+ Data / reunião      Tema                               rejeitadas /          Responsável       Prazo            acompanhamen
+                                         tomada
+                                                        motivo                                                   to
+ ____________        ____________        ____________   ____________          ____________      ____________     ____________
+ ____________        ____________        ____________   ____________          ____________      ____________     ____________
+ ____________        ____________        ____________   ____________          ____________      ____________     ____________
+
+
+
+20.2 Plano de ação — 5W2H
+                                                                              Quem                               Recursos /
+ O quê?              Por quê?            Onde?          Quando?                                 Como?
+                                                                              (função/setor)?                    custo
+ ____________        ____________        ____________   ____________          ____________      ____________     ____________
+ ____________        ____________        ____________   ____________          ____________      ____________     ____________
+ ____________        ____________        ____________   ____________          ____________      ____________     ____________
+
+
+
+20.3 Análise SWOT — formulário
+ Forças (internas)                                                 Fraquezas (internas)
+ ____________________________________                              ____________________________________
+ ____________________________________                              ____________________________________
+ ____________________________________                              ____________________________________
+
+
+ Oportunidades (externas)                                          Ameaças (externas)
+ ____________________________________                              ____________________________________
+ ____________________________________                              ____________________________________
+ ____________________________________                              ____________________________________
+
+
+
+20.4 Cronograma tipo Gantt — formulário
+ Entrega /        Responsáv
+                                Início        Fim         Out/26          Nov/26          Dez/26        Jan/27      Status
+ atividade        el
+ __________       __________
+                                ______        ______      ☐               ☐               ☐             ☐           ________
+ ______           __
+ __________       __________
+                                ______        ______      ☐               ☐               ☐             ☐           ________
+ ______           __
+ __________       __________
+                                ______        ______      ☐               ☐               ☐             ☐           ________
+ ______           __
+ __________       __________
+                                ______        ______      ☐               ☐               ☐             ☐           ________
+ ______           __
+
+
+
+
+21. FORMULÁRIOS E CHECKLISTS
+21.1 Checklist de aprovação de documento
+☐ O objetivo e o escopo estão claros.
+☐ Responsabilidades, conferência, aprovação e substituição estão definidos.
+☐ Prazos e critérios de escalonamento foram validados.
+☐ Sistemas e fonte oficial de informação estão identificados.
+☐ Registros e evidências de conclusão estão definidos.
+☐ Riscos, exceções e contingências foram avaliados.
+☐ Indicadores e metas foram aprovados ou explicitamente marcados como pendentes.
+
+                     DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 22 / 24>
+                                     MARCOS OTERO IMÓVEIS | PROJETO 2027
+☐ O documento foi conferido por função autorizada.
+☐ A aprovação, versão, data de vigência e local oficial foram registrados.
+☐ A equipe afetada foi treinada e a eficácia do treinamento foi registrada.
+☐ Versões obsoletas foram retiradas dos pontos de uso ou identificadas.
+
+21.2 Checklist de passagem de função / ausência
+☐ Atividades em andamento listadas com prazo e situação.
+☐ Contatos e documentos necessários identificados sem compartilhar credenciais pessoais.
+☐ Acessos autorizados conferidos pelo gestor/TI.
+☐ Limites de decisão e temas que exigem escalonamento explicados.
+☐ Pendências críticas e riscos comunicados.
+☐ Substituto treinado ou orientado e registro de transição concluído.
+☐ No retorno, titular recebe atualização e confirma a retomada.
+
+21.3 Checklist de ocorrência / não conformidade
+ Campo                                                              Registro
+ Número / data                                                      _______________________________________________
+ Processo / área                                                    _______________________________________________
+                                                                    _______________________________________________
+ Descrição factual e evidência
+                                                                    _______________________________________________
+ Impacto / risco imediato                                           _______________________________________________
+ Contenção imediata                                                 _______________________________________________
+ Causa identificada                                                 _______________________________________________
+ Ação corretiva / responsável por função                            _______________________________________________
+ Prazo e recursos                                                   _______________________________________________
+ Evidência de conclusão                                             _______________________________________________
+ Verificação de eficácia / data                                     _______________________________________________
+ Encerramento autorizado por                                        _______________________________________________
+
+
+
+21.4 Registro de reclamação e comunicação intersetorial
+                    Solicitante /                                                                    Providência /
+ Data                               Processo         Descrição      Responsável       Prazo                          Status
+                    canal                                                                            evidência
+ ________           ________        ________         ________       ________          ________       ________        ________
+ ________           ________        ________         ________       ________          ________       ________        ________
+
+
+
+21.5 Folha de decisão manual
+Marque a opção aplicável, acrescente observações e encaminhe a folha para digitalização e incorporação à revisão
+controlada do manual.
+ Tema                               Opção 1                         Opção 2                          Outra decisão / observação
+                                                                                                     _________________________
+ Missão                             ☐ Aprovar proposta manuscrita   ☐ Solicitar nova redação
+                                                                                                     _______
+                                                                                                     _________________________
+ Visão                              ☐ Aprovar proposta manuscrita   ☐ Solicitar nova redação
+                                                                                                     _______
+                                                                                                     _________________________
+ Valores                            ☐ Aprovar lista manuscrita      ☐ Solicitar nova lista
+                                                                                                     _______
+                                                                                                     _________________________
+ Organograma                        ☐ Aprovar após ajustes          ☐ Rever estrutura
+                                                                                                     _______
+                                                                                                     _________________________
+ KPIs                               ☐ Aprovar metas propostas       ☐ Manter em validação
+                                                                                                     _______
+ Treinamento                        ☐ Fluxo proposto adequado       ☐ Alterar periodicidade/método   _________________________
+
+                      DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 23 / 24>
+                                     MARCOS OTERO IMÓVEIS | PROJETO 2027
+                                                                                                 _______
+                                                                                                 _________________________
+ Avaliação de desempenho      ☐ Modelo adequado               ☐ Rever critérios
+                                                                                                 _______
+
+
+Outras decisões e observações:
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+________________________________________________________________________________________
+Nome/função de quem deliberou e data:
+________________________________________________________________________________________
+________________________________________________________________________________________
+
+
+
+22. PENDÊNCIAS DOCUMENTAIS CONHECIDAS
+                                                                                                 Evidência de conclusão
+ ID                           Pendência                       O que falta para fechar
+                                                                                                 esperada
+                                                              Incorporar decisões recentes e
+                                                              resolver interface Comercial /     Arquivo aprovado, data e
+ 01                           Organograma final
+                                                              Supervisão Comercial de            versão.
+                                                              Locação.
+                                                              Redação e aprovação formal da
+ 02                           Missão, visão e valores                                            Registro de aprovação.
+                                                              Direção.
+                                                              Elaborar e aprovar texto
+ 03                           Política da qualidade           alinhado à empresa e ao            Política vigente e comunicada.
+                                                              sistema de gestão.
+                                                              Código, versão, status,
+ 04                           Lista mestra documental         responsáveis, aprovação,           Planilha controlada.
+                                                              vigência e local oficial.
+                                                              Fichas formais para as funções
+ 05                           Descrições de cargos                                               Fichas revisadas e aprovadas.
+                                                              relevantes.
+                                                              Titulares, substitutos, limites,   Matriz aprovada e evidências de
+ 06                           Matriz de substituição
+                                                              acessos e transição.               treinamento.
+                                                              Registros e verificação de
+ 07                           Treinamento                                                        Matriz e registros individuais.
+                                                              eficácia.
+                                                              Critérios, periodicidade,
+ 08                           Avaliação de desempenho         formulário e planos de             Procedimento e registros.
+                                                              desenvolvimento.
+                                                              Resolver anexos e validar
+ 09                           POPs Recepção e Contas                                             Versões vigentes.
+                                                              prazos, indicadores e alçadas.
+                              Prompts originais do Setor de   Recuperar textos literais de       Fonte original anexada e
+ 10
+                              Contas                          proprietários e inquilinos.        conferida.
+                                                              Confirmar processo real,
+ 11                           POP Manutenção                                                     POP aprovado.
+                                                              alçadas, prazos e evidências.
+                                                              Consolidar checklist, prazos,
+ 12                           POP Encerramento                                                   POP aprovado.
+                                                              acerto e evidências.
+                                                              Validar percentuais,
+ 13                           Política de comissões           elegibilidade, pagamento e         Política aprovada.
+                                                              exceções.
+                                                              Conferir regras atuais das
+ 14                           Matriz de garantias                                                Matriz com fontes e datas.
+                                                              garantidoras e seguradoras.
+                                                              Conferir cadastros, valores,
+ 15                           Fornecedores e despesas         periodicidade, documentos e        Base conciliada.
+                                                              categorias.
+
+ 16                           KPIs e metas                    Definir fórmulas, fontes,          Matriz aprovada.
+                                                              frequência, linha de base e
+
+                  DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
+<PARSED TEXT FOR PAGE: 24 / 24>
+                                          MARCOS OTERO IMÓVEIS | PROJETO 2027
+                                                                    metas.
+                                                                    Definir programa, critérios,
+    17                             Auditoria interna                                                 Programa e relatórios.
+                                                                    independência e registros.
+                                                                    Documentar verificação,
+    18                             Backup e acessos                 recuperação e revisão de         Logs/testes/checklists.
+                                                                    permissões.
+                                                                    Avaliar lacunas e manter plano
+    19                             Preparação ISO                   de implementação; não declarar   Análise de lacunas e plano.
+                                                                    certificação sem evidência.
+
+
+
+
+23. REGRAS DE CONTINUIDADE DO MANUAL
+        Este documento é a base de consolidação do Projeto 2027; novas decisões devem ser registradas aqui ou referenciadas
+         por código e versão.
+        Não apagar decisões anteriores sem registrar motivo, data, responsável e impacto nos documentos relacionados.
+        Não converter propostas em regras vigentes sem aprovação explícita.
+        Não inventar conteúdo de documentos originais que não foram recuperados.
+        Não registrar nomes pessoais em campos de responsabilidade de POP quando a regra do projeto determina
+         setor/função.
+        Toda alteração deve preservar histórico e indicar quais POPs, formulários, treinamentos e indicadores são afetados.
+        A conclusão de uma pendência exige evidência verificável; a mera menção em conversa não prova implementação.
+        Os prazos sugeridos devem ser confirmados pela Direção e ajustados à capacidade real da equipe.
+
+
+
+24. TERMO DE REVISÃO E APROVAÇÃO
+Ao assinar, os responsáveis confirmam que revisaram o conteúdo indicado, identificaram os campos ainda pendentes e
+aprovaram somente as partes expressamente autorizadas. A assinatura não deve ser interpretada como aprovação
+automática de todos os anexos ou de todos os procedimentos ainda em validação.
+    Etapa                    Nome / função             Assinatura                 Data                      Escopo / observações
+    Elaboração               ________________          ________________           ________                  ________________
+    Conferência              ________________          ________________           ________                  ________________
+    Revisão 1                ________________          ________________           ________                  ________________
+    Revisão 2                ________________          ________________           ________                  ________________
+    Aprovação da Direção     ________________          ________________           ________                  ________________
+
+
+
+
+                       DOCUMENTO-MESTRE EM CONSTRUÇÃO — confirmar versão vigente no controle documental
