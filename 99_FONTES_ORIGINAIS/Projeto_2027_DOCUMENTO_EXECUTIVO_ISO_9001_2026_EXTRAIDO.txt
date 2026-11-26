@@ -1,0 +1,149 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PROJETO 2027 – MARCOS OTERO IMÓVEIS
+SISTEMA DE GESTÃO POR PROCESSOS • ISO 9001:2026
+Documento executivo para validação da direção — 01/10/2026
+1. Direcionadores oficiais
+MISSÃO
+Disponibilizar imóveis e serviços de excelência, buscando sempre maximizar a satisfação dos nossos clientes.
+VISÃO
+Ser reconhecida pelo mercado como a melhor empresa de negócios imobiliários da região sul.
+VALORES
+Satisfação dos clientes.
+Respeito às pessoas e ao meio ambiente.
+Confiança e credibilidade nas operações.
+Investimento em capital humano.
+Foco em resultados.
+2. Referência ISO 9001:2026
+A ISO publicou a ISO 9001:2026 em 16/09/2026. Ela é a edição vigente e substituiu a ISO 9001:2015. O Projeto 2027 adota a lógica de contexto, liderança, planejamento, suporte, operação, avaliação de desempenho e melhoria, com ênfase em liderança, cultura da qualidade e riscos/oportunidades. Este documento é um desenho de gestão e não uma certificação.
+3. Estrutura organizacional oficial
+CEO
+Gerente Administrativo e Financeiro
+  Supervisor RH/Financeiro
+    Supervisor de Locação e Pessoas
+      Cobrança
+      Contas
+      Encerramento
+      Manutenção
+      Contratos
+      Recepção
+    Supervisor de SDR
+      Estagiário
+    Supervisor de Comercial de Locação — VAGA
+      Comercial Locação 1
+      Comercial Locação 2
+      Comercial Locação 3
+      Comercial Locação 4
+Gerente de Vendas
+  Supervisor de Vendas Equipe 1
+  Supervisor de Vendas Equipe 2
+  Supervisor de Vendas Equipe 3
+  Supervisor de Vendas Equipe 4
+  Supervisor de Vendas Equipe 5
+4. Ficha-padrão de cada setor
+Cada setor deve ser documentado por: finalidade; escopo; entradas; saídas; clientes; responsabilidades e autoridades; processos; critérios/SLA; riscos e oportunidades; controles; registros; competências; interfaces; KPIs; tratamento de não conformidades; melhoria contínua.
+CEO
+estratégia, governança, resultados e recursos.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Gerente Administrativo e Financeiro
+orçamento, finanças, administração, fornecedores e controles.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Supervisor RH/Financeiro
+pessoas, competências, treinamento, despesas fixas, fornecedores, contas a pagar corporativas e controles.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Supervisor de Locação e Pessoas
+operação da carteira e liderança de Cobrança, Contas, Encerramento, Manutenção, Contratos e Recepção.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Cobrança
+inadimplência, contatos, negociação dentro de alçadas e escalonamento.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Contas
+condomínios, água/consumos, rateios, conferência e lançamentos da locação.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Encerramento
+aviso, vistoria final, pendências, reparos e acerto.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Manutenção
+chamado, triagem, orçamento, autorização, execução, conferência e satisfação.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Contratos
+documentos, garantias, assinatura, aditivos e rastreabilidade.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Recepção
+acolhimento, triagem, registro, encaminhamento e retorno.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Supervisor de SDR
+dono do pré-vendas: leads, SLA, qualificação, agenda, follow-up, CRM Loft e reativação.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Estagiário
+apoio ao SDR sob supervisão.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Supervisor de Comercial de Locação
+dono do funil de locação: captação, visitas, propostas, crédito/garantia, conversão e contratos; vaga prioritária.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Comercial Locação 1–4
+captação, atendimento, visitas, propostas, negociação, follow-up e fechamento.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Gerente de Vendas
+planejamento, metas, indicadores e gestão dos cinco supervisores.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+Supervisores de Vendas 1–5
+gestão de equipe, leads, visitas, negociação, propostas, treinamento e resultados.
+ISO: processo com entrada → execução controlada → saída → evidência → indicador → melhoria.
+5. Jornada ponta a ponta da locação
+Captação → Lead → Qualificação → Visita → Proposta → Crédito → Garantia → Contrato → Vistoria → Entrega → Cobrança → Manutenção → Reajuste → Renovação → Rescisão → Vistoria final → Encerramento
+6. KPIs prioritários
+Taxa de ocupação — Imóveis locados / imóveis disponíveis — meta: a definir após linha de base.
+Inadimplência — Valor vencido / valor faturado — meta: a definir após linha de base.
+SLA 1º contato SDR — Leads dentro do SLA / leads recebidos — meta: a definir após linha de base.
+Conversão em contrato — Contratos / oportunidades qualificadas — meta: a definir após linha de base.
+Tempo para locar — Contrato – disponibilidade — meta: a definir após linha de base.
+Tempo de manutenção — Fechamento – abertura — meta: a definir após linha de base.
+Satisfação do cliente — Respostas positivas / respostas válidas — meta: a definir após linha de base.
+Tempo de encerramento — Encerramento – aviso/chaves — meta: a definir após linha de base.
+Retrabalho contratual — Contratos corrigidos / contratos — meta: a definir após linha de base.
+Turnover — Desligamentos / quadro médio — meta: a definir após linha de base.
+7. Riscos prioritários
+Conflito entre fechamento e decisão de crédito/garantia → critérios e alçadas.
+Atraso de manutenção → SLA, fornecedores avaliados e satisfação.
+Disputa/atraso no encerramento → checklist, vistoria e rastreabilidade.
+Erro de contas/rateios → conferência e conciliação.
+Lead sem contato → SLA e dashboard CRM.
+Erro financeiro → checklist e dupla conferência.
+8. RACI — regra
+R executa; A responde pelo resultado/aprovação; C é consultado; I é informado. Todo processo crítico deve ter um dono, mesmo com participação de várias áreas.
+9. Decisões para a reunião com o CEO
+Aprovar missão, visão e valores.
+Validar o organograma oficial.
+Aprovar contratação do Supervisor de Comercial de Locação.
+Definir escopo de Contas e fronteira com Financeiro.
+Definir alçadas de crédito/garantia e exceções.
+Aprovar KPIs; metas após linha de base.
+Fechar POPs/checklists.
+Fechar matriz de fornecedores.
+Receber matriz de garantidoras/seguro-fiança.
+Receber tabela/atas de vencimentos dos condomínios.
+Definir preparação formal para eventual certificação ISO.
+10. Fontes
+ISO — ISO 9001:2026 e ISO/TC 176; ABADI; SECOVI-SP. Referência normativa atualizada em 01/10/2026.
