@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<rect width="100%" height="100%" fill="#f4f8fc"/>
+<rect x="0" y="0" width="1600" height="112" fill="#123b66"/>
+<text x="800" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#ffffff">PROJETO 2027 — MARCOS OTERO IMÓVEIS</text>
+<text x="800" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#dceafa">ORGANOGRAMA E GOVERNANÇA — ALTERNATIVA DE TRABALHO</text>
+<rect x="570" y="140" width="460" height="78" rx="14" fill="#e9f2fb" stroke="#123b66" stroke-width="2.5"/>
+<rect x="570" y="140" width="460" height="42" rx="12" fill="#123b66"/>
+<rect x="570" y="170" width="460" height="12" fill="#123b66"/>
+<text x="800.0" y="168" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">CEO / DIREÇÃO</text>
+<text x="588" y="210" font-family="Arial,sans-serif" font-size="17" fill="#243746">Direção estratégica e governança</text>
+<path d="M800 218 V250 H400 V275 M800 250 H1200 V275" fill="none" stroke="#557b9b" stroke-width="3"/>
+<rect x="105" y="275" width="590" height="145" rx="14" fill="#ffffff" stroke="#3a779f" stroke-width="2.5"/>
+<rect x="105" y="275" width="590" height="42" rx="12" fill="#245d86"/>
+<rect x="105" y="305" width="590" height="12" fill="#245d86"/>
+<text x="400.0" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">STAFF — NÍVEL ESTRATÉGICO</text>
+<text x="123" y="345" font-family="Arial,sans-serif" font-size="17" fill="#243746">Contabilidade terceirizada</text>
+<text x="123" y="373" font-family="Arial,sans-serif" font-size="17" fill="#243746">Escritório Jurídico terceirizado</text>
+<rect x="905" y="275" width="590" height="145" rx="14" fill="#ffffff" stroke="#3a779f" stroke-width="2.5"/>
+<rect x="905" y="275" width="590" height="42" rx="12" fill="#245d86"/>
+<rect x="905" y="305" width="590" height="12" fill="#245d86"/>
+<text x="1200.0" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">GESTÃO ESTRATÉGICA</text>
+<text x="923" y="345" font-family="Arial,sans-serif" font-size="17" fill="#243746">CEO / Direção mantém a responsabilidade decisória</text>
+<text x="923" y="373" font-family="Arial,sans-serif" font-size="17" fill="#243746">Staff presta assessoria; não é gerência interna</text>
+<path d="M800 218 V452" fill="none" stroke="#557b9b" stroke-width="3"/>
+<rect x="40" y="450" width="1520" height="48" rx="10" fill="#d7ebf8" stroke="#2876a6" stroke-width="2"/>
+<text x="800" y="481" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#123b66">NÍVEL TÁTICO — GERÊNCIAS, SERVIÇOS E PARCEIROS EXTERNOS</text>
+<rect x="55" y="525" width="350" height="140" rx="14" fill="#fff" stroke="#0e83a5" stroke-width="2.5"/>
+<rect x="55" y="525" width="350" height="42" rx="12" fill="#0e83a5"/>
+<rect x="55" y="555" width="350" height="12" fill="#0e83a5"/>
+<text x="230.0" y="553" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#ffffff">GERÊNCIA ADMIN.-FINANCEIRA</text>
+<text x="73" y="595" font-family="Arial,sans-serif" font-size="17" fill="#243746">Gestão administrativa e financeira</text>
+<rect x="435" y="525" width="350" height="140" rx="14" fill="#fff" stroke="#0e83a5" stroke-width="2.5"/>
+<rect x="435" y="525" width="350" height="42" rx="12" fill="#0e83a5"/>
+<rect x="435" y="555" width="350" height="12" fill="#0e83a5"/>
+<text x="610.0" y="553" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">GERÊNCIA DE VENDAS</text>
+<text x="453" y="595" font-family="Arial,sans-serif" font-size="17" fill="#243746">Gestão comercial e resultados</text>
+<rect x="815" y="525" width="350" height="140" rx="14" fill="#fff" stroke="#0e83a5" stroke-width="2.5"/>
+<rect x="815" y="525" width="350" height="42" rx="12" fill="#0e83a5"/>
+<rect x="815" y="555" width="350" height="12" fill="#0e83a5"/>
+<text x="990.0" y="553" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">TI E MARKETING</text>
+<text x="833" y="595" font-family="Arial,sans-serif" font-size="17" fill="#243746">TI — serviço terceirizado</text>
+<text x="833" y="623" font-family="Arial,sans-serif" font-size="17" fill="#243746">Marketing — serviço terceirizado</text>
+<rect x="1195" y="525" width="350" height="140" rx="14" fill="#fff" stroke="#0e83a5" stroke-width="2.5"/>
+<rect x="1195" y="525" width="350" height="42" rx="12" fill="#0e83a5"/>
+<rect x="1195" y="555" width="350" height="12" fill="#0e83a5"/>
+<text x="1370.0" y="553" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">PARCEIROS DE NEGÓCIO</text>
+<text x="1213" y="595" font-family="Arial,sans-serif" font-size="17" fill="#243746">NiaTech — fornece o Bitrix</text>
+<text x="1213" y="623" font-family="Arial,sans-serif" font-size="17" fill="#243746">Upstage — em consolidação</text>
+<path d="M800 498 V690" fill="none" stroke="#557b9b" stroke-width="3"/>
+<rect x="40" y="690" width="1520" height="48" rx="10" fill="#d8f0e8" stroke="#16816f" stroke-width="2"/>
+<text x="800" y="721" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#07594f">NÍVEL OPERACIONAL — SUPERVISÕES, EQUIPES E EXECUÇÃO DOS PROCESSOS</text>
+<rect x="55" y="765" width="470" height="205" rx="14" fill="#fff" stroke="#16816f" stroke-width="2.5"/>
+<rect x="55" y="765" width="470" height="42" rx="12" fill="#16816f"/>
+<rect x="55" y="795" width="470" height="12" fill="#16816f"/>
+<text x="290.0" y="793" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">LOCAÇÃO E PESSOAS</text>
+<text x="73" y="835" font-family="Arial,sans-serif" font-size="17" fill="#243746">Cobrança • Contas • Encerramento</text>
+<text x="73" y="863" font-family="Arial,sans-serif" font-size="17" fill="#243746">Manutenção • Contratos • Recepção</text>
+<rect x="565" y="765" width="470" height="205" rx="14" fill="#fff" stroke="#16816f" stroke-width="2.5"/>
+<rect x="565" y="765" width="470" height="42" rx="12" fill="#16816f"/>
+<rect x="565" y="795" width="470" height="12" fill="#16816f"/>
+<text x="800.0" y="793" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">COMERCIAL DE LOCAÇÃO E SDR</text>
+<text x="583" y="835" font-family="Arial,sans-serif" font-size="17" fill="#243746">Captação, atendimento e qualificação</text>
+<text x="583" y="863" font-family="Arial,sans-serif" font-size="17" fill="#243746">Propostas, conversão e acompanhamento</text>
+<rect x="1075" y="765" width="470" height="205" rx="14" fill="#fff" stroke="#16816f" stroke-width="2.5"/>
+<rect x="1075" y="765" width="470" height="42" rx="12" fill="#16816f"/>
+<rect x="1075" y="795" width="470" height="12" fill="#16816f"/>
+<text x="1310.0" y="793" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#ffffff">VENDAS E DEMAIS EQUIPES</text>
+<text x="1093" y="835" font-family="Arial,sans-serif" font-size="17" fill="#243746">Supervisões de vendas e equipes</text>
+<text x="1093" y="863" font-family="Arial,sans-serif" font-size="17" fill="#243746">Execução conforme processos e POPs</text>
+<rect x="55" y="1000" width="1490" height="74" rx="10" fill="#fff4dc" stroke="#d39b2c" stroke-width="2"/>
+<text x="800" y="1028" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#6d4d08">NOTAS DE GOVERNANÇA</text>
+<text x="800" y="1054" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#4d4638">NiaTech e Upstage são parceiros externos, não departamentos internos. O posicionamento tático indica interface com a gestão,</text>
+<text x="800" y="1073" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#4d4638">não autoridade hierárquica. Documento de trabalho sujeito à validação da Direção.</text>
+</svg>
