@@ -1,0 +1,239 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PROJETO 2027 – MARCOS OTERO IMÓVEIS
+POP 01 – RECEPÇÃO
+Procedimento Operacional Padrão | Versão 1.0
+	Código
+	POP-01-REC
+
+	Processo
+	Recepção / Triagem / Atendimento
+
+	Versão
+	1.0 – Projeto 2027
+
+	Revisão
+	Anual ou extraordinária
+
+	Aprovação
+	Somente pelos Gerentes
+
+
+1. Objetivo
+Estabelecer o padrão de atendimento, triagem, registro, encaminhamento, controle e acompanhamento das demandas recebidas pela Recepção, garantindo atendimento acolhedor, profissional, organizado, seguro e rastreável, preservando a imagem de excelência da Marcos Otero Imóveis.
+2. Escopo
+Aplica-se às atividades da Recepção relacionadas a atendimento presencial e telefônico, triagem, apoio administrativo, controle de chaves e placas, recebimento de documentos, correspondências, encomendas e materiais, materiais de consumo, motoboy, aniversários, visitantes, achados e perdidos, abertura e fechamento da imobiliária e demais rotinas deste POP.
+3. Responsabilidades e governança
+Execução: Recepção.
+Acompanhamento dos indicadores: Supervisão responsável; análise pelos Gerentes.
+Substituição: definida pelos Supervisores, mediante matriz de substituição.
+Alteração, aprovação e revisão formal: somente pelos Gerentes.
+Revisão ordinária: anual.
+Revisão extraordinária: mudança relevante de processo, sistema, estrutura, legislação ou não conformidade.
+4. Recepção como central de triagem
+Todo atendimento recebido pela Recepção é classificado em: COMERCIAL; ATENDIMENTO ADMINISTRATIVO; ATENDIMENTO AO CLIENTE INTERNO.
+A Recepção identifica a necessidade, classifica, registra quando aplicável e direciona diretamente ao responsável. O cliente não precisa conhecer a estrutura interna.
+5. Classificação e encaminhamento
+5.1 Comercial
+Compra, venda, locação, captação, anúncio, visita, preço e indicação. Recepção faz qualificação básica, cria/atualiza Bitrix quando aplicável e encaminha ao corretor de plantão/roleta. Não negocia nem fecha.
+5.2 Administrativo
+Exemplos: manutenção, cobrança/boleto, contratos, encerramento, condomínio, água, energia, documentos, reajuste e renovação. Classificar, identificar cliente/imóvel/contrato quando aplicável e encaminhar diretamente ao responsável.
+5.3 Cliente interno
+Exemplos: chave, placa, documento, cliente, imóvel, plantão, CRM, material e suporte operacional. Identificar, classificar e encaminhar ao responsável; bloqueios imediatos recebem prioridade.
+6. Canais de entrada
+	Canal
+	Entrada
+	Fluxo
+
+	Presencial
+	Recepção
+	Triagem → Bitrix quando aplicável → responsável/roleta
+
+	Telefone
+	Recepção
+	Triagem → responsável; recado + Bitrix quando houver acompanhamento
+
+	Indicação
+	Recepção quando recebida
+	Registro → Bitrix → comercial → venda/locação → plantão → roleta
+
+	WhatsApp
+	SDR
+	SDR faz triagem e encaminha diretamente ao setor/responsável
+
+	E-mail
+	SDR
+	SDR recebe e encaminha diretamente ao responsável
+
+	Site
+	SDR
+	SDR recebe e encaminha diretamente ao responsável
+
+	Instagram
+	SDR
+	SDR recebe e encaminha diretamente ao responsável
+
+
+7. Registro no Bitrix
+Quando houver acompanhamento, registrar, conforme aplicável: data/hora; nome; telefone/e-mail; canal; classificação; subcategoria; motivo; cliente novo/existente; imóvel/código/contrato; responsável; resumo; prioridade; setor/responsável de destino; data/hora do encaminhamento.
+A Recepção faz a classificação completa antes do encaminhamento quando o card estiver sob sua responsabilidade.
+8. SLA de primeira resposta
+	Prioridade
+	SLA
+	Observação
+
+	Urgente
+	15 min
+	Primeira resposta
+
+	Prioridade
+	1 hora
+	Primeira resposta
+
+	Rotina
+	4 horas úteis
+	Primeira resposta
+
+	Comercial
+	SLA Comercial/SDR
+	Regra específica
+
+
+O Bitrix monitora o SLA. Sem ação: alerta ao responsável, Supervisão e, se necessário, Gerência. A Recepção não faz cobrança manual de cada colaborador.
+9. Regra de encerramento
+“Nenhuma demanda será considerada concluída apenas pela realização de um contato. O encerramento exige registro da providência realizada e, quando aplicável, confirmação ao solicitante e/ou evidência da conclusão e registrada no Bitrix, finalizando o chamado.”
+10. Urgência e prioridade
+10.1 Urgente
+Exemplos: fogo/fumaça; risco elétrico; vazamento intenso/rompimento/alagamento; condição insegura; risco à integridade física; invasão/arrombamento; porta/janela sem fechamento; comprometimento de segurança; emergência condominial; prazo jurídico/contratual imediato; ordem/documento de autoridade com prazo; potencial de perda significativa imediata.
+Recepção identifica e sinaliza; setor responsável confirma a natureza técnica.
+10.2 Prioridade
+Exemplos: prazo próximo; documento que bloqueia operação; problema que bloqueia cliente; reclamação repetida; cliente além do SLA; risco de reclamação formal; negociação ativa; proposta; visita; documentação para fechamento; atividade que bloqueia outro setor; chave/documento/informação necessária para operação agendada. Reincidência eleva a prioridade.
+11. Reclamações e manifestações
+Acolher, ouvir, registrar objetivamente e não discutir/justificar. Identificar cliente/imóvel/contrato quando aplicável, classificar prioridade, registrar no Bitrix quando houver acompanhamento, indicar primeira ocorrência ou reincidência, encaminhar ao responsável e escalar à Supervisão quando houver reincidência, impacto elevado ou risco reputacional.
+Tipos no Bitrix: Solicitação, Dúvida, Reclamação, Sugestão, Elogio e Incidente.
+12. Sem agendamento e agendamentos
+Sem agendamento: acolher → entender → registrar quando aplicável → localizar responsável/substituto → se necessário oferecer retorno/agendamento e registrar previsão. Comercial: agenda/roleta → corretor. Administrativo: agenda diretamente com responsável. Agendamentos devem ser registrados no Bitrix quando aplicável.
+13. Proprietários e inquilinos
+Se não souberem o setor: acolher → identificar → entender → classificar → Bitrix quando houver acompanhamento → responsável ou substituto/agendamento. O cliente não precisa descobrir qual setor resolve.
+14. Telefone
+Atender em até 3 toques: meta 95%.
+Usar saudação padrão.
+Identificar solicitante e motivo.
+Resolver apenas o que estiver dentro da competência da Recepção.
+Se responsável não atender: registrar recado/protocolo.
+Se houver acompanhamento: criar/atualizar Bitrix e aplicar SLA.
+15. Abertura – 8h30
+Checklist: salas/recepção/banheiros; limpeza; janelas/temperatura; TV; café/água; plantas; telefone/internet; impressoras; apresentação; plantão; claviculário; pendências anteriores; compromissos. Rotina não gera card. Exceções vão para Ata/Registro de Excepcionalidades.
+Exemplos de exceção: telefone, internet, impressora, ambiente inadequado, falta de café/água/material, limpeza, segurança, chave não devolvida, equipamento danificado, ausência inesperada.
+16. Fechamento
+Checklist: salas, recepção e banheiros; equipamentos; impressoras/TV/telefone; ar-condicionado e iluminação; portas/janelas; claviculário e chaves pendentes; documentos/materiais; segurança/acessos/alarme quando aplicável; controles do dia; registro e comunicação de exceções. Rotina não gera card.
+17. Chaves
+Cada chave tem identificação do imóvel. Retirada: nome, CRECI quando aplicável, imóvel, data/hora, finalidade e previsão. Devolução: chave/quantidade/integridade/data/hora/responsável. Transferência: registrar cadeia de custódia e, quando aplicável, comunicar com foto. Atraso: registrar em protocolo e planilha e acionar responsável. Perda/dano: ocorrência + Supervisão.
+Obrigatórios: protocolo + planilha Excel de controle.
+18. Placas
+Usar protocolo + planilha Excel. Registrar imóvel/endereço, identificação, responsável, datas, finalidade, devolução/retirada, condição e situação: disponível, instalada, em trânsito, danificada ou baixada. Registrar instalação, transferência, retirada por venda/locação, dano ou perda.
+19. Documentos e autoridades
+Recepção recebe, identifica, protocola e encaminha para arquivamento. Não interpreta conteúdo jurídico. O arquivamento fica com o setor responsável.
+Autoridade pública, Oficial de Justiça, fiscalização, órgão público ou documento oficial: identificar, receber quando cabível, protocolar, não interpretar/discutir, comunicar imediatamente a Supervisora de RH/Financeiro e encaminhar ao fluxo competente. Documentos usam protocolo; não há Excel individual.
+20. Fornecedores, corretores e colaboradores
+Fornecedor: identificar, motivo, responsável, registrar quando necessário e encaminhar; indisponibilidade segue substituto/responsável.
+Corretor/colaborador: identificar, classificar, protocolo/Bitrix quando aplicável e encaminhar ao responsável. Bloqueio operacional recebe prioridade.
+21. Controle de acesso e visitantes
+Identificar pessoa, confirmar motivo e responsável e só então permitir acesso às áreas internas.
+Autoridade ou cliente agendado: confirmar chegada e avisar responsável, sem novo card apenas pela chegada.
+Sem agendamento: acolher, verificar responsável/substituto e oferecer retorno/agendamento quando necessário.
+22. Correspondências, encomendas e materiais
+Correspondências: receber, identificar, registrar quando necessário, encaminhar e guardar temporariamente quando necessário. Correspondência oficial/com prazo segue fluxo especial.
+Encomendas/materiais: conferir destinatário/empresa e quantidade aparente, registrar quando aplicável, comunicar responsável e encaminhar. Divergência/avaria: registrar e comunicar.
+23. Achados e perdidos
+Manter uma Caixa de Achados e Perdidos. Identificar e registrar item, tentar localizar proprietário, guardar, comunicar quando identificado e registrar entrega. Documentos, chaves e itens relevantes recebem atenção especial.
+24. Materiais e suprimentos
+Receber/anotar solicitações de colaboradores e corretores, verificar necessidades da Recepção, consolidar e encaminhar para autorização da Supervisora de RH/Financeiro. Recepção não autoriza compras.
+Manter estoque mínimo operacional, evitando falta de papel, canetas, envelopes, impressão, café, água, itens de banheiro e outros consumíveis.
+25. Motoboy
+Toda corrida requer autorização prévia da Supervisora de RH/Financeiro. Recepção registra solicitação/autorização, controla realização e comprovação. Às sextas-feiras consolida total semanal e encaminha à Supervisora com comprovações/fotos.
+26. Aniversários
+Manter planilha/lista atualizada, acompanhar aniversários, organizar registro/foto da homenagem conforme orientação e manter registros organizados.
+27. Digitalização
+Quando solicitada, digitalizar e encaminhar o arquivo ao responsável. Original segue o fluxo físico. Recepção não analisa conteúdo nem administra o arquivo posteriormente.
+28. Falhas de equipamentos, internet, telefone ou sistemas
+Identificar, registrar na Ata quando aplicável e comunicar os Supervisores. O tratamento fica com a supervisão/setor competente. Recepção não aciona diretamente suporte técnico como regra.
+29. Plantão de corretores
+Recepção apenas identifica quem está escalado e, quando necessário, comunica o Gerente Comercial de Vendas. Não administra escala, não substitui e não decide distribuição.
+30. Ata/Registro de Excepcionalidades
+Registro padrão de ocorrências relevantes ou fora da rotina. Campos: Data | Horário | Excepcionalidade | Providência adotada | Responsável acionado | Situação.
+Exemplos: chave não devolvida, placa danificada, equipamento com problema, falha de telefone/internet, segurança, falta de material essencial, comportamento inadequado de visitante, entrega divergente e outras exceções.
+31. Indicadores
+	Indicador
+	Meta
+	Fonte
+
+	Telefone até 3 toques
+	95%
+	Atendimento
+
+	Satisfação
+	>90%
+	Pesquisa/registro
+
+	Precisão dos registros
+	<3% erros
+	Auditoria
+
+	SLA de primeira resposta
+	Conforme matriz
+	Bitrix
+
+
+Recepção registra dados → Supervisão acompanha → Gerentes analisam e decidem.
+32. Evidências
+protocolos de chaves
+planilha de chaves
+protocolos de placas
+planilha de placas
+protocolos de documentos
+Ata/Registro de Excepcionalidades
+cards/registros Bitrix quando aplicável
+controle de materiais/solicitações
+controle de motoboy
+registros de aniversários
+indicadores
+registros de atendimento quando aplicável
+33. Checklist resumido
+Abertura às 8h30
+Ambiente e recursos verificados
+Plantão identificado e Gerente Comercial comunicado quando necessário
+Chaves e placas controladas
+Demandas classificadas
+Bitrix atualizado quando aplicável
+Protocolos preenchidos quando exigidos
+Exceções registradas
+Materiais encaminhados para autorização
+Motoboy somente com autorização
+Fechamento executado
+Pendências relevantes comunicadas
+34. Regra de ouro
+A Recepção deve acolher, identificar, classificar, registrar quando necessário e direcionar corretamente. Não assume responsabilidade técnica ou decisória de outros setores e não transfere o cliente sem compreender sua necessidade.
+35. Aprovação e revisão
+Este POP integra o Sistema de Gestão do Projeto 2027. Alterações formais somente pelos Gerentes. Revisão ordinária anual e extraordinária quando necessária.
+Projeto 2027 – Marcos Otero Imóveis | POP 01 – Recepção | Versão 1.0
