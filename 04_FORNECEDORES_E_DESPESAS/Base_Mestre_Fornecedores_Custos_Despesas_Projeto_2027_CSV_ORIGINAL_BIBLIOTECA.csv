@@ -1,0 +1,28 @@
+fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias
+CDL;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar nome completo, contrato/serviço e cobrança
+3 CE;;;;;;;;;;;;;Pendente de conferência;;;;"Descrição ambígua; confirmar o que significa e quantos contratos/serviços são"
+Corsan — registro 1;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar unidade/contrato e se é distinto dos demais registros
+Corsan — registro 2;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar unidade/contrato e se é distinto dos demais registros
+Corsan — registro 3;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar unidade/contrato e se é distinto dos demais registros
+Claro;;;;;;;;;;;;;Pendente de conferência;;;;Identificar linhas/serviços e faturas vinculadas
+Aluguel da sede de Itajaí;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato, vencimento e reajuste
+Estacionamento da base central;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato, quantidade de vagas e vencimento
+Marketing recorrente;;;;;;;;;;;;;Pendente de conferência;;;;Separar fornecedores/serviços que compõem o gasto
+Portal Procura-se Imóvel;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor, plano e periodicidade
+Loft;;;;;;;;;;;;;Pendente de conferência;;;;Separar serviços e cobranças por tipo
+Filmagem;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor, frequência e vínculo com Loft ou outro contrato
+Meta;;;;;;;;;;;;;Pendente de conferência;;;;Conferir conta de anúncios e forma de cobrança
+WhatsApp;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar plataforma/serviço e forma de cobrança
+Jardinagem do Cassino;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor e frequência do serviço
+Rocket — site;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato, hospedagem/manutenção e periodicidade
+Evoluxion — impressoras;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato, locação/manutenção e vencimento
+CRECI;;;;;;;;;;;;;Pendente de conferência;;;;Identificar taxa/contribuição e periodicidade
+SECOV;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar entidade, contribuição/serviço e vencimento
+Estimapa;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar serviço contratado e periodicidade
+Extintores;;;;;;;;;;;;;Pendente de conferência;;;;Identificar fornecedor, manutenção/recarga e validade
+IPVA;;;;;;;;;;;;;Pendente de conferência;;;;Identificar veículo, exercício e vencimento
+Microsoft — 3 licenças;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar produtos, usuários/licenças e periodicidade
+Certificado digital;;;;;;;;;;;;;Pendente de conferência;;;;Identificar titular/empresa, tipo e data de expiração
+NiaTech / Bitrix;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar cadastro financeiro, contrato, serviços e custo
+Upstage;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar cadastro financeiro, contrato, serviços e custo
+Vistoriador;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor, forma de cobrança e frequência
