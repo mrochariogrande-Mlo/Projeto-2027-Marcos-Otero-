@@ -1,0 +1,1497 @@
+{
+  "titulo": "UPLOAD DE BASE — Projeto 2027 | Marcos Otero Imóveis",
+  "data_consolidacao": "2026-10-13",
+  "finalidade": "Pacote consolidado dos arquivos enviados/gerados nesta conversa para continuidade do Projeto 2027.",
+  "nota_integridade": "Conteúdos textuais e estruturados foram incorporados quando tecnicamente extraíveis. PDFs originais também são preservados como anexos no PDF consolidado. Arquivos repetidos com o mesmo conteúdo não foram duplicados.",
+  "arquivos_incluidos": [
+    {
+      "arquivo_origem": "Pauta_Reuniao_Projeto_2027.docx",
+      "tipo": ".docx",
+      "tamanho_bytes": 40157
+    },
+    {
+      "arquivo_origem": "POP_01_RECEPCAO_PROJETO_2027_COMPLETO_PARA_VALIDACAO.pdf",
+      "tipo": ".pdf",
+      "tamanho_bytes": 20412
+    },
+    {
+      "arquivo_origem": "Projeto_2027_Relatorio_Completo_Consolidado.txt",
+      "tipo": ".txt",
+      "tamanho_bytes": 21610
+    },
+    {
+      "arquivo_origem": "Projeto_2027_Base_Mestra.txt",
+      "tipo": ".txt",
+      "tamanho_bytes": 7043
+    },
+    {
+      "arquivo_origem": "POP_02_SETOR_DE_CONTAS_PROJETO_2027_PARA_VALIDACAO.pdf",
+      "tipo": ".pdf",
+      "tamanho_bytes": 59931
+    },
+    {
+      "arquivo_origem": "Pauta_2_Projeto_2027_Fornecedores_Custos_Despesas.json",
+      "tipo": ".json",
+      "tamanho_bytes": 5991
+    },
+    {
+      "arquivo_origem": "Pauta_2_Projeto_2027_Fornecedores_Custos_Despesas.pdf",
+      "tipo": ".pdf",
+      "tamanho_bytes": 5446
+    },
+    {
+      "arquivo_origem": "Base_Mestre_Fornecedores_Custos_Despesas_Projeto_2027.csv",
+      "tipo": ".csv",
+      "tamanho_bytes": 3336
+    },
+    {
+      "arquivo_origem": "Base_Mestre_Fornecedores_Custos_Despesas_Projeto_2027.json",
+      "tipo": ".json",
+      "tamanho_bytes": 21566
+    },
+    {
+      "arquivo_origem": "Organograma_Projeto_2027_Governanca_Alternativa.svg",
+      "tipo": ".svg",
+      "tamanho_bytes": 8180
+    }
+  ],
+  "documentos": [
+    {
+      "arquivo_origem": "Pauta_Reuniao_Projeto_2027.docx",
+      "tipo": ".docx",
+      "tamanho_bytes": 40157,
+      "conteudo": "PROJETO 2027 — MARCOS OTERO IMÓVEIS\nPAUTA DE REUNIÃO E CADERNO DE DECISÕES\nReunião entre Direção, Gerência Administrativo/Financeira e Gerência Comercial\n1. Objetivo da reunião\nDiscutir as propostas do Projeto 2027, validar premissas, registrar consensos e divergências e definir decisões, estudos, responsáveis por setor/função e prazos. Este documento é uma pauta de trabalho; nenhum item deve ser considerado aprovado antes da validação dos gestores.\nData/horário: ______________________________________________\nParticipantes: Diretor; Gerente Administrativo/Financeiro; Gerente Comercial.\n2. Método de condução\nSeparar fatos confirmados, estimativas e hipóteses.\nDebater os temas e registrar alternativas.\nMarcar cada item como aprovado, rejeitado, pendente ou dependente de estudo.\nUsar SWOT nos temas estratégicos prioritários.\nPreencher o 5W2H somente para decisões aprovadas ou estudos autorizados.\nLevar ações aprovadas ao cronograma Gantt, com prazo e dependências.\n3. Pauta estratégica\n3.1 Estrutura organizacional\nPergunta central: A estrutura proposta é adequada para os objetivos de 2027?\nAs responsabilidades entre Direção e Gerências estão claras?\nHá atividades sem responsável ou com sobreposição?\nQuais decisões podem ser delegadas?\n3.2 Gerência Administrativo/Financeira\nPergunta central: Quais processos devem permanecer sob gestão direta e quais podem ser delegados?\nA gerência está excessivamente concentrada na execução?\nQuais controles e aprovações devem ser mantidos?\nComo garantir continuidade das rotinas?\n3.3 Supervisão Administrativo/Financeira e Pessoas\nPergunta central: É necessária uma função intermediária para organizar rotinas administrativas, financeiras e de pessoas?\nQuais problemas a função resolveria?\nQual seria seu escopo e limite de autoridade?\nComo evitar sobreposição com a gerência?\n3.4 Supervisão Comercial de Locação\nPergunta central: A operação de Locação precisa de supervisão comercial específica?\nQuais atividades seriam centralizadas?\nQuem acompanharia propostas, crédito, garantias, captação e conversão?\nQuais metas, autoridade e impacto financeiro seriam esperados?\n3.5 SDR, leads e distribuição\nPergunta central: Como acompanhar o lead desde a entrada até a conversão ou perda?\nQuem recebe, classifica, distribui e acompanha?\nComo registrar tentativas, perdas e retomadas?\nQual sistema será a fonte oficial?\nComo medir tempo de resposta e conversão?\n3.6 Modelo comercial e remuneração\nPergunta central: O modelo de trabalho e remuneração favorece resultados sustentáveis?\nQuais tarefas podem ser centralizadas?\nQuais critérios de produtividade e qualidade serão usados?\nÉ necessário revisar metas, incentivos ou distribuição?\n3.7 Estrutura de Vendas\nPergunta central: A estrutura de Vendas é compatível com as metas?\nComo se distribuem as responsabilidades?\nQuais indicadores de captação, negociação e fechamento serão acompanhados?\nQuais mudanças podem elevar a produtividade?\n3.8 Interface com o Jurídico\nPergunta central: Como padronizar o encaminhamento e o acompanhamento de questões jurídicas?\nQuais casos exigem encaminhamento?\nComo registrar prazos e retornos?\nQuais medidas preventivas reduzem retrabalho e risco?\n3.9 Responsabilidades e controles\nPergunta central: Execução, supervisão, aprovação e escalonamento estão definidos?\nQuem executa e qual setor responde pelo processo?\nComo registrar falhas, correções e evidências?\nHá conhecimento concentrado em uma única pessoa?\n3.10 Indicadores e metas\nPergunta central: Quais indicadores devem orientar a gestão e com que frequência?\nQuais são estratégicos e quais são operacionais?\nQuem consolida os resultados?\nO que fazer quando uma meta não é atingida?\n3.11 Crescimento e participação de mercado\nPergunta central: Quais resultados a empresa pretende alcançar em 2027?\nQuais metas de locação, vendas e captação serão definidas?\nQuais recursos serão necessários?\nAs metas são financeiramente sustentáveis?\n3.12 Custos, investimentos e retorno\nPergunta central: Quais investimentos em pessoas, tecnologia e marketing são prioritários?\nQuais despesas são obrigatórias, recorrentes ou revisáveis?\nComo medir o retorno?\nQuais limites de aprovação serão usados?\n3.13 Sistemas e tecnologia\nPergunta central: Os sistemas atuais oferecem informação confiável e reduzem retrabalho?\nQual será a fonte oficial por processo?\nOnde existem controles duplicados?\nQuais integrações ou automações são prioritárias?\n3.14 Governança e acompanhamento\nPergunta central: Como acompanhar a implantação do Projeto 2027?\nQual será a frequência das reuniões?\nComo registrar decisões, pendências e prazos?\nComo revisar resultados e aprovar mudanças?\n4. Matriz SWOT\nAplicar aos temas prioritários. Registrar fatos e distinguir hipóteses.\nTema analisado: ______________________________________________________________\nConclusão / alternativa recomendada: _____________________________________________\n5. Plano de ação 5W2H\nPreencher para cada decisão aprovada ou estudo autorizado.\nIndicador/critério de sucesso: __________________________________________________\n6. Cronograma Gantt simplificado\nRegistrar apenas ações aprovadas.\n7. Registro consolidado das decisões\n8. Encerramento\nPrincipais consensos:\n________________________________________________________________________________\nPontos divergentes ou pendentes:\n________________________________________________________________________________\nEstudos/informações a levantar:\n________________________________________________________________________________\nPróxima reunião de acompanhamento:\n________________________________________________________________________________\nDISCUSSÃO → DECISÃO → 5W2H → GANTT → IMPLANTAÇÃO → INDICADORES → REVISÃO",
+      "tabelas": [
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "Fatos, dados e premissas",
+            ""
+          ],
+          [
+            "Alternativas discutidas",
+            ""
+          ],
+          [
+            "Status",
+            "☐ Aprovado   ☐ Rejeitado   ☐ Pendente   ☐ Exige estudo"
+          ],
+          [
+            "Decisão, justificativa ou pendência",
+            ""
+          ]
+        ],
+        [
+          [
+            "FORÇAS — fatores internos favoráveis\n\n\n",
+            "FRAQUEZAS — fatores internos desfavoráveis\n\n\n"
+          ],
+          [
+            "OPORTUNIDADES — fatores externos favoráveis\n\n\n",
+            "AMEAÇAS — fatores externos desfavoráveis\n\n\n"
+          ]
+        ],
+        [
+          [
+            "WHAT — O quê?",
+            "Ação ou entrega:\n\n"
+          ],
+          [
+            "WHY — Por quê?",
+            "Objetivo ou problema:\n\n"
+          ],
+          [
+            "WHERE — Onde?",
+            "Setor ou processo:\n\n"
+          ],
+          [
+            "WHEN — Quando?",
+            "Início, prazo e marcos:\n\n"
+          ],
+          [
+            "WHO — Quem?",
+            "Setor/função responsável e áreas de apoio:\n\n"
+          ],
+          [
+            "HOW — Como?",
+            "Etapas e recursos:\n\n"
+          ],
+          [
+            "HOW MUCH — Quanto?",
+            "Custo e recursos necessários:\n\n"
+          ]
+        ],
+        [
+          [
+            "Ação/entrega",
+            "Setor/função responsável",
+            "Início",
+            "Prazo",
+            "Dependência/marco",
+            "Status"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ]
+        ],
+        [
+          [
+            "Nº",
+            "Tema",
+            "Decisão/pendência",
+            "Status",
+            "Setor/função responsável",
+            "Prazo"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ],
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            "\n"
+          ]
+        ]
+      ]
+    },
+    {
+      "arquivo_origem": "POP_01_RECEPCAO_PROJETO_2027_COMPLETO_PARA_VALIDACAO.pdf",
+      "tipo": ".pdf",
+      "tamanho_bytes": 20412,
+      "conteudo": "                 PROJETO 2027 — MARCOS OTERO IMÓVEIS\n                                              POP 01 — RECEPÇÃO\n                Procedimento Operacional Padrão | Versão de trabalho para validação gerencial\n\n\n       Código                     POP-01-REC\n\n       Processo                   Recepção, triagem e atendimento\n\n       Revisão                    Anual ou extraordinária, diante de mudança relevante\n\n       Aprovação                  Direção e Gerências — confirmar na reunião\n\n\n Nota de controle: este documento consolida o procedimento em formato de trabalho. Os itens expressamente indicados no\n Anexo A e as metas de KPI permanecem pendentes de deliberação e não devem ser tratados como decisões aprovadas.\n\n 1. Objetivo\n Padronizar o atendimento, a triagem, o registro, o encaminhamento e o acompanhamento das demandas recebidas pela\n Recepção, assegurando atendimento profissional e acolhedor, segurança, organização e rastreabilidade.\n\n 2. Escopo\n Aplica-se ao atendimento presencial e telefônico, triagem, apoio administrativo, chaves e placas, documentos e\n correspondências, encomendas e materiais, suprimentos, motoboy, aniversários, visitantes, achados e perdidos, abertura e\n fechamento e demais rotinas descritas neste POP.\n\n 3. Responsabilidades e governança\n • Execução das rotinas: Recepção.\n\n • Acompanhamento dos indicadores: Supervisão responsável; análise e deliberação pelos Gerentes.\n\n • Substituição: conforme matriz de substituição definida pela gestão.\n\n • Alterações formais, aprovação e revisão: Direção/Gerências, conforme alçada acordada.\n\n • Revisão ordinária anual e revisão extraordinária quando houver mudança de processo, sistema, estrutura, legislação ou\n ocorrência relevante.\n\n 4. Recepção como central de triagem\n Classificar as demandas como (a) Comercial, (b) Atendimento Administrativo ou (c) Cliente Interno. Identificar a\n necessidade, classificar, registrar quando aplicável e encaminhar ao responsável. O cliente não precisa conhecer a estrutura\n interna da empresa.\n\n 5. Classificação e encaminhamento\n\n 5.1 Comercial\n Compra, venda, locação, captação, anúncios, visitas, preço e indicações. Fazer qualificação básica, criar/atualizar registro\n no Bitrix quando aplicável e encaminhar ao corretor de plantão/roleta. A Recepção não negocia nem fecha negócios.\n\n 5.2 Administrativo\n Manutenção, cobrança/boleto, contratos, encerramento, condomínio, água, energia, documentos, reajuste e renovação.\n Identificar cliente, imóvel ou contrato quando aplicável e encaminhar ao setor responsável.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                     Página 1\n\f 5.3 Cliente interno\n Chaves, placas, documentos, plantão, CRM, materiais e suporte operacional. Classificar e encaminhar; bloqueios\n operacionais recebem prioridade.\n\n 6. Canais de entrada\n Presencial\n Acolher, identificar motivo e responsável, triar e registrar no Bitrix quando houver acompanhamento; encaminhar ao\n responsável ou à roleta aplicável.\n\n Telefone\n Atender, triar e encaminhar. Se o responsável não atender, registrar recado e criar/atualizar Bitrix quando houver\n necessidade de acompanhamento.\n\n Indicação recebida na Recepção\n Registrar e encaminhar ao Comercial via Bitrix e plantão/roleta, conforme fluxo definido.\n\n WhatsApp, e-mail, site e Instagram\n O SDR recebe e distribui conforme o fluxo digital definido. Se a demanda chegar à Recepção por engano, encaminhar ao\n fluxo correto sem duplicar registro.\n\n 7. Registro no Bitrix\n Quando houver necessidade de acompanhamento, registrar conforme aplicável: data/hora, nome e contato, canal,\n classificação/subcategoria, motivo, cliente novo/existente, imóvel/código/contrato, responsável, resumo, prioridade e setor de\n destino. Atualizar o registro até o encaminhamento ou conclusão da etapa sob responsabilidade da Recepção.\n\n 8. SLA de primeira resposta — proposta a validar\n Parâmetros de trabalho: urgente, até 15 minutos; prioridade, até 1 hora; rotina, até 4 horas úteis. Comercial deve seguir o\n SLA específico validado para Comercial/SDR. O Bitrix deve apoiar o monitoramento; demandas sem ação devem ser\n sinalizadas ao responsável e escaladas à Supervisão e, quando necessário, à Gerência. Prazos finais, horário útil e\n exceções devem ser deliberados no Anexo A.\n\n 9. Regra de encerramento\n Contato realizado não significa demanda concluída. Encerrar somente após registrar a providência realizada e, quando\n aplicável, a confirmação ao solicitante e/ou evidência de conclusão, com atualização do Bitrix.\n\n 10. Urgência e prioridade\n\n 10.1 Urgente\n Fogo/fumaça, risco elétrico, vazamento intenso ou alagamento, condição insegura, risco à integridade física,\n invasão/arrombamento, imóvel sem segurança, emergência condominial, prazo jurídico/contratual imediato ou risco de perda\n significativa imediata. A Recepção sinaliza e aciona o responsável; o setor competente confirma a natureza técnica.\n\n 10.2 Prioridade\n Prazo próximo, documento que bloqueia operação, problema que bloqueia cliente, reclamação repetida, cliente além do\n SLA, risco de reclamação formal, negociação ativa, proposta/visita, documentação de fechamento ou atividade que bloqueia\n outro setor. Reincidência pode elevar a prioridade.\n\n 11. Reclamações e manifestações\n Ouvir e acolher sem discutir ou fazer promessas fora da alçada. Registrar objetivamente, identificar cliente/imóvel/contrato\n quando aplicável, classificar prioridade e encaminhar. Escalar à Supervisão em caso de reincidência, impacto elevado ou\n risco reputacional. Tipos sugeridos no Bitrix: solicitação, dúvida, reclamação, sugestão, elogio e incidente.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                     Página 2\n\f 12. Atendimentos sem agendamento e agendamentos\n Sem agendamento: acolher, entender, registrar quando aplicável, localizar responsável/substituto e, se necessário, oferecer\n retorno ou agendamento. Comercial: agenda/roleta e corretor. Administrativo: agendamento com o responsável. Registrar no\n Bitrix quando houver acompanhamento.\n\n 13. Proprietários e inquilinos\n Quando a pessoa não souber qual setor resolve, acolher, identificar, entender, classificar e encaminhar ao\n responsável/substituto ou agendar retorno. Não exigir que o cliente identifique o setor correto.\n\n 14. Atendimento telefônico\n Meta operacional proposta: atender em até três toques em 95% dos casos. Usar saudação profissional e acolhedora,\n identificar solicitante e motivo, resolver apenas o que estiver dentro da competência da Recepção e, se o responsável não\n atender, registrar recado/protocolo e acompanhar conforme aplicável.\n\n 15. Abertura — 8h30\n Checklist: salas, recepção e banheiros; limpeza; janelas/temperatura; TV; café/água; plantas; telefone/internet; impressoras;\n apresentação do ambiente; plantão; claviculário; pendências anteriores e compromissos. A rotina diária não exige card.\n Exceções devem constar na Ata/Registro de Excepcionalidades.\n\n 16. Fechamento\n Conferir salas e áreas comuns, equipamentos, impressoras/TV/telefone, ar-condicionado e iluminação, portas/janelas,\n claviculário e chaves pendentes, documentos/materiais, segurança/acessos/alarme quando aplicável, controles do dia e\n pendências relevantes. Rotina não exige card; exceções devem ser registradas.\n\n 17. Controle de chaves\n Identificar cada chave pelo imóvel. Na retirada, registrar nome, CRECI quando aplicável, imóvel, data/hora, finalidade e\n previsão de devolução. Na devolução, conferir chave, integridade, data/hora e responsável. Registrar transferências/cadeia\n de custódia. Atraso, perda ou dano devem ser registrados e comunicados à Supervisão. Manter protocolo e planilha de\n controle.\n\n 18. Controle de placas\n Manter protocolo e planilha com imóvel/endereço, identificação da placa, responsável, datas, finalidade, retirada/devolução,\n condição e situação (disponível, instalada, em trânsito, danificada ou baixada). Registrar instalação, transferência, retirada\n por venda/locação, dano ou perda.\n\n 19. Documentos e autoridades\n Receber, identificar, protocolar e encaminhar documentos para o setor responsável; a Recepção não interpreta conteúdo\n jurídico. Para autoridade pública, Oficial de Justiça, fiscalização, órgão público ou documento oficial: identificar, protocolar\n quando cabível, não discutir nem interpretar, comunicar imediatamente a Supervisão de RH/Financeiro e encaminhar ao\n fluxo competente.\n\n 20. Fornecedores, corretores e colaboradores\n Identificar a pessoa, confirmar o motivo, localizar o responsável, registrar quando necessário e encaminhar. Se o\n responsável estiver indisponível, acionar substituto. Bloqueios operacionais recebem prioridade.\n\n 21. Controle de acesso e visitantes\n Antes de permitir acesso às áreas internas, identificar a pessoa, confirmar o motivo da visita e o responsável interno. Para\n autoridade ou cliente agendado, confirmar chegada e avisar o responsável. Para visitante sem agendamento, localizar\n responsável/substituto e, se indisponível, oferecer retorno ou agendamento. Não criar card apenas pela chegada, salvo\n necessidade de acompanhamento.\n\n 22. Correspondências, encomendas e materiais\n Receber, identificar destinatário, registrar quando necessário, comunicar o responsável e encaminhar. Correspondência\n oficial ou com prazo segue fluxo especial. Divergência ou avaria deve ser registrada e comunicada.\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                          Página 3\n\f 23. Achados e perdidos\n Manter caixa em local definido pela gestão. Identificar e registrar item, data/local em que foi encontrado, pessoa que\n entregou, tentativas de localizar proprietário, local de guarda e data/responsável pela devolução. Guardar com segurança;\n documentos, chaves e itens relevantes devem ser comunicados à Supervisão.\n\n 24. Materiais e suprimentos\n Receber solicitações, verificar necessidade operacional, consolidar e encaminhar para autorização da Supervisão de\n RH/Financeiro. A Recepção não autoriza compras. Manter estoque mínimo dos consumíveis definidos e comunicar risco de\n falta.\n\n 25. Motoboy\n Toda corrida exige autorização prévia da Supervisão de RH/Financeiro. Registrar solicitação, autorização, realização e\n comprovantes. Às sextas-feiras, consolidar o total semanal e encaminhar à Supervisão com comprovantes/fotos.\n\n 26. Aniversários\n Manter lista atualizada, acompanhar datas e organizar homenagem/registro fotográfico conforme orientação da gestão,\n preservando os registros organizados.\n\n 27. Digitalização\n Digitalizar quando solicitado e encaminhar o arquivo ao responsável. O original segue o fluxo físico definido. A Recepção\n não interpreta o conteúdo nem assume a gestão posterior do arquivo.\n\n 28. Falhas de equipamentos, internet, telefone ou sistemas\n Identificar e registrar a exceção quando aplicável e comunicar os Supervisores. O tratamento é do setor competente. A\n Recepção não aciona diretamente suporte técnico como regra, salvo autorização ou procedimento aprovado.\n\n 29. Plantão de corretores\n Identificar quem está escalado e, quando necessário, comunicar o Gerente Comercial de Vendas. A Recepção não\n administra escala, não substitui e não decide a distribuição de oportunidades.\n\n 30. Ata/Registro de Excepcionalidades\n Registrar ocorrências fora da rotina ou relevantes. Campos mínimos: data, horário, excepcionalidade, providência adotada,\n responsável acionado e situação. Exemplos: chave não devolvida, placa danificada, equipamento com problema, falha de\n telefone/internet, segurança, falta de material essencial, comportamento inadequado de visitante e entrega divergente.\n\n 31. Indicadores e KPIs — propostas para deliberação\n KPIs propostos\n 1) Atendimento telefônico até três toques: meta proposta 95%. 2) Satisfação do atendimento: meta proposta acima de 90%.\n 3) Precisão dos registros: meta proposta inferior a 3% de erros. 4) Cumprimento do SLA: conforme matriz de prioridade a\n aprovar. Metas não são definitivas. Definir fórmula, fonte, amostra, frequência, responsável pela apuração e apresentação\n dos resultados.\n\n 32. Evidências e registros\n Protocolos e planilhas de chaves e placas; protocolos de documentos; Ata/Registro de Excepcionalidades; cards/registros do\n Bitrix quando aplicável; controles de materiais e motoboy; registros de aniversários; indicadores e registros de atendimento\n quando aplicável.\n\n 33. Checklist resumido\n Abertura às 8h30 executada; ambiente e recursos verificados; plantão identificado; chaves e placas controladas; demandas\n classificadas e encaminhadas; Bitrix atualizado quando aplicável; protocolos preenchidos; exceções registradas; materiais\n encaminhados para autorização; motoboy realizado somente com autorização; fechamento executado e pendências\n relevantes comunicadas.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                      Página 4\n\f 34. Regra de ouro\n A Recepção acolhe, identifica, classifica, registra quando necessário e direciona corretamente. Não assume\n responsabilidade técnica ou decisória de outros setores e não transfere o cliente sem compreender sua necessidade.\n\n 35. Aprovação, controle e revisão\n Este POP integra o Sistema de Gestão do Projeto 2027. A versão formal só entra em vigor após validação gerencial,\n definição da data, local oficial de armazenamento e responsáveis por sua manutenção.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                  Página 5\n\f ANEXO A — PONTOS PENDENTES PARA DISCUSSÃO COM OS PARES\n Esta seção deve permanecer ao final do documento. Os itens abaixo são propostas de deliberação, não decisões já\n aprovadas. Reunião: Direção, Gerência Administrativo/Financeira e Gerência Comercial.\n\n A1. Validação final do POP\n Confirmar se o fluxo de triagem, registro, encaminhamento, substituição e escalonamento reflete a operação real.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A2. Exceções e comunicações entre gestores\n Definir quais ocorrências são comunicadas apenas à Supervisão e quais exigem comunicação direta à Gerência; definir\n canal, prazo e critério de escalonamento.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A3. Visitantes e acesso interno\n Validar o procedimento para visitantes sem agendamento, autoridades, fornecedores e situações em que o responsável não\n esteja disponível.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A4. Caixa de Achados e Perdidos\n Definir local de guarda, forma de registro, prazo de retenção, acesso e procedimento de entrega ao proprietário.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A5. Solicitações excepcionais de colaboradores/corretores\n Confirmar quando encaminhar à Supervisão de RH/Financeiro, quando exigir autorização e quando registrar em Ata, sem\n criar card de rotina.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A6. Motoboy, materiais e compras\n Confirmar alçada de aprovação, comprovantes exigidos, frequência da prestação de contas e tratamento de urgências.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A7. Controle de chaves e placas\n Validar campos, conferência, procedimento de atraso/perda/dano e frequência de auditoria das planilhas.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A8. Bitrix e canais digitais\n Confirmar quando a Recepção cria/atualiza cards, quando o SDR é responsável e como evitar duplicidade entre canais.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A9. SLA de primeira resposta\n Deliberar sobre urgente 15 minutos, prioridade 1 hora e rotina 4 horas úteis; definir horário útil, exceções, escalonamento e\n SLA Comercial/SDR.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                      Página 6\n\f Registro/observações: __________________________________________________________________________\n\n\n A10. KPIs da Recepção\n Deliberar sobre telefone em até três toques (95%), satisfação (>90%), precisão (<3% de erros) e SLA. Definir fórmula, fonte,\n amostra, periodicidade e responsável pela apuração.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A11. Indicadores adicionais\n Decidir se serão medidos tempo de encaminhamento, demandas reabertas, reclamações reincidentes, registros incompletos\n e satisfação por canal.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A12. Checklists de abertura e fechamento\n Confirmar horário, itens de conferência, tratamento de falhas e ocorrências que exigem registro formal.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A13. Matriz de substituição\n Definir como identificar o substituto de cada setor e registrar indisponibilidade/ausência.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n A14. Aprovação e vigência\n Registrar aprovadores, data de vigência, local oficial de armazenamento e periodicidade de revisão.\n Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário\n\n Registro/observações: __________________________________________________________________________\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                   Página 7\n\f ANEXO B — QUADRO DE DELIBERAÇÃO DOS KPIs\n Preencher na reunião. As metas abaixo permanecem propostas até deliberação dos gestores.\n\n      KPI                          Meta proposta     Meta aprovada      Fórmula/fonte/frequência   Responsável (setor/função)\n\n      Telefone atendido até três   95%               _____________      ________________________   ________________\n      toques                                         ___\n\n      Satisfação do                >90%              _____________      ________________________   ________________\n      atendimento                                    ___\n\n      Precisão dos registros       <3% de erros      _____________      ________________________   ________________\n                                                     ___\n\n      Cumprimento do SLA           Conforme          _____________      ________________________   ________________\n                                   matriz            ___\n\n      Indicadores adicionais (se   A definir         _____________      ________________________   ________________\n      aprovados)                                     ___\n\n\n Data da deliberação: ____________________ Participantes: __________________________________________\n\n Observações gerais: ______________________________________________________________________________\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                            Página 8\n\f ANEXO C — REGISTRO FINAL DA REUNIÃO\n Decisões aprovadas:\n ______________________________________________________________________________________________\n\n ______________________________________________________________________________________________\n\n Ajustes solicitados ao POP:\n ______________________________________________________________________________________________\n\n ______________________________________________________________________________________________\n\n Pendências e estudos:\n ______________________________________________________________________________________________\n\n ______________________________________________________________________________________________\n\n Setor/função responsável por cada encaminhamento:\n ______________________________________________________________________________________________\n\n ______________________________________________________________________________________________\n\n Prazos acordados:\n ______________________________________________________________________________________________\n\n ______________________________________________________________________________________________\n\n Data de revisão/entrada em vigor:\n ______________________________________________________________________________________________\n\n ______________________________________________________________________________________________\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação              Página 9\n\f"
+    },
+    {
+      "arquivo_origem": "Projeto_2027_Relatorio_Completo_Consolidado.txt",
+      "tipo": ".txt",
+      "tamanho_bytes": 21610,
+      "conteudo": "<PARSED TEXT FOR PAGE: 1 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\nPROJETO 2027\nRELATÓRIO COMPLETO E CONSOLIDADO\nPlanejamento Estratégico, Organizacional, Operacional e Financeiro\nMarcos Otero Imóveis / MLO Administradora de Imóveis\nDocumento de continuidade — consolidação das decisões já registradas\nData-base: 27 de setembro de 2026\n<PARSED TEXT FOR PAGE: 2 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n1. Finalidade e status do Projeto 2027\nEste relatório consolida, em um único documento, o que já foi definido, encaminhado ou \nidentificado durante a construção do Projeto 2027 da empresa. O objetivo é transformar as \ndecisões dispersas em uma base única de continuidade, permitindo que o planejamento avance \npor áreas, processos, pessoas, custos, indicadores e controles sem perda de histórico.\nO documento deve ser entendido como uma BASE MESTRA em construção. Onde houve decisão \nou direcionamento já registrado, isso é apresentado como definição. Onde ainda faltam \ndocumentos, números, validação ou decisão, o item permanece explicitamente como pendência. \nNão foram criados dados financeiros ou regras operacionais que não tenham sido efetivamente \ndiscutidos.\nCampo Situação\nProjeto Projeto 2027 — Planejamento estratégico e \noperacional\nStatus Base consolidada / em construção\nData-base 27/09/2026\nRegra de continuidade Novas decisões e materiais devem ser \nincorporados a esta base\nObjetivo final Plano Diretor / Manual de Gestão 2027\n2. Diretrizes gerais já estabelecidas\n Organizar a empresa com clareza de responsabilidades, evitando sobreposição de funções e \ntarefas sem responsável definido.\n Desenhar processos e fluxos antes de cobrar resultados, deixando claro quem executa, quem \nconfere, quem aprova e quem acompanha.\n Definir KPIs por área e por função, permitindo acompanhamento objetivo do desempenho.\n Valorizar o patrimônio humano da empresa e estruturar funções de acordo com \nresponsabilidade, capacidade e perfil.\n Buscar uma operação rápida, ágil e eficaz, sem perder controle, qualidade e segurança.\n Fortalecer missão, visão e valores como referência para decisões, comportamento e cultura \ninterna.\n Transformar o planejamento em rotina de gestão, com acompanhamento periódico e revisão \ndos indicadores.\n Separar claramente atividades operacionais, financeiras, de cobrança, contas a pagar, \nadministrativo, comercial e gestão.\n Evitar que uma pessoa acumule tarefas sem que a responsabilidade, a conferência e a alçada \nestejam formalmente definidas.\n<PARSED TEXT FOR PAGE: 3 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n3. Estrutura organizacional — desenho de referência\nA estrutura abaixo reúne as áreas e funções que apareceram no projeto. Ela ainda depende de \nvalidação final de organograma, responsáveis e distribuição definitiva das atribuições.\nÁrea / função Papel no desenho do Projeto \n2027 Status\nDireção / CEO Direção estratégica, decisões e \nacompanhamento geral Identificado\nGerência Administrativa e \nFinanceira\nIntegração administrativa, \nfinanceira e controles Identificado / em validação\nSupervisão Coordenação, conferência e \nacompanhamento dos processos Identificado / em validação\nRH / Pessoas\nPessoas, rotinas de RH e \natividades administrativas que \nprecisam ser redistribuídas\nEm detalhamento\nComercial Captação, atendimento, \nvendas/locações e fechamento Identificado\nSDR / Prospecção Prospecção e alimentação do \nComercial Identificado\nFechamento e Vistorias Fechamentos, encerramentos e \nvistorias Identificado\nFinanceiro Fluxo financeiro, conciliações, \nrepasses e controles Identificado\nContas a Pagar Fornecedores, despesas e \npagamentos\nIdentificado / em detalhamento\nCobrança Acompanhamento de \ninadimplência e recuperação Trabalho já avançado\nAdministrativo Rotinas administrativas e \nsuporte aos demais setores Identificado\nJurídico / Assistência Jurídica Apoio jurídico e tratamento de \ndemandas Identificado\nRecepção Atendimento e suporte inicial Identificado\nManutenção Demandas e acompanhamento \nde manutenção Identificado\n4. Organização das áreas — detalhamento já recuperado\n4.1 Direção / gestão\nA Direção deve permanecer como instância de orientação estratégica, definição de prioridades, \ndecisões de maior impacto e acompanhamento do desempenho global. O Projeto 2027 busca \nretirar da gestão tarefas que possam ser padronizadas e delegadas, sem retirar os mecanismos de\nconferência e controle.\n<PARSED TEXT FOR PAGE: 4 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n4.2 Supervisão / Gerência\nA supervisão aparece como elemento de coordenação e conferência. Em especial, foi registrada a \nnecessidade de integração entre Supervisão, Financeiro, Contas e Cobrança para reconferência \ndos lançamentos e fechamento dos ciclos financeiros.\n4.3 RH e atividades atualmente acumuladas\nNa retomada mais recente, foi esclarecido que o setor ligado ao RH também vinha executando \natividades que ultrapassam o RH estrito. Entre elas foram mencionados lançamentos de vendas e\nemissão de notas fiscais. Também foi lembrado que esse setor cuidava de despesas fixas da \nimobiliária, controle de fornecedores e Contas a Pagar.\nNOTA: Essa informação é importante para o redesenho de 2027: antes de simplesmente \ntransferir tarefas, será necessário mapear o processo atual, identificar quem executa, quem \nconfere e para qual área cada atividade deverá ficar. A distribuição definitiva ainda não foi \nformalizada.\n5. Financeiro, Contas a Pagar e Cobrança\n5.1 Financeiro\n O Financeiro deve ser tratado como área própria, separada de Cobrança e de Contas a Pagar, \nmas integrada às duas.\n Responsabilidades previstas: fluxo financeiro, repasses aos proprietários, conciliações, \ncontroles bancários, caixa, fechamentos e indicadores.\n A Supervisora Financeira aparece como responsável pela coordenação/controle, \npermanecendo pendente o fechamento das atribuições exatas da função.\n O fluxo deve estabelecer claramente execução, conferência, aprovação e acompanhamento.\n5.2 Contas a Pagar\n Controle de despesas e fornecedores.\n Organização dos pagamentos e respectivos vencimentos.\n Conferência dos documentos que originam o pagamento.\n Integração com Financeiro e Supervisão.\n Registro e controle das despesas fixas e variáveis, após classificação definitiva.\n5.3 Cobrança — área já bastante desenvolvida\nDimensão Diretriz já registrada\nMissão\nContribuir para a saúde financeira e a qualidade \nda administração por meio do acompanhamento e \nrecuperação de valores em atraso.\nAtribuições Responsabilidades operacionais e de \nacompanhamento relacionadas à cobrança.\nProcessos Organização das rotinas, fluxos, prazos e pontos de\ncontrole.\n<PARSED TEXT FOR PAGE: 5 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\nKPIs Indicadores para medir desempenho, eficiência e \nresultados.\nPerfil Características e competências esperadas do \nprofissional.\nIntegração Interface com Financeiro, Contas, Administrativo, \nComercial, proprietários e demais envolvidos.\nTambém foi definida a necessidade de padronizar os processos de cobrança e o \nacompanhamento de recorrências, evitando que cada situação seja tratada de forma isolada.\n6. Rotinas e controles financeiros/administrativos já identificados\n Janela de reconferência dos lançamentos entre os dias 20 e 30.\n Participação integrada de Contas, Cobrança e Supervisora nessa reconferência.\n Atenção aos vencimentos e lançamentos de condomínios.\n Necessidade de consolidar atas/tabelas com os vencimentos dos condomínios.\n Regras e tratamento dos casos em que o proprietário mantém a água em seu nome.\n Padronização dos processos de cobrança e acompanhamento de recorrências.\n Controles bancários, conciliações, caixa e repasses como elementos centrais do Financeiro.\n7. Custos e despesas — estrutura para 2027\nEste foi o ponto em que o projeto estava sendo retomado na conversa mais recente. A \nclassificação deve ser feita com cuidado, pois o objetivo não é apenas saber quanto a empresa \ngasta, mas entender quais despesas são recorrentes, quais dependem do volume de operações e \nquais estão diretamente ligadas à prestação do serviço.\n7.1 Despesas fixas\nO bloco das despesas fixas já havia sido trabalhado anteriormente, mas ficou registrada a \nnecessidade de acrescentar posteriormente alguns itens. Portanto, a lista deve ser considerada \ncomo 'estrutura já definida + itens complementares pendentes de inclusão', e não como relação \ndefinitiva.\n Despesas fixas da imobiliária — base já trabalhada anteriormente.\n Necessidade de acrescentar itens adicionais que o usuário ficou de informar.\n Controle de fornecedores e Contas a Pagar como instrumentos para administrar essas \ndespesas.\nNOTA: A relação completa dos valores e de todos os fornecedores não deve ser considerada \nfechada até a revisão final.\n<PARSED TEXT FOR PAGE: 6 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n7.2 Despesas variáveis\nNa retomada mais recente, o único item de despesa variável que estava efetivamente \nidentificado no projeto era o VISTORIADOR.\nItem Classificação no estado atual Observação\nVistoriador Despesa variável\nFoi o item expressamente \nidentificado até o ponto de \nparada.\nA lista de despesas variáveis permanece aberta para inclusão de outros itens após o \nlevantamento de fornecedores e dos custos vinculados ao volume de locações, vendas, vistorias, \nencerramentos e demais operações.\n7.3 Fornecedores\nA etapa seguinte do projeto é construir o mapa de fornecedores e classificá-los por natureza da \ndespesa. A classificação deverá considerar, no mínimo: fornecedor, serviço/produto, área \nusuária, periodicidade, valor fixo ou variável, forma de contratação, vencimento, responsável \npela conferência, responsável pelo pagamento e impacto operacional.\nCampo a controlar Objetivo\nFornecedor Identificação e cadastro\nServiço / produto Entender exatamente o que está sendo comprado\nÁrea responsável Definir o setor que utiliza e acompanha\nNatureza Fixa, variável ou outra classificação a validar\nPeriodicidade Mensal, eventual, por operação etc.\nValor Controle financeiro\nVencimento Prevenção de atrasos\nDocumento Nota fiscal, boleto, contrato ou comprovante\nConferência Quem valida a despesa\nPagamento Quem executa e quem autoriza\nIndicador Impacto no custo operacional\n8. Matriz de Garantidoras e Seguro-Fiança\nFoi definida como pendência estratégica a reunião das orientações gerais de cada garantidora e \nseguradora utilizada pela empresa para construir uma matriz comparativa e operacional.\n Critérios de aceitação.\n Perfil e requisitos do locatário.\n Documentação exigida.\n Critérios de renda e análise.\n Restrições cadastrais e situações especiais.\n Percentuais, custos e condições comerciais, quando aplicáveis.\n Coberturas e limites.\n<PARSED TEXT FOR PAGE: 7 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n Procedimentos em caso de inadimplência.\n Procedimentos para acionamento da garantia.\n Exoneração, manutenção ou encerramento da garantia.\n Observações operacionais para Comercial, Administrativo, Financeiro e Cobrança.\nNOTA: Material pendente: orientações gerais de cada garantidora e seguradora.\n9. Condomínios — base de controle\nA empresa precisa transformar os vencimentos e regras de condomínios em uma base \npadronizada de controle. O material que ficou pendente para isso é composto por atas e/ou \ntabela contendo os vencimentos dos condomínios.\n Cadastrar cada condomínio e respectivo vencimento.\n Relacionar a unidade/imóvel e a responsabilidade operacional correspondente.\n Criar mecanismo de conferência antes do vencimento.\n Integrar a informação ao Financeiro, Contas e Cobrança.\n Reduzir risco de atraso, lançamento incorreto ou cobrança indevida.\n10. Comercial, SDR, Fechamento e Vistorias\nO Comercial foi identificado como núcleo próprio, com equipe anteriormente descrita como três \npessoas e um supervisor. O desenho final deverá estabelecer claramente as etapas de prospecção,\natendimento, negociação, fechamento e transferência para as áreas responsáveis pela operação.\n SDR / prospecção: geração e organização de oportunidades.\n Comercial: atendimento, negociação e fechamento.\n Fechamento e Vistorias: formalização das etapas finais e realização/controle das vistorias.\n Lançamentos de vendas: atividade que, no modelo atual, também vinha sendo executada \npelo setor ligado ao RH; deve ser mapeada e redistribuída no desenho 2027.\n Emissão de notas fiscais: atividade igualmente mencionada como parte do escopo atual desse \nsetor; precisa ter responsável formal definido.\n Integração com Financeiro e Administrativo para que a operação comercial gere \ncorretamente seus reflexos financeiros e documentais.\n11. Modelo padrão de ficha de cada setor/função\nCada área deverá ser formalizada seguindo o mesmo padrão:\n Nome da área/função.\n Objetivo e missão.\n Responsável direto.\n Subordinação e interfaces.\n<PARSED TEXT FOR PAGE: 8 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n Responsabilidades.\n Rotinas diárias, semanais e mensais.\n Processos e fluxos.\n Entradas e saídas.\n Documentos e sistemas utilizados.\n Pontos de controle.\n KPIs e metas.\n Alçadas de decisão.\n Riscos e pontos críticos.\n Perfil e competências.\n Critérios de avaliação.\n Plano de desenvolvimento.\n12. Pessoas, RH e patrimônio humano\nO projeto parte do princípio de que o patrimônio humano da empresa deve ser organizado de \nforma coerente com responsabilidade, capacidade e perfil. A estrutura de 2027 deverá evitar \ntanto a sobrecarga de uma pessoa quanto a duplicidade de tarefas entre setores.\n Definir claramente a função de cada colaborador.\n Separar responsabilidade de execução, conferência e aprovação.\n Formalizar rotinas e expectativas.\n Criar critérios objetivos de avaliação.\n Definir KPIs e metas compatíveis com cada função.\n Identificar necessidades de treinamento e desenvolvimento.\n Revisar atividades atualmente concentradas em setores que acumulam RH, vendas, notas \nfiscais, fornecedores e Contas a Pagar.\n13. Missão, Visão e Valores\nA definição de Missão, Visão e Valores permanece como material estratégico pendente. Esses \nelementos deverão ser utilizados como referência para cultura, atendimento, gestão, \ncontratação, treinamento e avaliação de desempenho.\nElemento Função no Projeto 2027 Status\nMissão\nRazão de existir da empresa e \nvalor entregue a clientes e \nparceiros.\nPendente de consolidação\nVisão\nDireção estratégica e \nposicionamento que a empresa \npretende alcançar.\nPendente de consolidação\nValores\nPrincípios que orientam \ncomportamento, decisões, \nrelacionamento e execução.\nPendente de consolidação\n<PARSED TEXT FOR PAGE: 9 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n14. KPIs e gestão por indicadores\nO Projeto 2027 prevê gestão por indicadores, mas as metas numéricas definitivas ainda não \nforam fechadas. A lógica deverá ser: cada setor terá poucos indicadores relevantes, com \nresponsável, periodicidade, fonte do dado e ação esperada.\nÁrea Indicadores a estruturar Situação\nComercial\nProspecções, oportunidades, \nconversões, fechamentos e \nprodutividade\nA definir\nSDR\nLeads, contatos, \nreuniões/oportunidades e \nconversões\nA definir\nCobrança Inadimplência, recuperação, \nrecorrência e prazos\nEstrutura já encaminhada; metas\na definir\nFinanceiro Conciliação, repasses, \nfechamento, fluxo e divergências A definir\nContas a Pagar Pagamentos no prazo, despesas, \nfornecedores e divergências A definir\nVistorias Quantidade, prazo, retrabalho e \nencerramentos\nA definir\nRH Absenteísmo, movimentações, \ntreinamento e desempenho A definir\nGestão Indicadores consolidados da \nempresa\nA definir\n15. Fluxos e integração entre áreas\nUm dos objetivos centrais do projeto é deixar de tratar cada setor como uma ilha. Os processos \ndevem ter início, meio e fim, com passagem formal de responsabilidade.\nFluxo Áreas envolvidas Ponto de atenção\nCaptação Comercial → →\nFechamento SDR / Comercial / Fechamento Critérios claros de passagem\nLocação Cadastro/garantia → →\nFinanceiro\nComercial / Administrativo / \nFinanceiro Documentação e lançamentos\nInadimplência Cobrança → →\nFinanceiro Cobrança / Financeiro Atualização e reconciliação\nDespesa Conferência Contas → →\na Pagar Financeiro →\nÁrea solicitante / Contas / \nFinanceiro Alçada e documentação\nCondomínio Conferência → →\nLançamento\nAdministrativo / Financeiro / \nCobrança Vencimentos e regras\nEncerramento Vistoria → →\nAcertos\nFechamento/Vistorias / \nFinanceiro / Cobrança Fechamento completo\nFornecedor Documento → → Área usuária / Contas / Controle de fornecedor\n<PARSED TEXT FOR PAGE: 10 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\nPagamento Financeiro\n16. Riscos e pontos críticos a enfrentar em 2027\n Sobreposição de funções entre RH, Financeiro, Administrativo e Contas a Pagar.\n Falta de definição formal de quem executa, confere e aprova.\n Dependência de conhecimento individual não documentado.\n Ausência de matriz completa de garantidoras/seguradoras.\n Ausência da base consolidada de vencimentos de condomínios.\n Classificação incompleta dos custos e despesas fixas e variáveis.\n Falta de cadastro e classificação estruturada de fornecedores.\n KPIs ainda sem metas numéricas definitivas.\n Necessidade de consolidar Missão, Visão e Valores.\n Necessidade de transformar procedimentos em rotina de gestão, e não apenas em \ndocumentos.\n17. Pendências prioritárias — lista de retomada\n1. Receber/anexar atas ou tabela com os vencimentos dos condomínios.\n2. Receber/anexar orientações gerais de cada garantidora e seguradora.\n3. Receber/consolidar Missão, Visão e Valores.\n4. Validar a estrutura organizacional completa e os responsáveis por cada área.\n5. Concluir e formalizar a ficha do setor de Cobrança.\n6. Replicar a ficha-padrão para as demais áreas.\n7. Revisar e completar a relação de despesas fixas.\n8. Levantar e classificar as despesas variáveis, partindo do vistoriador já identificado.\n9. Levantar e classificar todos os fornecedores.\n10. Mapear as atividades hoje executadas pelo setor ligado ao RH, incluindo lançamentos de \nvendas, emissão de notas fiscais, despesas fixas, fornecedores e Contas a Pagar.\n11. Definir KPIs e metas de acompanhamento por área.\n12. Estabelecer rotina de reuniões e revisão dos indicadores.\n13. Desenhar os fluxos de interação entre áreas.\n14. Consolidar políticas e procedimentos.\n15. Fechar o organograma e as responsabilidades.\n16. Transformar o conjunto em Plano Diretor / Manual de Gestão 2027.\n18. Sequência recomendada para continuidade do trabalho\n17. Incorporar os materiais pendentes: condomínios, garantidoras/seguradoras e \nMissão/Visão/Valores.\n<PARSED TEXT FOR PAGE: 11 / 11>\nProjeto 2027 — Base de Planejamento | 27/09/2026\n18. Fechar definitivamente a estrutura do setor de Cobrança.\n19. Concluir o mapa de custos e despesas: fixas, variáveis e demais classificações necessárias.\n20. Levantar fornecedores e classificar cada contrato/serviço.\n21. Mapear as atividades atualmente acumuladas pelo setor de RH e redistribuí-las formalmente.\n22. Mapear área por área usando a ficha-padrão.\n23. Desenhar os fluxos de interação entre áreas.\n24. Definir KPIs, metas e responsáveis.\n25. Estabelecer reuniões periódicas de gestão e acompanhamento.\n26. Consolidar políticas e procedimentos em documentos operacionais.\n27. Fechar organograma, alçadas e responsabilidades.\n28. Consolidar tudo em um Plano Diretor / Manual de Gestão 2027.\n19. Critério de governança do documento\nA partir desta consolidação, novas decisões do Projeto 2027 deverão ser registradas neste \ndocumento ou em seus anexos. O objetivo é impedir que decisões importantes fiquem espalhadas\nem conversas e sejam posteriormente perdidas.\n Toda nova definição deve indicar a área afetada.\n Toda alteração de responsabilidade deve registrar quem executa, quem confere e quem \naprova.\n Toda nova despesa ou fornecedor deve ser classificado antes de entrar na estrutura \nfinanceira.\n Toda meta deve possuir responsável e periodicidade de acompanhamento.\n Itens ainda não decididos devem permanecer marcados como pendentes, sem preenchimento\npor suposição.\n20. Registro final desta versão\nCampo Registro\nDocumento Projeto 2027 — Relatório Completo e Consolidado\nData-base 27/09/2026\nStatus Consolidado / em construção\nOrigem Decisões, estruturas e pendências já registradas no \nProjeto 2027\nPróximo foco imediato Custos/despesas, fornecedores e validação da \nestrutura de responsabilidades\nDocumento final pretendido Plano Diretor / Manual de Gestão 2027\nNOTA: Este relatório foi construído preservando a distinção entre o que já foi registrado como \ndefinição, o que foi identificado na retomada e o que continua pendente. Não foram criados \nvalores, fornecedores ou regras que não constavam do material recuperado."
+    },
+    {
+      "arquivo_origem": "Projeto_2027_Base_Mestra.txt",
+      "tipo": ".txt",
+      "tamanho_bytes": 7043,
+      "conteudo": "<PARSED TEXT FOR PAGE: 1 / 4>\nPROJETO 2027\nBASE MESTRA DE PLANEJAMENTO ESTRATÉGICO E OPERACIONAL\nDocumento de continuidade — consolidado a partir das definições e pendências já registradas\n1. Objetivo deste documento\nEste documento é a base de continuidade do Projeto 2027. Seu objetivo é concentrar, em um único lugar, as \ndecisões já encaminhadas, os processos discutidos, as estruturas organizacionais, os indicadores, as \npendências e os materiais que ainda precisam ser incorporados. Ele deve ser tratado como documento-base e \natualizado progressivamente, evitando a perda de decisões entre conversas.\n2. Diretrizes gerais já estabelecidas\n Organizar a empresa com clareza de responsabilidades, evitando sobreposição de funções e tarefas sem \nresponsável definido.\n Desenhar processos e fluxos antes de cobrar resultados, deixando claro quem executa, quem confere, \nquem aprova e quem acompanha.\n Definir KPIs por área e por função, permitindo acompanhamento objetivo do desempenho.\n Valorizar o patrimônio humano da empresa e estruturar funções de acordo com responsabilidade, \ncapacidade e perfil.\n Buscar uma operação rápida, ágil e eficaz, sem perder controle, qualidade e segurança.\n Fortalecer missão, visão e valores como referência para decisões, comportamento e cultura interna.\n Transformar o planejamento em rotina de gestão, com acompanhamento periódico e revisão dos \nindicadores.\n3. Estrutura organizacional de referência\nÁreas e funções já identificadas no contexto do Projeto 2027:\n Direção / CEO\n Gerência Administrativa e Financeira\n Comercial\n Financeiro\n Contas a Pagar\n Cobrança\n Administrativo\n Jurídico / Assistência Jurídica\n SDR / prospecção\n Fechamento e Vistorias\n Recepção\n Outras funções de apoio a serem validadas na estrutura final\n4. Setor de Cobrança — trabalho já avançado\nO setor de Cobrança foi uma das áreas mais desenvolvidas na etapa anterior. A estrutura já encaminhada \ncontempla:\nDimensão Conteúdo já encaminhado\n<PARSED TEXT FOR PAGE: 2 / 4>\nMissão Definição da finalidade do setor e de sua \ncontribuição para a saúde financeira e a qualidade \nda administração.\nAtribuições Responsabilidades operacionais e de \nacompanhamento relacionadas à cobrança.\nProcessos Organização das rotinas, fluxos e pontos de controle.\nKPIs Indicadores para medir desempenho, eficiência e \nresultados.\nPerfil Características e competências esperadas do \nprofissional responsável.\nIntegração Interface com Financeiro, Contas, Administrativo, \nComercial, proprietários e demais envolvidos.\n5. Rotinas e controles financeiros/administrativos mencionados\n Janela de reconferência dos lançamentos entre os dias 20 e 30.\n Participação integrada de Contas, Cobrança e Supervisora nessa reconferência.\n Atenção aos vencimentos e lançamentos de condomínios.\n Necessidade de consolidar atas/tabelas com os vencimentos dos condomínios.\n Regras e tratamento dos casos em que o proprietário mantém a água em seu nome.\n Padronização de processos de cobrança e acompanhamento de recorrências.\n6. Matriz de Garantidoras e Seguro-Fiança\nPendência estratégica para a próxima etapa: reunir as orientações gerais de cada garantidora e seguradora \nutilizada pela empresa e transformá-las em uma matriz comparativa.\n Critérios de aceitação.\n Perfil e requisitos do locatário.\n Documentação exigida.\n Critérios de renda e análise.\n Restrições cadastrais e situações especiais.\n Percentuais, custos e condições comerciais, quando aplicáveis.\n Coberturas e limites.\n Procedimentos em caso de inadimplência.\n Procedimentos para acionamento da garantia.\n Exoneração, manutenção ou encerramento da garantia.\n Observações operacionais relevantes para Comercial, Administrativo, Financeiro e Cobrança.\n7. Condomínios — base de controle\nMaterial pendente: atas e/ou tabela contendo os vencimentos dos condomínios. Esse material deverá ser \nincorporado ao planejamento para criar uma base padronizada de controle, conferência e prevenção de \natrasos.\n8. Missão, Visão e Valores\nMaterial pendente e estratégico. A definição deverá ser incorporada à estrutura do Projeto 2027 e utilizada \ncomo referência para cultura, atendimento, gestão, contratação, treinamento e avaliação de desempenho.\n Missão — razão de existir da empresa e valor entregue aos clientes e parceiros.\n Visão — direção estratégica e posicionamento que a empresa pretende alcançar.\n<PARSED TEXT FOR PAGE: 3 / 4>\n Valores — princípios que devem orientar comportamento, decisões, relacionamento e execução.\n9. Modelo de ficha de cada setor/função\nPara padronizar o Projeto 2027, cada área/função deverá ser descrita com:\n Nome da área/função.\n Objetivo e missão.\n Responsável direto.\n Subordinação e interfaces.\n Responsabilidades.\n Rotinas diárias, semanais e mensais.\n Processos e fluxos.\n Entradas e saídas.\n Documentos e sistemas utilizados.\n Pontos de controle.\n KPIs e metas.\n Alçadas de decisão.\n Riscos e pontos críticos.\n Perfil e competências.\n Critérios de avaliação.\n Plano de desenvolvimento.\n10. Pendências prioritárias para retomada\n1. Receber/anexar atas ou tabela com os vencimentos dos condomínios.\n2. Receber/anexar orientações gerais de cada garantidora e seguradora.\n3. Receber/consolidar missão, visão e valores da empresa.\n4. Validar a estrutura organizacional completa e os responsáveis por cada área.\n5. Concluir e formalizar a ficha do setor de Cobrança.\n6. Replicar o mesmo método para as demais áreas.\n7. Definir KPIs e metas de acompanhamento por área.\n8. Estabelecer rotina de reuniões e revisão dos indicadores.\n9. Consolidar tudo em um manual/Plano Diretor do Projeto 2027.\n11. Próxima sequência de trabalho sugerida\n1. 1) Incorporar os três conjuntos de materiais pendentes: condomínios, garantidoras/seguradoras e \nmissão/visão/valores.\n2. 2) Fechar definitivamente a estrutura do setor de Cobrança.\n3. 3) Mapear área por área, usando a mesma ficha padrão.\n4. 4) Desenhar os fluxos de interação entre áreas.\n5. 5) Definir KPIs, metas e responsáveis.\n6. 6) Consolidar políticas e procedimentos em documentos operacionais.\n7. 7) Fechar o organograma e as responsabilidades.\n<PARSED TEXT FOR PAGE: 4 / 4>\n8. 8) Transformar o material em um Plano Diretor/Manual de Gestão 2027.\n12. Registro de controle do documento\nDocumento Projeto 2027 — Base Mestra\nStatus Base inicial consolidada / em construção\nData de consolidação 27/09/2026\nRegra de continuidade Novas decisões e materiais devem ser incorporados \na esta base.\nObservação: este documento consolida o que já foi registrado até aqui; itens marcados como pendências não \nforam inventados nem preenchidos por suposição. Eles permanecem aguardando os materiais ou decisões \ncorrespondentes."
+    },
+    {
+      "arquivo_origem": "POP_02_SETOR_DE_CONTAS_PROJETO_2027_PARA_VALIDACAO.pdf",
+      "tipo": ".pdf",
+      "tamanho_bytes": 59931,
+      "conteudo": "                                        PROJETO 2027\n                                    MARCOS OTERO IMÓVEIS\n                                POP 02 — SETOR DE CONTAS\n                          Procedimento Operacional Padrão | Versão de trabalho para validação\n\n\n   Código                 POP-02-CON                      Processo              Conferência e lançamento de encargos de\n                                                                                locação\n\n   Revisão                A revisar anualmente ou por     Aprovação             Direção/Gerências — pendente de validação\n                          mudança de processo\n\n   Responsabilidade       Setor de Contas                 Status                Versão de trabalho para validação\n   operacional\n\n\n Nota de controle: documento elaborado como alternativa de PDF a partir das rotinas recuperadas na Base Mestra, no Relatório\n Consolidado e no contexto disponível. As duas mensagens/prompts que o usuário informou já terem sido confirmados não\n foram localizados em texto integral nos registros acessíveis nesta busca; por isso, não foram substituídos por textos\n inventados. A recuperação literal dos prompts permanece pendente. Indicadores e metas não aprovados estão identificados\n como propostas.\n\n 1. Objetivo\n Padronizar a coleta, análise, classificação, rateio quando aplicável, lançamento e acompanhamento de encargos\n vinculados aos imóveis administrados, assegurando aderência contratual, rastreabilidade e comunicação clara com\n proprietários, inquilinos e administradoras.\n\n 2. Escopo\n Abrange demonstrativos de condomínio, água e energia, verificação das responsabilidades contratuais, lançamentos\n no Vista Locação, registros no Bitrix, controles auxiliares em Excel, comunicação com partes envolvidas e apuração de\n débitos condominiais no encerramento da locação.\n\n 3. Responsabilidades e interfaces\n • Execução operacional: Setor de Contas. Não registrar nomes individuais como responsáveis neste POP.\n\n • Interfaces: Comercial/Contratos para esclarecimentos contratuais; Cobrança para reflexos nos boletos e situações de\n inadimplência; Financeiro para conciliação e efeitos financeiros; Supervisão para exceções e acompanhamento.\n\n • Conferência e aprovação: matriz definitiva de execução, conferência, aprovação e substituição deve ser validada pela\n gestão.\n\n • Registros: toda pendência relevante deve ter providência, acompanhamento e conclusão documentados no sistema\n ou canal corporativo definido.\n\n 4. Sistemas, fontes e registros\n   Fonte / sistema                  Finalidade\n\n   Portais de administradoras       Obter demonstrativos, boletos, composição das despesas e posição de débitos.\n\n   WhatsApp e e-mail                Solicitar documentos, registrar respostas e acompanhar pedidos pendentes.\n\n   Portais de concessionárias       Consultar faturas de água e energia quando aplicável.\n\n   Vista Locação                    Registrar os valores conforme contrato e processo vigente.\n\n   Bitrix                           Registrar contrato, comunicações relevantes, solicitações, pendências e evidências.\n\n   Excel de controle                Manter cadastro de condomínios, contatos, vencimentos e controle mensal de rateios/totais.\n\n\n\n 5. Procedimento operacional\n 5.1. Conferência das responsabilidades contratuais\n • Consultar contrato de locação e ficha/comunicação comercial para identificar a responsabilidade por condomínio,\n água, energia, gás, seguros e outros encargos.\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação                                                         Página 1\n\f • Confirmar se o gás é cobrado separadamente ou está incluído no condomínio.\n\n • Em caso de dúvida ou divergência, registrar consulta e encaminhar ao setor competente antes de efetuar cobrança\n questionável.\n\n • Registrar no Bitrix o número do contrato e as comunicações comerciais relevantes.\n\n 5.2. Recebimento de demonstrativos de condomínio\n • Fontes identificadas: portal da administradora, WhatsApp, e-mail e, em condomínios pequenos sem demonstrativo\n estruturado, informação encaminhada pelo proprietário.\n\n • Nos portais, conferir condomínio, unidade e competência e obter os documentos necessários.\n\n • Por WhatsApp ou e-mail, solicitar o documento identificando condomínio, unidade e competência. Manter registro\n quando exigir acompanhamento.\n\n • Para pedidos sem resposta, acompanhar a cada 24 horas enquanto o documento for necessário, registrando as\n tentativas e escalando quando o vencimento estiver em risco.\n\n • Em condomínios pequenos em que o proprietário informa diretamente o valor e não há rateio, registrar a informação\n e lançar diretamente no boleto do inquilino somente se compatível com o contrato e o processo vigente.\n\n 5.3. Classificação, rateio e lançamento\n • Identificar competência, unidade, vencimento e composição do demonstrativo.\n\n • Separar despesas atribuíveis ao inquilino das atribuíveis ao proprietário. Despesas extraordinárias e demais encargos\n do proprietário não devem ser transferidos ao inquilino sem fundamento contratual e legal.\n\n • Realizar o rateio conforme a rotina vigente e lançar os valores no Vista Locação.\n\n • Atualizar o controle mensal em Excel, com abas por competência e totais de rateio, conforme prática descrita.\n\n • Conferir os totais do Excel com os lançamentos no Vista; corrigir divergências e manter evidência da correção.\n\n • Não se estabelece conferência pré-lançamento como etapa independente obrigatória antes do rateio; devem ser\n garantidos a classificação adequada, o lançamento correto e a reconferência posterior.\n\n 5.4. Primeiro condomínio em contrato iniciado no meio do mês\n Foi registrada a prática de utilizar a média dos últimos três meses para o primeiro condomínio quando o contrato se\n inicia no meio do mês e ajustar no segundo mês ao valor real, incluindo a diferença. A aplicação deve respeitar\n contrato, documentos disponíveis e regras de cobrança vigentes. Se não houver histórico suficiente ou houver\n divergência, validar antes de cobrar.\n\n 5.5. Água e energia\n • Consultar os portais das concessionárias quando aplicável e identificar corretamente unidade, titularidade e\n competência.\n\n • Confirmar no contrato e na ficha comercial quem responde pelo consumo e pelo pagamento.\n\n • Quando o consumo for de responsabilidade do inquilino e o processo vigente determinar lançamento direto, registrar\n o valor correspondente sem rateio indevido.\n\n • Diante de fatura ausente, consumo atípico, troca de titularidade pendente ou divergência, registrar a ocorrência e\n solicitar esclarecimento antes de concluir o lançamento.\n\n 5.6. Comunicação com proprietários e inquilinos\n Utilizar comunicação cordial, objetiva e rastreável. Identificar o imóvel, a competência, a informação ou providência\n necessária e o prazo operacional real, quando aplicável. Não prometer descontos, isenções, reembolsos ou alterações\n de responsabilidade sem confirmação e autorização. Os prompts originais confirmados pelo usuário devem ser\n inseridos literalmente quando recuperados; não foram recriados neste documento.\n\n 5.7. Débitos condominiais no encerramento\n • Consultar a administradora sobre débitos em aberto no encerramento da locação.\n\n • Registrar a solicitação e a resposta no Bitrix ou por e-mail, vinculando imóvel/unidade e contrato.\n\n • Se a administradora não fornecer os dados, comunicar o proprietário e solicitar que obtenha as informações; a\n referência operacional discutida foi retorno em 48 horas.\n\n • O prazo de 48 horas é uma referência operacional a validar pela gestão, não um prazo legal universal.\n\n • O objetivo é evitar que débitos não identificados sejam indevidamente atribuídos ao ex-inquilino ou permaneçam\n sem acompanhamento.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação                                            Página 2\n\f 5.8. Reconferência mensal\n A Base Mestra registra uma janela de reconferência entre os dias 20 e 30, com participação integrada de Setor de\n Contas, Cobrança e Supervisão. Considerar vencimentos, lançamentos de condomínio, valores no Vista e controles\n auxiliares. A data exata, o checklist e as evidências devem ser confirmados pela gestão.\n\n 6. Controles e evidências\n   Controle                       Evidência esperada\n\n   Responsabilidade contratual    Contrato/ficha consultados e dúvida encaminhada quando necessário.\n\n   Demonstrativo                  Documento recebido ou registro da solicitação e retorno.\n\n   Classificação e rateio         Demonstrativo discriminado ou memória de cálculo.\n\n   Lançamento                     Registro no Vista e controle Excel atualizado.\n\n   Divergência                    Registro no Bitrix/e-mail com providência e conclusão.\n\n   Encerramento                   Consulta de débitos e resposta ou comunicação ao proprietário.\n\n\n\n 7. Riscos e prevenção\n • Classificação incorreta: consultar contrato, ficha comercial e natureza da despesa.\n\n • Documento recebido fora do prazo: acompanhar solicitações e escalar risco de vencimento.\n\n • Divergência entre Excel e Vista: reconferir, corrigir e registrar ajuste.\n\n • Cobrança duplicada ou consumo omitido: validar unidade, competência, titularidade e histórico.\n\n • Débito não identificado no encerramento: solicitar posição formal e documentar o acompanhamento.\n\n • Comunicação sem rastreabilidade: registrar solicitação, resposta e conclusão no canal corporativo definido.\n\n 8. Indicadores — propostas sem metas aprovadas\n Os indicadores abaixo são sugestões. Nenhuma meta numérica é considerada aprovada; fórmula, fonte, periodicidade,\n meta e acompanhamento dependem de deliberação gerencial.\n\n   Indicador proposto             Medição sugerida                                                     Meta\n\n   Lançamentos antes do           Percentual de lançamentos concluídos antes do vencimento             A validar\n   vencimento                     aplicável.\n\n   Taxa de correções              Lançamentos corrigidos ÷ total de lançamentos no período.            A validar\n\n   Tempo para obter               Tempo entre solicitação e recebimento, por canal/administradora.     A validar\n   demonstrativos\n\n   Reconferência mensal           Conclusão da reconferência na janela definida e registro de          A validar\n                                  divergências.\n\n   Pendências no encerramento     Casos com posição de débitos documentada antes do fechamento.        A validar\n\n\n\n 9. Checklist resumido\n • Contrato e ficha comercial consultados quando necessários.\n\n • Condomínio, unidade, competência e vencimento identificados.\n\n • Demonstrativo obtido ou solicitação acompanhada.\n\n • Despesas separadas por responsabilidade.\n\n • Rateio calculado e lançamento realizado no Vista.\n\n • Controle Excel atualizado e totais conferidos com o Vista.\n\n • Comunicações e exceções registradas.\n\n • Débitos do encerramento acompanhados e documentados.\n\n • Reconferência mensal realizada conforme calendário a validar.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação                                           Página 3\n\f 10. Regra de conclusão\n A rotina só é concluída quando a providência tiver sido realizada, divergências relevantes estiverem tratadas ou\n formalmente encaminhadas e os registros necessários estiverem atualizados. O simples envio de uma solicitação não\n comprova conclusão.\n\n 11. Aprovação, controle e revisão\n A versão formal entra em vigor após validação gerencial, definição da data, aprovação, local oficial de armazenamento\n e responsáveis pela manutenção. Revisar anualmente ou diante de mudança relevante de processo, sistema, contrato,\n estrutura ou legislação.\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação                                        Página 4\n\f ANEXO A — PONTOS PENDENTES PARA DISCUSSÃO COM OS PARES\n Itens para deliberação; não representam decisões aprovadas. Reunião sugerida: Direção, Gerência\n Administrativo-Financeira e Gerência Comercial.\n\n A1. Matriz de execução, conferência e aprovação\n\n Confirmar alçadas, substituições e tratamento de exceções.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A2. Base de vencimentos\n\n Receber atas/tabelas das administradoras, cadastrar vencimentos e definir atualização.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A3. Janela de reconferência\n\n Confirmar período entre dias 20 e 30, checklist e evidências.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A4. Primeiro mês de condomínio\n\n Validar média dos três últimos meses e ajuste do segundo mês, inclusive ausência de histórico.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A5. Prazo de 48 horas no encerramento\n\n Validar a referência operacional de retorno do proprietário.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A6. Água em nome do proprietário\n\n Definir procedimento para consumo, comprovantes, cobrança e transição de titularidade.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A7. Prompts de comunicação\n\n Recuperar e inserir literalmente os dois prompts originais confirmados; validar canais e dados obrigatórios.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n A8. KPIs e metas\n\n Aprovar fórmulas, fontes, periodicidade, metas e acompanhamento.\n Decisão/status: □ Aprovado □ Ajustar □ Pendente □ Estudo necessário\n\n Registro/observações: ______________________________________________________________\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação                                        Página 5\n\f ANEXO B — PROMPT ORIGINAL PARA PROPRIETÁRIOS\n Estado: pendente de recuperação literal. O usuário confirmou que este prompt já havia sido elaborado e visualizado\n anteriormente, mas seu texto integral não apareceu nos arquivos pesquisados nesta tentativa. Para preservar a integridade do\n Projeto 2027, não foi substituído por uma redação nova.\n\n Campo reservado para inserir o texto original, sem alterações:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n ANEXO C — PROMPT ORIGINAL PARA INQUILINOS\n Estado: pendente de recuperação literal. O usuário confirmou que este prompt já havia sido elaborado e visualizado\n anteriormente, mas seu texto integral não apareceu nos arquivos pesquisados nesta tentativa. Para preservar a integridade do\n Projeto 2027, não foi substituído por uma redação nova.\n\n Campo reservado para inserir o texto original, sem alterações:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n ANEXO D — REGISTRO FINAL DA REUNIÃO\n Decisões aprovadas:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n Ajustes solicitados ao POP:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n Pendências e estudos:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n Setor/função responsável por cada encaminhamento:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n Prazos acordados:\n ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n Data de revisão/entrada em vigor:\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação                                               Página 6\n\f ________________________________________________________________________________\n\n ________________________________________________________________________________\n\n\n\n\nProjeto 2027 — Marcos Otero Imóveis | POP-02-CON | Versão para validação            Página 7\n\f"
+    },
+    {
+      "arquivo_origem": "Pauta_2_Projeto_2027_Fornecedores_Custos_Despesas.json",
+      "tipo": ".json",
+      "tamanho_bytes": 5991,
+      "conteudo_estruturado": {
+        "projeto": "Projeto 2027 — Marcos Otero Imóveis",
+        "documento": "Pauta 2 — Levantamento de Fornecedores, Custos e Despesas",
+        "status": "Proposta para discussão e validação na reunião",
+        "observacao_status": "Os responsáveis e prazos são sugestões, não decisões já aprovadas.",
+        "objetivo": "Concluir o levantamento e a classificação das despesas da imobiliária, estruturar o cadastro de fornecedores e definir critérios para atualização, conferência e aprovação das informações financeiras.",
+        "plano_de_trabalho": [
+          {
+            "etapa": 1,
+            "atividade": "Reunir a relação de despesas e fornecedores já identificados.",
+            "responsavel_setor_funcao": "Gerência Administrativo-Financeira",
+            "prazo_sugerido": "Até 2 dias úteis após a reunião"
+          },
+          {
+            "etapa": 2,
+            "atividade": "Conferir fornecedores, contratos, serviços e documentos de cobrança.",
+            "responsavel_setor_funcao": "Setor Administrativo-Financeiro",
+            "prazo_sugerido": "Até 5 dias úteis"
+          },
+          {
+            "etapa": 3,
+            "atividade": "Classificar despesas fixas, variáveis, eventuais, tributos e licenças, conforme os documentos disponíveis.",
+            "responsavel_setor_funcao": "Setor Administrativo-Financeiro",
+            "prazo_sugerido": "Até 5 dias úteis"
+          },
+          {
+            "etapa": 4,
+            "atividade": "Levantar despesas variáveis, começando pelas relacionadas ao vistoriador, e consolidar os dados.",
+            "responsavel_setor_funcao": "Setores envolvidos; consolidação pela Gerência Administrativo-Financeira",
+            "prazo_sugerido": "Até 7 dias úteis"
+          },
+          {
+            "etapa": 5,
+            "atividade": "Identificar valores, periodicidade, vencimentos e eventuais reajustes.",
+            "responsavel_setor_funcao": "Setor responsável por cada despesa",
+            "prazo_sugerido": "Até 7 dias úteis"
+          },
+          {
+            "etapa": 6,
+            "atividade": "Conferir duplicidades, lacunas e itens ainda sem classificação.",
+            "responsavel_setor_funcao": "Gerência Administrativo-Financeira",
+            "prazo_sugerido": "Até 8 dias úteis"
+          },
+          {
+            "etapa": 7,
+            "atividade": "Apresentar a base consolidada para validação.",
+            "responsavel_setor_funcao": "Gerência Administrativo-Financeira",
+            "prazo_sugerido": "Até 10 dias úteis após a reunião"
+          }
+        ],
+        "relacao_inicial_para_conferencia": [
+          {
+            "item": "CDL",
+            "observacao": "Conferir cadastro e natureza da despesa."
+          },
+          {
+            "item": "3 CE",
+            "observacao": "Descrição a confirmar."
+          },
+          {
+            "item": "3 Corsan",
+            "observacao": "Confirmar contratos ou unidades a que se refere."
+          },
+          {
+            "item": "Claro",
+            "observacao": "Conferir cadastro, serviço e cobrança."
+          },
+          {
+            "item": "Aluguel da sede de Itajaí",
+            "observacao": "Conferir contrato, valor e vencimento."
+          },
+          {
+            "item": "Estacionamento da base central",
+            "observacao": "Conferir contrato, valor e periodicidade."
+          },
+          {
+            "item": "Marketing recorrente",
+            "observacao": "Identificar fornecedores, serviços e periodicidade."
+          },
+          {
+            "item": "Portal Procura-se Imóvel",
+            "observacao": "Conferir fornecedor e cobrança."
+          },
+          {
+            "item": "Loft e filmagem",
+            "observacao": "Confirmar a natureza e a periodicidade de cada item."
+          },
+          {
+            "item": "Meta e WhatsApp",
+            "observacao": "Conferir contas, cobranças e classificação."
+          },
+          {
+            "item": "Jardinagem do Cassino",
+            "observacao": "Conferir prestador, valor e periodicidade."
+          },
+          {
+            "item": "Rocket — site",
+            "observacao": "Conferir serviço, contrato e cobrança."
+          },
+          {
+            "item": "Evoluxion — impressoras",
+            "observacao": "Conferir contrato ou serviço contratado."
+          },
+          {
+            "item": "CRECI",
+            "observacao": "Confirmar natureza, competência e periodicidade."
+          },
+          {
+            "item": "SECOV",
+            "observacao": "Confirmar natureza, competência e periodicidade."
+          },
+          {
+            "item": "Estimapa",
+            "observacao": "Conferir cadastro e natureza da despesa."
+          },
+          {
+            "item": "Extintores",
+            "observacao": "Confirmar se é compra, recarga, inspeção ou manutenção."
+          },
+          {
+            "item": "IPVA",
+            "observacao": "Conferir veículo relacionado e vencimentos."
+          },
+          {
+            "item": "Microsoft — três licenças",
+            "observacao": "Conferir licenças ativas, valores e renovação."
+          },
+          {
+            "item": "Certificado digital",
+            "observacao": "Conferir titularidade, validade e renovação."
+          },
+          {
+            "item": "Despesas relacionadas ao vistoriador",
+            "observacao": "Ponto de partida para mapear despesas variáveis."
+          },
+          {
+            "item": "NiaTech/Bitrix e Upstage",
+            "observacao": "Confirmar se devem integrar a base financeira."
+          }
+        ],
+        "criterios_de_classificacao_e_controle": [
+          "Registrar fornecedor ou beneficiário e descrição da despesa.",
+          "Indicar categoria financeira e setor relacionado.",
+          "Registrar valor, periodicidade, vencimento e eventual reajuste, quando confirmados.",
+          "Vincular contrato, nota fiscal, boleto ou outro documento comprobatório disponível.",
+          "Identificar o setor responsável pela conferência.",
+          "Marcar a situação como confirmada, pendente ou em validação.",
+          "Classificar como fixa, variável, eventual, tributo ou licença conforme a natureza e o comportamento efetivo do gasto."
+        ],
+        "decisoes_necessarias_na_reuniao": [
+          "Aprovar ou ajustar os prazos propostos.",
+          "Confirmar os setores responsáveis pela coleta e conferência.",
+          "Definir a função ou setor que aprovará a classificação final e suas alterações.",
+          "Estabelecer a periodicidade de atualização da base.",
+          "Definir como os dados serão conciliados com os lançamentos financeiros."
+        ],
+        "resultado_esperado": "Obter uma base única e conferida de fornecedores, custos e despesas, com classificação financeira, documentos de suporte e pendências claramente identificadas.",
+        "pendencias": [
+          "Validar responsáveis e prazos com os participantes da reunião.",
+          "Confirmar descrições ambíguas, fornecedores, valores, periodicidades e documentos.",
+          "Não tratar os itens listados como classificação definitiva até a conferência."
+        ]
+      }
+    },
+    {
+      "arquivo_origem": "Pauta_2_Projeto_2027_Fornecedores_Custos_Despesas.pdf",
+      "tipo": ".pdf",
+      "tamanho_bytes": 5446,
+      "conteudo": "                           PROJETO 2027 — MARCOS OTERO IMÓVEIS\n                PAUTA 2 — LEVANTAMENTO DE FORNECEDORES, CUSTOS E DESPESAS\n\nStatus: proposta para discussão e validação na reunião. Responsáveis e prazos são sugestões, não decisões aprovadas.\n\n1. Objetivo\nConcluir o levantamento e a classificação das despesas, estruturar o cadastro de fornecedores e definir critérios para\natualização, conferência e aprovação das informações financeiras.\n\n2. Plano de trabalho — responsáveis e prazos sugeridos\n            Etap   Atividade                                         Responsável por setor/função            Prazo sugerido\n            a\n\n            1      Reunir a relação de despesas e fornecedores       Gerência Administrativo-Financeira      Até 2 dias úteis após a\n                   já identificados.                                                                         reunião\n\n            2      Conferir fornecedores, contratos, serviços e      Setor Administrativo-Financeiro         Até 5 dias úteis\n                   documentos de cobrança.\n\n            3      Classificar despesas fixas, variáveis,            Setor Administrativo-Financeiro         Até 5 dias úteis\n                   eventuais, tributos e licenças conforme os\n                   documentos disponíveis.\n\n            4      Levantar despesas variáveis, começando            Setores envolvidos; consolidação pela   Até 7 dias úteis\n                   pelas relacionadas ao vistoriador, e              Gerência Administrativo-Financeira\n                   consolidar os dados.\n\n            5      Identificar valores, periodicidade, vencimentos   Setor responsável por cada despesa      Até 7 dias úteis\n                   e eventuais reajustes.\n\n            6      Conferir duplicidades, lacunas e itens sem        Gerência Administrativo-Financeira      Até 8 dias úteis\n                   classificação.\n\n            7      Apresentar a base consolidada para                Gerência Administrativo-Financeira      Até 10 dias úteis após a\n                   validação.                                                                                reunião\n\n\n3. Relação inicial para conferência\nItens recuperados do histórico do projeto; precisam ser conferidos e não têm classificação, valor ou periodicidade definitiva.\n\n•   CDL\n\n•   “3 CE” — descrição a confirmar\n\n•   “3 Corsan” — confirmar contratos ou unidades\n\n•   Claro\n\n•   Aluguel da sede de Itajaí\n\n•   Estacionamento da base central\n\n•   Marketing recorrente\n\n•   Portal “Procura-se Imóvel”\n\n•   Loft e filmagem\n\n•   Meta e WhatsApp\n\n•   Jardinagem do Cassino\n\n•   Rocket — site\n\n•   Evoluxion — impressoras\n\n•   CRECI\n\n•   SECOV\n\n•   Estimapa\n\n•   Extintores\n\n•   IPVA\n\n•   Microsoft — três licenças\n\f•   Certificado digital\n\n•   Despesas relacionadas ao vistoriador\n\n•   NiaTech/Bitrix e Upstage — confirmar inclusão na base financeira\n\n4. Critérios de classificação e controle\n•   Registrar fornecedor/beneficiário e descrição da despesa.\n\n•   Indicar categoria financeira e setor relacionado.\n\n•   Registrar valor, periodicidade, vencimento e reajuste, quando confirmados.\n\n•   Vincular contrato, nota fiscal, boleto ou outro comprovante disponível.\n\n•   Identificar o setor responsável pela conferência.\n\n•   Marcar a situação como confirmada, pendente ou em validação.\n\n•   Classificar conforme a natureza e o comportamento efetivo do gasto.\n\n5. Decisões necessárias na reunião\n1    Aprovar ou ajustar os prazos propostos.\n\n2    Confirmar os setores responsáveis pela coleta e conferência.\n\n3    Definir a função/setor que aprovará a classificação final.\n\n4    Estabelecer a periodicidade de atualização da base.\n\n5    Definir como os dados serão conciliados com os lançamentos financeiros.\n\n6. Resultado esperado\nObter uma base única e conferida de fornecedores, custos e despesas, com classificação financeira, documentos de suporte\ne pendências identificadas.\n\n\nRegistro: pauta pendente de validação até que os participantes aprovem responsáveis, prazos e critérios de controle.\n\f"
+    },
+    {
+      "arquivo_origem": "Base_Mestre_Fornecedores_Custos_Despesas_Projeto_2027.csv",
+      "tipo": ".csv",
+      "tamanho_bytes": 3336,
+      "conteudo_estruturado": [
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "CDL;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar nome completo",
+          "null": [
+            " contrato/serviço e cobrança"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "3 CE;;;;;;;;;;;;;Pendente de conferência;;;;\"Descrição ambígua; confirmar o que significa e quantos contratos/serviços são\""
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Corsan — registro 1;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar unidade/contrato e se é distinto dos demais registros"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Corsan — registro 2;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar unidade/contrato e se é distinto dos demais registros"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Corsan — registro 3;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar unidade/contrato e se é distinto dos demais registros"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Claro;;;;;;;;;;;;;Pendente de conferência;;;;Identificar linhas/serviços e faturas vinculadas"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Aluguel da sede de Itajaí;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato",
+          "null": [
+            " vencimento e reajuste"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Estacionamento da base central;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato",
+          "null": [
+            " quantidade de vagas e vencimento"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Marketing recorrente;;;;;;;;;;;;;Pendente de conferência;;;;Separar fornecedores/serviços que compõem o gasto"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Portal Procura-se Imóvel;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor",
+          "null": [
+            " plano e periodicidade"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Loft;;;;;;;;;;;;;Pendente de conferência;;;;Separar serviços e cobranças por tipo"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Filmagem;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor",
+          "null": [
+            " frequência e vínculo com Loft ou outro contrato"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Meta;;;;;;;;;;;;;Pendente de conferência;;;;Conferir conta de anúncios e forma de cobrança"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "WhatsApp;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar plataforma/serviço e forma de cobrança"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Jardinagem do Cassino;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor e frequência do serviço"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Rocket — site;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato",
+          "null": [
+            " hospedagem/manutenção e periodicidade"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Evoluxion — impressoras;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar contrato",
+          "null": [
+            " locação/manutenção e vencimento"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "CRECI;;;;;;;;;;;;;Pendente de conferência;;;;Identificar taxa/contribuição e periodicidade"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "SECOV;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar entidade",
+          "null": [
+            " contribuição/serviço e vencimento"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Estimapa;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar serviço contratado e periodicidade"
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Extintores;;;;;;;;;;;;;Pendente de conferência;;;;Identificar fornecedor",
+          "null": [
+            " manutenção/recarga e validade"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "IPVA;;;;;;;;;;;;;Pendente de conferência;;;;Identificar veículo",
+          "null": [
+            " exercício e vencimento"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Microsoft — 3 licenças;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar produtos",
+          "null": [
+            " usuários/licenças e periodicidade"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Certificado digital;;;;;;;;;;;;;Pendente de conferência;;;;Identificar titular/empresa",
+          "null": [
+            " tipo e data de expiração"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "NiaTech / Bitrix;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar cadastro financeiro",
+          "null": [
+            " contrato",
+            " serviços e custo"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Upstage;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar cadastro financeiro",
+          "null": [
+            " contrato",
+            " serviços e custo"
+          ]
+        },
+        {
+          "fornecedor_despesa;razao_social_nome_completo;cnpj_cpf;servico_produto;categoria;centro_custo_unidade;valor_bruto;periodicidade;data_vencimento;data_proxima_renovacao_reajuste;forma_pagamento;contrato_pedido;responsavel_setor;situacao_cadastro;classificacao_fixa_variavel;obrigatoria_discricionaria;documento_fonte;observacoes_pendencias": "Vistoriador;;;;;;;;;;;;;Pendente de conferência;;;;Confirmar fornecedor",
+          "null": [
+            " forma de cobrança e frequência"
+          ]
+        }
+      ]
+    },
+    {
+      "arquivo_origem": "Base_Mestre_Fornecedores_Custos_Despesas_Projeto_2027.json",
+      "tipo": ".json",
+      "tamanho_bytes": 21566,
+      "conteudo_estruturado": {
+        "projeto": "Projeto 2027 — Marcos Otero Imóveis",
+        "titulo": "Base mestre para preenchimento — fornecedores, custos e despesas",
+        "status": "Modelo preliminar; não representa confirmação de cadastro, valores ou classificação.",
+        "instrucoes": "Preencher os campos vazios com base em contrato, fatura, boleto ou outro comprovante. Confirmar descrições ambíguas antes de classificar. Não presumir valores, periodicidade ou situação cadastral.",
+        "colunas": [
+          {
+            "campo": "fornecedor_despesa",
+            "descricao": "Fornecedor ou despesa (preenchido com a lista preliminar)"
+          },
+          {
+            "campo": "razao_social_nome_completo",
+            "descricao": "Razão social/nome completo"
+          },
+          {
+            "campo": "cnpj_cpf",
+            "descricao": "CNPJ/CPF, quando aplicável"
+          },
+          {
+            "campo": "servico_produto",
+            "descricao": "Serviço ou produto contratado"
+          },
+          {
+            "campo": "categoria",
+            "descricao": "Categoria: serviço, utilidade, aluguel, taxa, manutenção etc."
+          },
+          {
+            "campo": "centro_custo_unidade",
+            "descricao": "Centro de custo/unidade atendida"
+          },
+          {
+            "campo": "valor_bruto",
+            "descricao": "Valor bruto da cobrança"
+          },
+          {
+            "campo": "periodicidade",
+            "descricao": "Mensal, bimestral, trimestral, anual, por demanda ou outra"
+          },
+          {
+            "campo": "data_vencimento",
+            "descricao": "Dia/data de vencimento"
+          },
+          {
+            "campo": "data_proxima_renovacao_reajuste",
+            "descricao": "Próxima renovação ou reajuste"
+          },
+          {
+            "campo": "forma_pagamento",
+            "descricao": "Forma de pagamento"
+          },
+          {
+            "campo": "contrato_pedido",
+            "descricao": "Número/link do contrato ou pedido"
+          },
+          {
+            "campo": "responsavel_setor",
+            "descricao": "Setor responsável pela conferência"
+          },
+          {
+            "campo": "situacao_cadastro",
+            "descricao": "Pendente, cadastrado, em conferência ou descontinuado"
+          },
+          {
+            "campo": "classificacao_fixa_variavel",
+            "descricao": "Fixa, variável ou eventual — confirmar"
+          },
+          {
+            "campo": "obrigatoria_discricionaria",
+            "descricao": "Obrigatória/contratual ou discricionária — confirmar"
+          },
+          {
+            "campo": "documento_fonte",
+            "descricao": "Fatura, boleto, nota fiscal, contrato ou outro comprovante"
+          },
+          {
+            "campo": "observacoes_pendencias",
+            "descricao": "Observações, dúvidas e providências pendentes"
+          }
+        ],
+        "registros": [
+          {
+            "fornecedor_despesa": "CDL",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar nome completo, contrato/serviço e cobrança"
+          },
+          {
+            "fornecedor_despesa": "3 CE",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Descrição ambígua; confirmar o que significa e quantos contratos/serviços são"
+          },
+          {
+            "fornecedor_despesa": "Corsan — registro 1",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar unidade/contrato e se é distinto dos demais registros"
+          },
+          {
+            "fornecedor_despesa": "Corsan — registro 2",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar unidade/contrato e se é distinto dos demais registros"
+          },
+          {
+            "fornecedor_despesa": "Corsan — registro 3",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar unidade/contrato e se é distinto dos demais registros"
+          },
+          {
+            "fornecedor_despesa": "Claro",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Identificar linhas/serviços e faturas vinculadas"
+          },
+          {
+            "fornecedor_despesa": "Aluguel da sede de Itajaí",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar contrato, vencimento e reajuste"
+          },
+          {
+            "fornecedor_despesa": "Estacionamento da base central",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar contrato, quantidade de vagas e vencimento"
+          },
+          {
+            "fornecedor_despesa": "Marketing recorrente",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Separar fornecedores/serviços que compõem o gasto"
+          },
+          {
+            "fornecedor_despesa": "Portal Procura-se Imóvel",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar fornecedor, plano e periodicidade"
+          },
+          {
+            "fornecedor_despesa": "Loft",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Separar serviços e cobranças por tipo"
+          },
+          {
+            "fornecedor_despesa": "Filmagem",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar fornecedor, frequência e vínculo com Loft ou outro contrato"
+          },
+          {
+            "fornecedor_despesa": "Meta",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Conferir conta de anúncios e forma de cobrança"
+          },
+          {
+            "fornecedor_despesa": "WhatsApp",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar plataforma/serviço e forma de cobrança"
+          },
+          {
+            "fornecedor_despesa": "Jardinagem do Cassino",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar fornecedor e frequência do serviço"
+          },
+          {
+            "fornecedor_despesa": "Rocket — site",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar contrato, hospedagem/manutenção e periodicidade"
+          },
+          {
+            "fornecedor_despesa": "Evoluxion — impressoras",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar contrato, locação/manutenção e vencimento"
+          },
+          {
+            "fornecedor_despesa": "CRECI",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Identificar taxa/contribuição e periodicidade"
+          },
+          {
+            "fornecedor_despesa": "SECOV",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar entidade, contribuição/serviço e vencimento"
+          },
+          {
+            "fornecedor_despesa": "Estimapa",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar serviço contratado e periodicidade"
+          },
+          {
+            "fornecedor_despesa": "Extintores",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Identificar fornecedor, manutenção/recarga e validade"
+          },
+          {
+            "fornecedor_despesa": "IPVA",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Identificar veículo, exercício e vencimento"
+          },
+          {
+            "fornecedor_despesa": "Microsoft — 3 licenças",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar produtos, usuários/licenças e periodicidade"
+          },
+          {
+            "fornecedor_despesa": "Certificado digital",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Identificar titular/empresa, tipo e data de expiração"
+          },
+          {
+            "fornecedor_despesa": "NiaTech / Bitrix",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar cadastro financeiro, contrato, serviços e custo"
+          },
+          {
+            "fornecedor_despesa": "Upstage",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar cadastro financeiro, contrato, serviços e custo"
+          },
+          {
+            "fornecedor_despesa": "Vistoriador",
+            "razao_social_nome_completo": "",
+            "cnpj_cpf": "",
+            "servico_produto": "",
+            "categoria": "",
+            "centro_custo_unidade": "",
+            "valor_bruto": "",
+            "periodicidade": "",
+            "data_vencimento": "",
+            "data_proxima_renovacao_reajuste": "",
+            "forma_pagamento": "",
+            "contrato_pedido": "",
+            "responsavel_setor": "",
+            "situacao_cadastro": "Pendente de conferência",
+            "classificacao_fixa_variavel": "",
+            "obrigatoria_discricionaria": "",
+            "documento_fonte": "",
+            "observacoes_pendencias": "Confirmar fornecedor, forma de cobrança e frequência"
+          }
+        ],
+        "criterios_sugeridos": {
+          "periodicidade": [
+            "Mensal",
+            "Bimestral",
+            "Trimestral",
+            "Semestral",
+            "Anual",
+            "Por demanda",
+            "Eventual",
+            "A confirmar"
+          ],
+          "classificacao_fixa_variavel": [
+            "Fixa",
+            "Variável",
+            "Eventual",
+            "A confirmar"
+          ],
+          "situacao_cadastro": [
+            "Pendente de conferência",
+            "Cadastrado e conferido",
+            "Cadastro incompleto",
+            "Descontinuado",
+            "A confirmar"
+          ],
+          "obrigatoria_discricionaria": [
+            "Obrigatória/contratual",
+            "Discricionária",
+            "A confirmar"
+          ]
+        },
+        "observacao": "A lista foi compilada das referências já disponíveis nas conversas do Projeto 2027. Pode não ser exaustiva; “3 CE” permanece ambíguo e deve ser esclarecido."
+      }
+    },
+    {
+      "arquivo_origem": "Organograma_Projeto_2027_Governanca_Alternativa.svg",
+      "tipo": ".svg",
+      "tamanho_bytes": 8180,
+      "conteudo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1600\" height=\"1120\" viewBox=\"0 0 1600 1120\">\n<rect width=\"100%\" height=\"100%\" fill=\"#f4f8fc\"/>\n<rect x=\"0\" y=\"0\" width=\"1600\" height=\"112\" fill=\"#123b66\"/>\n<text x=\"800\" y=\"42\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#ffffff\">PROJETO 2027 — MARCOS OTERO IMÓVEIS</text>\n<text x=\"800\" y=\"78\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"20\" fill=\"#dceafa\">ORGANOGRAMA E GOVERNANÇA — ALTERNATIVA DE TRABALHO</text>\n\n<rect x=\"570\" y=\"140\" width=\"460\" height=\"78\" rx=\"14\" fill=\"#e9f2fb\" stroke=\"#123b66\" stroke-width=\"2.5\"/>\n<rect x=\"570\" y=\"140\" width=\"460\" height=\"42\" rx=\"12\" fill=\"#123b66\"/>\n<rect x=\"570\" y=\"170\" width=\"460\" height=\"12\" fill=\"#123b66\"/>\n<text x=\"800.0\" y=\"168\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#ffffff\">CEO / DIREÇÃO</text>\n<text x=\"588\" y=\"210\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Direção estratégica e governança</text>\n<path d=\"M800 218 V250 H400 V275 M800 250 H1200 V275\" fill=\"none\" stroke=\"#557b9b\" stroke-width=\"3\"/>\n<rect x=\"105\" y=\"275\" width=\"590\" height=\"145\" rx=\"14\" fill=\"#ffffff\" stroke=\"#3a779f\" stroke-width=\"2.5\"/>\n<rect x=\"105\" y=\"275\" width=\"590\" height=\"42\" rx=\"12\" fill=\"#245d86\"/>\n<rect x=\"105\" y=\"305\" width=\"590\" height=\"12\" fill=\"#245d86\"/>\n<text x=\"400.0\" y=\"303\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#ffffff\">STAFF — NÍVEL ESTRATÉGICO</text>\n<text x=\"123\" y=\"345\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Contabilidade terceirizada</text>\n<text x=\"123\" y=\"373\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Escritório Jurídico terceirizado</text>\n<rect x=\"905\" y=\"275\" width=\"590\" height=\"145\" rx=\"14\" fill=\"#ffffff\" stroke=\"#3a779f\" stroke-width=\"2.5\"/>\n<rect x=\"905\" y=\"275\" width=\"590\" height=\"42\" rx=\"12\" fill=\"#245d86\"/>\n<rect x=\"905\" y=\"305\" width=\"590\" height=\"12\" fill=\"#245d86\"/>\n<text x=\"1200.0\" y=\"303\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">GESTÃO ESTRATÉGICA</text>\n<text x=\"923\" y=\"345\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">CEO / Direção mantém a responsabilidade decisória</text>\n<text x=\"923\" y=\"373\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Staff presta assessoria; não é gerência interna</text>\n<path d=\"M800 218 V452\" fill=\"none\" stroke=\"#557b9b\" stroke-width=\"3\"/>\n<rect x=\"40\" y=\"450\" width=\"1520\" height=\"48\" rx=\"10\" fill=\"#d7ebf8\" stroke=\"#2876a6\" stroke-width=\"2\"/>\n<text x=\"800\" y=\"481\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#123b66\">NÍVEL TÁTICO — GERÊNCIAS, SERVIÇOS E PARCEIROS EXTERNOS</text>\n<rect x=\"55\" y=\"525\" width=\"350\" height=\"140\" rx=\"14\" fill=\"#fff\" stroke=\"#0e83a5\" stroke-width=\"2.5\"/>\n<rect x=\"55\" y=\"525\" width=\"350\" height=\"42\" rx=\"12\" fill=\"#0e83a5\"/>\n<rect x=\"55\" y=\"555\" width=\"350\" height=\"12\" fill=\"#0e83a5\"/>\n<text x=\"230.0\" y=\"553\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16\" font-weight=\"700\" fill=\"#ffffff\">GERÊNCIA ADMIN.-FINANCEIRA</text>\n<text x=\"73\" y=\"595\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Gestão administrativa e financeira</text>\n<rect x=\"435\" y=\"525\" width=\"350\" height=\"140\" rx=\"14\" fill=\"#fff\" stroke=\"#0e83a5\" stroke-width=\"2.5\"/>\n<rect x=\"435\" y=\"525\" width=\"350\" height=\"42\" rx=\"12\" fill=\"#0e83a5\"/>\n<rect x=\"435\" y=\"555\" width=\"350\" height=\"12\" fill=\"#0e83a5\"/>\n<text x=\"610.0\" y=\"553\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#ffffff\">GERÊNCIA DE VENDAS</text>\n<text x=\"453\" y=\"595\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Gestão comercial e resultados</text>\n<rect x=\"815\" y=\"525\" width=\"350\" height=\"140\" rx=\"14\" fill=\"#fff\" stroke=\"#0e83a5\" stroke-width=\"2.5\"/>\n<rect x=\"815\" y=\"525\" width=\"350\" height=\"42\" rx=\"12\" fill=\"#0e83a5\"/>\n<rect x=\"815\" y=\"555\" width=\"350\" height=\"12\" fill=\"#0e83a5\"/>\n<text x=\"990.0\" y=\"553\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#ffffff\">TI E MARKETING</text>\n<text x=\"833\" y=\"595\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">TI — serviço terceirizado</text>\n<text x=\"833\" y=\"623\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Marketing — serviço terceirizado</text>\n<rect x=\"1195\" y=\"525\" width=\"350\" height=\"140\" rx=\"14\" fill=\"#fff\" stroke=\"#0e83a5\" stroke-width=\"2.5\"/>\n<rect x=\"1195\" y=\"525\" width=\"350\" height=\"42\" rx=\"12\" fill=\"#0e83a5\"/>\n<rect x=\"1195\" y=\"555\" width=\"350\" height=\"12\" fill=\"#0e83a5\"/>\n<text x=\"1370.0\" y=\"553\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#ffffff\">PARCEIROS DE NEGÓCIO</text>\n<text x=\"1213\" y=\"595\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">NiaTech — fornece o Bitrix</text>\n<text x=\"1213\" y=\"623\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Upstage — em consolidação</text>\n<path d=\"M800 498 V690\" fill=\"none\" stroke=\"#557b9b\" stroke-width=\"3\"/>\n<rect x=\"40\" y=\"690\" width=\"1520\" height=\"48\" rx=\"10\" fill=\"#d8f0e8\" stroke=\"#16816f\" stroke-width=\"2\"/>\n<text x=\"800\" y=\"721\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#07594f\">NÍVEL OPERACIONAL — SUPERVISÕES, EQUIPES E EXECUÇÃO DOS PROCESSOS</text>\n<rect x=\"55\" y=\"765\" width=\"470\" height=\"205\" rx=\"14\" fill=\"#fff\" stroke=\"#16816f\" stroke-width=\"2.5\"/>\n<rect x=\"55\" y=\"765\" width=\"470\" height=\"42\" rx=\"12\" fill=\"#16816f\"/>\n<rect x=\"55\" y=\"795\" width=\"470\" height=\"12\" fill=\"#16816f\"/>\n<text x=\"290.0\" y=\"793\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">LOCAÇÃO E PESSOAS</text>\n<text x=\"73\" y=\"835\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Cobrança • Contas • Encerramento</text>\n<text x=\"73\" y=\"863\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Manutenção • Contratos • Recepção</text>\n<rect x=\"565\" y=\"765\" width=\"470\" height=\"205\" rx=\"14\" fill=\"#fff\" stroke=\"#16816f\" stroke-width=\"2.5\"/>\n<rect x=\"565\" y=\"765\" width=\"470\" height=\"42\" rx=\"12\" fill=\"#16816f\"/>\n<rect x=\"565\" y=\"795\" width=\"470\" height=\"12\" fill=\"#16816f\"/>\n<text x=\"800.0\" y=\"793\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">COMERCIAL DE LOCAÇÃO E SDR</text>\n<text x=\"583\" y=\"835\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Captação, atendimento e qualificação</text>\n<text x=\"583\" y=\"863\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Propostas, conversão e acompanhamento</text>\n<rect x=\"1075\" y=\"765\" width=\"470\" height=\"205\" rx=\"14\" fill=\"#fff\" stroke=\"#16816f\" stroke-width=\"2.5\"/>\n<rect x=\"1075\" y=\"765\" width=\"470\" height=\"42\" rx=\"12\" fill=\"#16816f\"/>\n<rect x=\"1075\" y=\"795\" width=\"470\" height=\"12\" fill=\"#16816f\"/>\n<text x=\"1310.0\" y=\"793\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">VENDAS E DEMAIS EQUIPES</text>\n<text x=\"1093\" y=\"835\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Supervisões de vendas e equipes</text>\n<text x=\"1093\" y=\"863\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#243746\">Execução conforme processos e POPs</text>\n<rect x=\"55\" y=\"1000\" width=\"1490\" height=\"74\" rx=\"10\" fill=\"#fff4dc\" stroke=\"#d39b2c\" stroke-width=\"2\"/>\n<text x=\"800\" y=\"1028\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#6d4d08\">NOTAS DE GOVERNANÇA</text>\n<text x=\"800\" y=\"1054\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#4d4638\">NiaTech e Upstage são parceiros externos, não departamentos internos. O posicionamento tático indica interface com a gestão,</text>\n<text x=\"800\" y=\"1073\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#4d4638\">não autoridade hierárquica. Documento de trabalho sujeito à validação da Direção.</text>\n</svg>",
+      "texto_visivel_svg": "PROJETO 2027 — MARCOS OTERO IMÓVEIS ORGANOGRAMA E GOVERNANÇA — ALTERNATIVA DE TRABALHO CEO / DIREÇÃO Direção estratégica e governança STAFF — NÍVEL ESTRATÉGICO Contabilidade terceirizada Escritório Jurídico terceirizado GESTÃO ESTRATÉGICA CEO / Direção mantém a responsabilidade decisória Staff presta assessoria; não é gerência interna NÍVEL TÁTICO — GERÊNCIAS, SERVIÇOS E PARCEIROS EXTERNOS GERÊNCIA ADMIN.-FINANCEIRA Gestão administrativa e financeira GERÊNCIA DE VENDAS Gestão comercial e resultados TI E MARKETING TI — serviço terceirizado Marketing — serviço terceirizado PARCEIROS DE NEGÓCIO NiaTech — fornece o Bitrix Upstage — em consolidação NÍVEL OPERACIONAL — SUPERVISÕES, EQUIPES E EXECUÇÃO DOS PROCESSOS LOCAÇÃO E PESSOAS Cobrança • Contas • Encerramento Manutenção • Contratos • Recepção COMERCIAL DE LOCAÇÃO E SDR Captação, atendimento e qualificação Propostas, conversão e acompanhamento VENDAS E DEMAIS EQUIPES Supervisões de vendas e equipes Execução conforme processos e POPs NOTAS DE GOVERNANÇA NiaTech e Upstage são parceiros externos, não departamentos internos. O posicionamento tático indica interface com a gestão, não autoridade hierárquica. Documento de trabalho sujeito à validação da Direção."
+    }
+  ]
+}
