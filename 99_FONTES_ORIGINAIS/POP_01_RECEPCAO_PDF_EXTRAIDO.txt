@@ -1,0 +1,426 @@
+<PARSED TEXT FOR PAGE: 1 / 9>
+                 PROJETO 2027 — MARCOS OTERO IMÓVEIS
+                                              POP 01 — RECEPÇÃO
+                Procedimento Operacional Padrão | Versão de trabalho para validação gerencial
+
+
+       Código                     POP-01-REC
+
+       Processo                   Recepção, triagem e atendimento
+
+       Revisão                    Anual ou extraordinária, diante de mudança relevante
+
+       Aprovação                  Direção e Gerências — confirmar na reunião
+
+
+ Nota de controle: este documento consolida o procedimento em formato de trabalho. Os itens expressamente indicados no
+ Anexo A e as metas de KPI permanecem pendentes de deliberação e não devem ser tratados como decisões aprovadas.
+
+ 1. Objetivo
+ Padronizar o atendimento, a triagem, o registro, o encaminhamento e o acompanhamento das demandas recebidas pela
+ Recepção, assegurando atendimento profissional e acolhedor, segurança, organização e rastreabilidade.
+
+ 2. Escopo
+ Aplica-se ao atendimento presencial e telefônico, triagem, apoio administrativo, chaves e placas, documentos e
+ correspondências, encomendas e materiais, suprimentos, motoboy, aniversários, visitantes, achados e perdidos, abertura e
+ fechamento e demais rotinas descritas neste POP.
+
+ 3. Responsabilidades e governança
+ • Execução das rotinas: Recepção.
+
+ • Acompanhamento dos indicadores: Supervisão responsável; análise e deliberação pelos Gerentes.
+
+ • Substituição: conforme matriz de substituição definida pela gestão.
+
+ • Alterações formais, aprovação e revisão: Direção/Gerências, conforme alçada acordada.
+
+ • Revisão ordinária anual e revisão extraordinária quando houver mudança de processo, sistema, estrutura, legislação ou
+ ocorrência relevante.
+
+ 4. Recepção como central de triagem
+ Classificar as demandas como (a) Comercial, (b) Atendimento Administrativo ou (c) Cliente Interno. Identificar a
+ necessidade, classificar, registrar quando aplicável e encaminhar ao responsável. O cliente não precisa conhecer a estrutura
+ interna da empresa.
+
+ 5. Classificação e encaminhamento
+
+ 5.1 Comercial
+ Compra, venda, locação, captação, anúncios, visitas, preço e indicações. Fazer qualificação básica, criar/atualizar registro
+ no Bitrix quando aplicável e encaminhar ao corretor de plantão/roleta. A Recepção não negocia nem fecha negócios.
+
+ 5.2 Administrativo
+ Manutenção, cobrança/boleto, contratos, encerramento, condomínio, água, energia, documentos, reajuste e renovação.
+ Identificar cliente, imóvel ou contrato quando aplicável e encaminhar ao setor responsável.
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                     Página 1
+<PARSED TEXT FOR PAGE: 2 / 9>
+ 5.3 Cliente interno
+ Chaves, placas, documentos, plantão, CRM, materiais e suporte operacional. Classificar e encaminhar; bloqueios
+ operacionais recebem prioridade.
+
+ 6. Canais de entrada
+ Presencial
+ Acolher, identificar motivo e responsável, triar e registrar no Bitrix quando houver acompanhamento; encaminhar ao
+ responsável ou à roleta aplicável.
+
+ Telefone
+ Atender, triar e encaminhar. Se o responsável não atender, registrar recado e criar/atualizar Bitrix quando houver
+ necessidade de acompanhamento.
+
+ Indicação recebida na Recepção
+ Registrar e encaminhar ao Comercial via Bitrix e plantão/roleta, conforme fluxo definido.
+
+ WhatsApp, e-mail, site e Instagram
+ O SDR recebe e distribui conforme o fluxo digital definido. Se a demanda chegar à Recepção por engano, encaminhar ao
+ fluxo correto sem duplicar registro.
+
+ 7. Registro no Bitrix
+ Quando houver necessidade de acompanhamento, registrar conforme aplicável: data/hora, nome e contato, canal,
+ classificação/subcategoria, motivo, cliente novo/existente, imóvel/código/contrato, responsável, resumo, prioridade e setor de
+ destino. Atualizar o registro até o encaminhamento ou conclusão da etapa sob responsabilidade da Recepção.
+
+ 8. SLA de primeira resposta — proposta a validar
+ Parâmetros de trabalho: urgente, até 15 minutos; prioridade, até 1 hora; rotina, até 4 horas úteis. Comercial deve seguir o
+ SLA específico validado para Comercial/SDR. O Bitrix deve apoiar o monitoramento; demandas sem ação devem ser
+ sinalizadas ao responsável e escaladas à Supervisão e, quando necessário, à Gerência. Prazos finais, horário útil e
+ exceções devem ser deliberados no Anexo A.
+
+ 9. Regra de encerramento
+ Contato realizado não significa demanda concluída. Encerrar somente após registrar a providência realizada e, quando
+ aplicável, a confirmação ao solicitante e/ou evidência de conclusão, com atualização do Bitrix.
+
+ 10. Urgência e prioridade
+
+ 10.1 Urgente
+ Fogo/fumaça, risco elétrico, vazamento intenso ou alagamento, condição insegura, risco à integridade física,
+ invasão/arrombamento, imóvel sem segurança, emergência condominial, prazo jurídico/contratual imediato ou risco de perda
+ significativa imediata. A Recepção sinaliza e aciona o responsável; o setor competente confirma a natureza técnica.
+
+ 10.2 Prioridade
+ Prazo próximo, documento que bloqueia operação, problema que bloqueia cliente, reclamação repetida, cliente além do
+ SLA, risco de reclamação formal, negociação ativa, proposta/visita, documentação de fechamento ou atividade que bloqueia
+ outro setor. Reincidência pode elevar a prioridade.
+
+ 11. Reclamações e manifestações
+ Ouvir e acolher sem discutir ou fazer promessas fora da alçada. Registrar objetivamente, identificar cliente/imóvel/contrato
+ quando aplicável, classificar prioridade e encaminhar. Escalar à Supervisão em caso de reincidência, impacto elevado ou
+ risco reputacional. Tipos sugeridos no Bitrix: solicitação, dúvida, reclamação, sugestão, elogio e incidente.
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                     Página 2
+<PARSED TEXT FOR PAGE: 3 / 9>
+ 12. Atendimentos sem agendamento e agendamentos
+ Sem agendamento: acolher, entender, registrar quando aplicável, localizar responsável/substituto e, se necessário, oferecer
+ retorno ou agendamento. Comercial: agenda/roleta e corretor. Administrativo: agendamento com o responsável. Registrar no
+ Bitrix quando houver acompanhamento.
+
+ 13. Proprietários e inquilinos
+ Quando a pessoa não souber qual setor resolve, acolher, identificar, entender, classificar e encaminhar ao
+ responsável/substituto ou agendar retorno. Não exigir que o cliente identifique o setor correto.
+
+ 14. Atendimento telefônico
+ Meta operacional proposta: atender em até três toques em 95% dos casos. Usar saudação profissional e acolhedora,
+ identificar solicitante e motivo, resolver apenas o que estiver dentro da competência da Recepção e, se o responsável não
+ atender, registrar recado/protocolo e acompanhar conforme aplicável.
+
+ 15. Abertura — 8h30
+ Checklist: salas, recepção e banheiros; limpeza; janelas/temperatura; TV; café/água; plantas; telefone/internet; impressoras;
+ apresentação do ambiente; plantão; claviculário; pendências anteriores e compromissos. A rotina diária não exige card.
+ Exceções devem constar na Ata/Registro de Excepcionalidades.
+
+ 16. Fechamento
+ Conferir salas e áreas comuns, equipamentos, impressoras/TV/telefone, ar-condicionado e iluminação, portas/janelas,
+ claviculário e chaves pendentes, documentos/materiais, segurança/acessos/alarme quando aplicável, controles do dia e
+ pendências relevantes. Rotina não exige card; exceções devem ser registradas.
+
+ 17. Controle de chaves
+ Identificar cada chave pelo imóvel. Na retirada, registrar nome, CRECI quando aplicável, imóvel, data/hora, finalidade e
+ previsão de devolução. Na devolução, conferir chave, integridade, data/hora e responsável. Registrar transferências/cadeia
+ de custódia. Atraso, perda ou dano devem ser registrados e comunicados à Supervisão. Manter protocolo e planilha de
+ controle.
+
+ 18. Controle de placas
+ Manter protocolo e planilha com imóvel/endereço, identificação da placa, responsável, datas, finalidade, retirada/devolução,
+ condição e situação (disponível, instalada, em trânsito, danificada ou baixada). Registrar instalação, transferência, retirada
+ por venda/locação, dano ou perda.
+
+ 19. Documentos e autoridades
+ Receber, identificar, protocolar e encaminhar documentos para o setor responsável; a Recepção não interpreta conteúdo
+ jurídico. Para autoridade pública, Oficial de Justiça, fiscalização, órgão público ou documento oficial: identificar, protocolar
+ quando cabível, não discutir nem interpretar, comunicar imediatamente a Supervisão de RH/Financeiro e encaminhar ao
+ fluxo competente.
+
+ 20. Fornecedores, corretores e colaboradores
+ Identificar a pessoa, confirmar o motivo, localizar o responsável, registrar quando necessário e encaminhar. Se o
+ responsável estiver indisponível, acionar substituto. Bloqueios operacionais recebem prioridade.
+
+ 21. Controle de acesso e visitantes
+ Antes de permitir acesso às áreas internas, identificar a pessoa, confirmar o motivo da visita e o responsável interno. Para
+ autoridade ou cliente agendado, confirmar chegada e avisar o responsável. Para visitante sem agendamento, localizar
+ responsável/substituto e, se indisponível, oferecer retorno ou agendamento. Não criar card apenas pela chegada, salvo
+ necessidade de acompanhamento.
+
+ 22. Correspondências, encomendas e materiais
+ Receber, identificar destinatário, registrar quando necessário, comunicar o responsável e encaminhar. Correspondência
+ oficial ou com prazo segue fluxo especial. Divergência ou avaria deve ser registrada e comunicada.
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                          Página 3
+<PARSED TEXT FOR PAGE: 4 / 9>
+ 23. Achados e perdidos
+ Manter caixa em local definido pela gestão. Identificar e registrar item, data/local em que foi encontrado, pessoa que
+ entregou, tentativas de localizar proprietário, local de guarda e data/responsável pela devolução. Guardar com segurança;
+ documentos, chaves e itens relevantes devem ser comunicados à Supervisão.
+
+ 24. Materiais e suprimentos
+ Receber solicitações, verificar necessidade operacional, consolidar e encaminhar para autorização da Supervisão de
+ RH/Financeiro. A Recepção não autoriza compras. Manter estoque mínimo dos consumíveis definidos e comunicar risco de
+ falta.
+
+ 25. Motoboy
+ Toda corrida exige autorização prévia da Supervisão de RH/Financeiro. Registrar solicitação, autorização, realização e
+ comprovantes. Às sextas-feiras, consolidar o total semanal e encaminhar à Supervisão com comprovantes/fotos.
+
+ 26. Aniversários
+ Manter lista atualizada, acompanhar datas e organizar homenagem/registro fotográfico conforme orientação da gestão,
+ preservando os registros organizados.
+
+ 27. Digitalização
+ Digitalizar quando solicitado e encaminhar o arquivo ao responsável. O original segue o fluxo físico definido. A Recepção
+ não interpreta o conteúdo nem assume a gestão posterior do arquivo.
+
+ 28. Falhas de equipamentos, internet, telefone ou sistemas
+ Identificar e registrar a exceção quando aplicável e comunicar os Supervisores. O tratamento é do setor competente. A
+ Recepção não aciona diretamente suporte técnico como regra, salvo autorização ou procedimento aprovado.
+
+ 29. Plantão de corretores
+ Identificar quem está escalado e, quando necessário, comunicar o Gerente Comercial de Vendas. A Recepção não
+ administra escala, não substitui e não decide a distribuição de oportunidades.
+
+ 30. Ata/Registro de Excepcionalidades
+ Registrar ocorrências fora da rotina ou relevantes. Campos mínimos: data, horário, excepcionalidade, providência adotada,
+ responsável acionado e situação. Exemplos: chave não devolvida, placa danificada, equipamento com problema, falha de
+ telefone/internet, segurança, falta de material essencial, comportamento inadequado de visitante e entrega divergente.
+
+ 31. Indicadores e KPIs — propostas para deliberação
+ KPIs propostos
+ 1) Atendimento telefônico até três toques: meta proposta 95%. 2) Satisfação do atendimento: meta proposta acima de 90%.
+ 3) Precisão dos registros: meta proposta inferior a 3% de erros. 4) Cumprimento do SLA: conforme matriz de prioridade a
+ aprovar. Metas não são definitivas. Definir fórmula, fonte, amostra, frequência, responsável pela apuração e apresentação
+ dos resultados.
+
+ 32. Evidências e registros
+ Protocolos e planilhas de chaves e placas; protocolos de documentos; Ata/Registro de Excepcionalidades; cards/registros do
+ Bitrix quando aplicável; controles de materiais e motoboy; registros de aniversários; indicadores e registros de atendimento
+ quando aplicável.
+
+ 33. Checklist resumido
+ Abertura às 8h30 executada; ambiente e recursos verificados; plantão identificado; chaves e placas controladas; demandas
+ classificadas e encaminhadas; Bitrix atualizado quando aplicável; protocolos preenchidos; exceções registradas; materiais
+ encaminhados para autorização; motoboy realizado somente com autorização; fechamento executado e pendências
+ relevantes comunicadas.
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                      Página 4
+<PARSED TEXT FOR PAGE: 5 / 9>
+ 34. Regra de ouro
+ A Recepção acolhe, identifica, classifica, registra quando necessário e direciona corretamente. Não assume
+ responsabilidade técnica ou decisória de outros setores e não transfere o cliente sem compreender sua necessidade.
+
+ 35. Aprovação, controle e revisão
+ Este POP integra o Sistema de Gestão do Projeto 2027. A versão formal só entra em vigor após validação gerencial,
+ definição da data, local oficial de armazenamento e responsáveis por sua manutenção.
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                  Página 5
+<PARSED TEXT FOR PAGE: 6 / 9>
+ ANEXO A — PONTOS PENDENTES PARA DISCUSSÃO COM OS PARES
+ Esta seção deve permanecer ao final do documento. Os itens abaixo são propostas de deliberação, não decisões já
+ aprovadas. Reunião: Direção, Gerência Administrativo/Financeira e Gerência Comercial.
+
+ A1. Validação final do POP
+ Confirmar se o fluxo de triagem, registro, encaminhamento, substituição e escalonamento reflete a operação real.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A2. Exceções e comunicações entre gestores
+ Definir quais ocorrências são comunicadas apenas à Supervisão e quais exigem comunicação direta à Gerência; definir
+ canal, prazo e critério de escalonamento.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A3. Visitantes e acesso interno
+ Validar o procedimento para visitantes sem agendamento, autoridades, fornecedores e situações em que o responsável não
+ esteja disponível.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A4. Caixa de Achados e Perdidos
+ Definir local de guarda, forma de registro, prazo de retenção, acesso e procedimento de entrega ao proprietário.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A5. Solicitações excepcionais de colaboradores/corretores
+ Confirmar quando encaminhar à Supervisão de RH/Financeiro, quando exigir autorização e quando registrar em Ata, sem
+ criar card de rotina.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A6. Motoboy, materiais e compras
+ Confirmar alçada de aprovação, comprovantes exigidos, frequência da prestação de contas e tratamento de urgências.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A7. Controle de chaves e placas
+ Validar campos, conferência, procedimento de atraso/perda/dano e frequência de auditoria das planilhas.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A8. Bitrix e canais digitais
+ Confirmar quando a Recepção cria/atualiza cards, quando o SDR é responsável e como evitar duplicidade entre canais.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A9. SLA de primeira resposta
+ Deliberar sobre urgente 15 minutos, prioridade 1 hora e rotina 4 horas úteis; definir horário útil, exceções, escalonamento e
+ SLA Comercial/SDR.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                      Página 6
+<PARSED TEXT FOR PAGE: 7 / 9>
+ Registro/observações: __________________________________________________________________________
+
+
+ A10. KPIs da Recepção
+ Deliberar sobre telefone em até três toques (95%), satisfação (>90%), precisão (<3% de erros) e SLA. Definir fórmula, fonte,
+ amostra, periodicidade e responsável pela apuração.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A11. Indicadores adicionais
+ Decidir se serão medidos tempo de encaminhamento, demandas reabertas, reclamações reincidentes, registros incompletos
+ e satisfação por canal.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A12. Checklists de abertura e fechamento
+ Confirmar horário, itens de conferência, tratamento de falhas e ocorrências que exigem registro formal.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A13. Matriz de substituição
+ Definir como identificar o substituto de cada setor e registrar indisponibilidade/ausência.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+ A14. Aprovação e vigência
+ Registrar aprovadores, data de vigência, local oficial de armazenamento e periodicidade de revisão.
+ Decisão/status: ■ Aprovado ■ Ajustar ■ Pendente ■ Estudo necessário
+
+ Registro/observações: __________________________________________________________________________
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                   Página 7
+<PARSED TEXT FOR PAGE: 8 / 9>
+ ANEXO B — QUADRO DE DELIBERAÇÃO DOS KPIs
+ Preencher na reunião. As metas abaixo permanecem propostas até deliberação dos gestores.
+
+      KPI                          Meta proposta     Meta aprovada      Fórmula/fonte/frequência   Responsável (setor/função)
+
+      Telefone atendido até três   95%               _____________      ________________________   ________________
+      toques                                         ___
+
+      Satisfação do                >90%              _____________      ________________________   ________________
+      atendimento                                    ___
+
+      Precisão dos registros       <3% de erros      _____________      ________________________   ________________
+                                                     ___
+
+      Cumprimento do SLA           Conforme          _____________      ________________________   ________________
+                                   matriz            ___
+
+      Indicadores adicionais (se   A definir         _____________      ________________________   ________________
+      aprovados)                                     ___
+
+
+ Data da deliberação: ____________________ Participantes: __________________________________________
+
+ Observações gerais: ______________________________________________________________________________
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação                                            Página 8
+<PARSED TEXT FOR PAGE: 9 / 9>
+ ANEXO C — REGISTRO FINAL DA REUNIÃO
+ Decisões aprovadas:
+ ______________________________________________________________________________________________
+
+ ______________________________________________________________________________________________
+
+ Ajustes solicitados ao POP:
+ ______________________________________________________________________________________________
+
+ ______________________________________________________________________________________________
+
+ Pendências e estudos:
+ ______________________________________________________________________________________________
+
+ ______________________________________________________________________________________________
+
+ Setor/função responsável por cada encaminhamento:
+ ______________________________________________________________________________________________
+
+ ______________________________________________________________________________________________
+
+ Prazos acordados:
+ ______________________________________________________________________________________________
+
+ ______________________________________________________________________________________________
+
+ Data de revisão/entrada em vigor:
+ ______________________________________________________________________________________________
+
+ ______________________________________________________________________________________________
+
+
+
+
+Projeto 2027 — Marcos Otero Imóveis | POP-01-REC | Versão de trabalho para validação              Página 9
