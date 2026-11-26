@@ -1,0 +1,97 @@
+{
+  "projeto": "Projeto 2027 — Marcos Otero Imóveis",
+  "documento": "Pauta 2 — Levantamento de Fornecedores, Custos e Despesas",
+  "status": "Proposta para discussão e validação na reunião",
+  "observacao_status": "Os responsáveis e prazos são sugestões, não decisões já aprovadas.",
+  "objetivo": "Concluir o levantamento e a classificação das despesas da imobiliária, estruturar o cadastro de fornecedores e definir critérios para atualização, conferência e aprovação das informações financeiras.",
+  "plano_de_trabalho": [
+    {
+      "etapa": 1,
+      "atividade": "Reunir a relação de despesas e fornecedores já identificados.",
+      "responsavel_setor_funcao": "Gerência Administrativo-Financeira",
+      "prazo_sugerido": "Até 2 dias úteis após a reunião"
+    },
+    {
+      "etapa": 2,
+      "atividade": "Conferir fornecedores, contratos, serviços e documentos de cobrança.",
+      "responsavel_setor_funcao": "Setor Administrativo-Financeiro",
+      "prazo_sugerido": "Até 5 dias úteis"
+    },
+    {
+      "etapa": 3,
+      "atividade": "Classificar despesas fixas, variáveis, eventuais, tributos e licenças, conforme os documentos disponíveis.",
+      "responsavel_setor_funcao": "Setor Administrativo-Financeiro",
+      "prazo_sugerido": "Até 5 dias úteis"
+    },
+    {
+      "etapa": 4,
+      "atividade": "Levantar despesas variáveis, começando pelas relacionadas ao vistoriador, e consolidar os dados.",
+      "responsavel_setor_funcao": "Setores envolvidos; consolidação pela Gerência Administrativo-Financeira",
+      "prazo_sugerido": "Até 7 dias úteis"
+    },
+    {
+      "etapa": 5,
+      "atividade": "Identificar valores, periodicidade, vencimentos e eventuais reajustes.",
+      "responsavel_setor_funcao": "Setor responsável por cada despesa",
+      "prazo_sugerido": "Até 7 dias úteis"
+    },
+    {
+      "etapa": 6,
+      "atividade": "Conferir duplicidades, lacunas e itens ainda sem classificação.",
+      "responsavel_setor_funcao": "Gerência Administrativo-Financeira",
+      "prazo_sugerido": "Até 8 dias úteis"
+    },
+    {
+      "etapa": 7,
+      "atividade": "Apresentar a base consolidada para validação.",
+      "responsavel_setor_funcao": "Gerência Administrativo-Financeira",
+      "prazo_sugerido": "Até 10 dias úteis após a reunião"
+    }
+  ],
+  "relacao_inicial_para_conferencia": [
+    {"item": "CDL", "observacao": "Conferir cadastro e natureza da despesa."},
+    {"item": "3 CE", "observacao": "Descrição a confirmar."},
+    {"item": "3 Corsan", "observacao": "Confirmar contratos ou unidades a que se refere."},
+    {"item": "Claro", "observacao": "Conferir cadastro, serviço e cobrança."},
+    {"item": "Aluguel da sede de Itajaí", "observacao": "Conferir contrato, valor e vencimento."},
+    {"item": "Estacionamento da base central", "observacao": "Conferir contrato, valor e periodicidade."},
+    {"item": "Marketing recorrente", "observacao": "Identificar fornecedores, serviços e periodicidade."},
+    {"item": "Portal Procura-se Imóvel", "observacao": "Conferir fornecedor e cobrança."},
+    {"item": "Loft e filmagem", "observacao": "Confirmar a natureza e a periodicidade de cada item."},
+    {"item": "Meta e WhatsApp", "observacao": "Conferir contas, cobranças e classificação."},
+    {"item": "Jardinagem do Cassino", "observacao": "Conferir prestador, valor e periodicidade."},
+    {"item": "Rocket — site", "observacao": "Conferir serviço, contrato e cobrança."},
+    {"item": "Evoluxion — impressoras", "observacao": "Conferir contrato ou serviço contratado."},
+    {"item": "CRECI", "observacao": "Confirmar natureza, competência e periodicidade."},
+    {"item": "SECOV", "observacao": "Confirmar natureza, competência e periodicidade."},
+    {"item": "Estimapa", "observacao": "Conferir cadastro e natureza da despesa."},
+    {"item": "Extintores", "observacao": "Confirmar se é compra, recarga, inspeção ou manutenção."},
+    {"item": "IPVA", "observacao": "Conferir veículo relacionado e vencimentos."},
+    {"item": "Microsoft — três licenças", "observacao": "Conferir licenças ativas, valores e renovação."},
+    {"item": "Certificado digital", "observacao": "Conferir titularidade, validade e renovação."},
+    {"item": "Despesas relacionadas ao vistoriador", "observacao": "Ponto de partida para mapear despesas variáveis."},
+    {"item": "NiaTech/Bitrix e Upstage", "observacao": "Confirmar se devem integrar a base financeira."}
+  ],
+  "criterios_de_classificacao_e_controle": [
+    "Registrar fornecedor ou beneficiário e descrição da despesa.",
+    "Indicar categoria financeira e setor relacionado.",
+    "Registrar valor, periodicidade, vencimento e eventual reajuste, quando confirmados.",
+    "Vincular contrato, nota fiscal, boleto ou outro documento comprobatório disponível.",
+    "Identificar o setor responsável pela conferência.",
+    "Marcar a situação como confirmada, pendente ou em validação.",
+    "Classificar como fixa, variável, eventual, tributo ou licença conforme a natureza e o comportamento efetivo do gasto."
+  ],
+  "decisoes_necessarias_na_reuniao": [
+    "Aprovar ou ajustar os prazos propostos.",
+    "Confirmar os setores responsáveis pela coleta e conferência.",
+    "Definir a função ou setor que aprovará a classificação final e suas alterações.",
+    "Estabelecer a periodicidade de atualização da base.",
+    "Definir como os dados serão conciliados com os lançamentos financeiros."
+  ],
+  "resultado_esperado": "Obter uma base única e conferida de fornecedores, custos e despesas, com classificação financeira, documentos de suporte e pendências claramente identificadas.",
+  "pendencias": [
+    "Validar responsáveis e prazos com os participantes da reunião.",
+    "Confirmar descrições ambíguas, fornecedores, valores, periodicidades e documentos.",
+    "Não tratar os itens listados como classificação definitiva até a conferência."
+  ]
+}
