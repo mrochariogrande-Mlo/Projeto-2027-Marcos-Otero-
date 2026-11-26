@@ -1,0 +1,125 @@
+PROJETO 2027 — RECUPERAÇÃO DA ORIGEM DO BRIEFING / BRAINSTORMING
+Marcos Otero Imóveis
+Data de consolidação: 12/10/2026
+
+1. REGISTRO MAIS ANTIGO LOCALIZADO
+
+Até o momento, o registro mais antigo recuperado que pode ter relação com a origem do planejamento é de 17/07/2026.
+
+IMPORTANTE: este registro NÃO pode ser afirmado, com segurança, como “a primeira conversa do Projeto 2027”. O que foi recuperado é um conjunto de discussões anteriores ao nome Projeto 2027 que já tratavam de problemas e decisões de gestão posteriormente incorporados ao projeto.
+
+2. CONVERSA RECUPERADA — 17/07/2026
+
+- Márcio se identifica como gerente da Marcos Otero Imóveis.
+- Discussão envolvendo retenção de locatária, pintura, infiltrações/fissuras, desocupação e multa.
+- Preocupação com satisfação do cliente e com a possibilidade de evitar uma desocupação desnecessária.
+- Prazo mencionado de aproximadamente 7 a 10 dias para pintura após análise das infiltrações/fissuras.
+- Abordagem: explicar providências técnicas, entender se o imóvel ainda atendia às necessidades da cliente e negociar solução.
+- Objetivo gerencial identificado: reduzir desocupação e custos decorrentes de multa, preservando a satisfação do cliente.
+
+Outro assunto registrado no mesmo período:
+- Discussão sobre administração imobiliária e tratamento financeiro/tributário.
+- Procuração não altera o contribuinte do Imposto de Renda: o aluguel continua sendo declarado pelo proprietário.
+- Recursos recebidos pela imobiliária em nome de terceiros devem ser tratados como recursos de terceiros, e não como receita própria da imobiliária.
+- Foram discutidos riscos fiscais e a correta separação entre valores da imobiliária e valores pertencentes aos proprietários.
+
+3. POR QUE ESTE MATERIAL É RELEVANTE PARA O PROJETO 2027
+
+Os temas já antecipam problemas que posteriormente aparecem no planejamento:
+- satisfação e retenção de clientes;
+- manutenção e resolução de problemas de imóveis;
+- prevenção de desocupações;
+- controle de custos;
+- responsabilidade e fluxo financeiro;
+- separação entre recursos da imobiliária e recursos de terceiros;
+- necessidade de processos mais claros e controlados.
+
+Portanto, 17/07/2026 deve ser tratado como possível marco de “pré-história” do Projeto 2027, e não como sua origem comprovada.
+
+4. O QUE JÁ ESTÁ COMPROVADAMENTE POSTERIOR
+
+Em 26/09/2026 aparece registrado de forma explícita o “Brainstorming Estratégico do Projeto 2027”, incluindo:
+- Gov.br;
+- Autentique;
+- Credit Side;
+- corretores terceiros/parceiros;
+- formas de remuneração recorrente;
+- percentuais;
+- controles;
+- metas;
+- impactos financeiros.
+
+Em 28/09/2026 houve a preocupação de recuperar a primeira conversa em que o Projeto 2027 nasceu, mesmo que ainda não tivesse esse nome.
+
+5. PARTE PARA ANÁLISE COM OS PARES
+
+5.1 SATISFAÇÃO E RETENÇÃO DO CLIENTE
+- Quais são hoje os principais motivos de desocupação?
+- Quantas desocupações poderiam ser evitadas com atuação preventiva?
+- Existe procedimento padrão para infiltração, fissuras, pintura ou outros problemas que ameaçam a permanência do locatário?
+- Quem decide quando uma solução de manutenção deve ser priorizada para retenção?
+- Devemos criar indicador de retenção/desocupação evitável?
+- Como medir satisfação após uma ocorrência de manutenção?
+
+5.2 MANUTENÇÃO
+- Qual deve ser o SLA para primeiro atendimento?
+- Qual o prazo-alvo para solução de ocorrências simples, médias e complexas?
+- Como registrar autorização do proprietário e evidências da execução?
+- Como controlar orçamento, prestador, prazo e retorno ao cliente?
+- Como evitar ocorrência parada por falta de retorno?
+- Deve haver pesquisa de satisfação após o encerramento?
+
+5.3 ENCERRAMENTO DE LOCAÇÃO
+- Como reduzir conflitos e custos na desocupação?
+- Como integrar vistoria, manutenção, chaves, contas finais e acerto financeiro?
+- Qual o prazo padrão para vistoria após aviso de saída?
+- Quais evidências devem obrigatoriamente ficar registradas?
+- Como evitar cobrança posterior indevida ao ex-locatário?
+
+5.4 FINANCEIRO / RECURSOS DE TERCEIROS
+- Os fluxos atuais deixam clara a separação entre receita da imobiliária e valores de terceiros?
+- Quem confere recebimentos e repasses?
+- Quais controles precisam de dupla conferência?
+- Existem riscos de mistura de contas, lançamentos ou classificações?
+- Quais relatórios devem ser apresentados periodicamente à gestão?
+
+5.5 PROCESSOS E RESPONSABILIDADES
+- Quais atividades hoje dependem excessivamente de conhecimento individual?
+- Onde existem retrabalhos?
+- Quais processos ainda são controlados por planilhas, mensagens ou memória?
+- O que precisa obrigatoriamente gerar registro/evidência no Bitrix ou outro sistema?
+- Quais decisões devem ter alçada definida?
+
+5.6 INDICADORES
+Avaliar com os pares a necessidade de indicadores para:
+- satisfação do cliente;
+- taxa de desocupação;
+- desocupação evitável;
+- tempo de atendimento de manutenção;
+- tempo de resolução;
+- retrabalho;
+- custos de manutenção;
+- tempo de encerramento;
+- divergências financeiras;
+- ocorrências de cobrança ou repasse.
+
+6. PONTOS QUE NÃO DEVEM SER TRATADOS COMO CONFIRMADOS
+
+Até o momento, não foi localizada evidência suficiente para afirmar que, em 17/07/2026, já existiam:
+- o nome “Projeto 2027”;
+- o organograma atual;
+- a estrutura do Supervisor de Locação e Pessoas;
+- o Setor de Contas com o desenho atualmente definido;
+- a estrutura do Supervisor Comercial de Locação;
+- os POPs;
+- a matriz completa de KPIs;
+- a estrutura ISO;
+- todas as decisões sobre Bitrix, Loft CRM, garantidoras e comissionamento.
+
+7. CONCLUSÃO DE TRABALHO
+
+A evidência atualmente recuperada indica que o pensamento gerencial que deu origem ao Projeto 2027 pode ter começado antes de sua formalização em setembro.
+
+O registro de 17/07/2026 é o marco mais antigo localizado nesta busca com conteúdo diretamente relacionado à gestão da imobiliária.
+
+Para o trabalho interno, usar este documento como base histórica de investigação e discutir com os pares os pontos da seção 5, sem transformar hipóteses em decisões já tomadas.
