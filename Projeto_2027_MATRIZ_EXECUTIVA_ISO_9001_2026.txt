@@ -1,0 +1,61 @@
+<PARSED TEXT FOR SHEET: 1 / 4 TABS
+TAB NAME: Setores>
+index,Setor,Finalidade,KPI,Status
+0,CEO,"estratégia, governança, resultados e recursos.",A definir,Estruturar
+1,Gerente Administrativo e Financeiro,"orçamento, finanças, administração, fornecedores e controles.",A definir,Estruturar
+2,Supervisor RH/Financeiro,"pessoas, competências, treinamento, despesas fixas, fornecedores, contas a pagar corporativas e controles.",A definir,Estruturar
+3,Supervisor de Locação e Pessoas,"operação da carteira e liderança de Cobrança, Contas, Encerramento, Manutenção, Contratos e Recepção.",A definir,Estruturar
+4,Cobrança,"inadimplência, contatos, negociação dentro de alçadas e escalonamento.",A definir,Estruturar
+5,Contas,"condomínios, água/consumos, rateios, conferência e lançamentos da locação.",A definir,Estruturar
+6,Encerramento,"aviso, vistoria final, pendências, reparos e acerto.",A definir,Estruturar
+7,Manutenção,"chamado, triagem, orçamento, autorização, execução, conferência e satisfação.",A definir,Estruturar
+8,Contratos,"documentos, garantias, assinatura, aditivos e rastreabilidade.",A definir,Estruturar
+9,Recepção,"acolhimento, triagem, registro, encaminhamento e retorno.",A definir,Estruturar
+10,Supervisor de SDR,"dono do pré-vendas: leads, SLA, qualificação, agenda, follow-up, CRM Loft e reativação.",A definir,Estruturar
+11,Estagiário,apoio ao SDR sob supervisão.,A definir,Estruturar
+12,Supervisor de Comercial de Locação,"dono do funil de locação: captação, visitas, propostas, crédito/garantia, conversão e contratos; vaga prioritária.",A definir,Estruturar
+13,Comercial Locação 1–4,"captação, atendimento, visitas, propostas, negociação, follow-up e fechamento.",A definir,Estruturar
+14,Gerente de Vendas,"planejamento, metas, indicadores e gestão dos cinco supervisores.",A definir,Estruturar
+15,Supervisores de Vendas 1–5,"gestão de equipe, leads, visitas, negociação, propostas, treinamento e resultados.",A definir,Estruturar
+<PARSED TEXT FOR SHEET: 2 / 4 TABS
+TAB NAME: Processos>
+index,ID,Etapa,Entrada,Saída,Dono,Registro,KPI,Meta,Status
+0,P01,Captação,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+1,P02,Lead,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+2,P03,Qualificação,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+3,P04,Visita,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+4,P05,Proposta,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+5,P06,Crédito,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+6,P07,Garantia,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+7,P08,Contrato,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+8,P09,Vistoria,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+9,P10,Entrega,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+10,P11,Cobrança,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+11,P12,Manutenção,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+12,P13,Reajuste,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+13,P14,Renovação,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+14,P15,Rescisão,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+15,P16,Vistoria final,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+16,P17,Encerramento,Etapa anterior,Etapa concluída,A definir,CRM/Bitrix/planilha,A definir,A definir,Estruturar
+<PARSED TEXT FOR SHEET: 3 / 4 TABS
+TAB NAME: KPIs>
+index,Indicador,Fórmula,Fonte,Frequência,Responsável,Meta
+0,Taxa de ocupação,Imóveis locados / imóveis disponíveis,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+1,Inadimplência,Valor vencido / valor faturado,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+2,SLA 1º contato SDR,Leads dentro do SLA / leads recebidos,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+3,Conversão em contrato,Contratos / oportunidades qualificadas,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+4,Tempo para locar,Contrato – disponibilidade,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+5,Tempo de manutenção,Fechamento – abertura,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+6,Satisfação do cliente,Respostas positivas / respostas válidas,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+7,Tempo de encerramento,Encerramento – aviso/chaves,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+8,Retrabalho contratual,Contratos corrigidos / contratos,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+9,Turnover,Desligamentos / quadro médio,CRM/Financeiro/Bitrix,Mensal,A definir,A definir
+<PARSED TEXT FOR SHEET: 4 / 4 TABS
+TAB NAME: Riscos>
+index,Risco,Controle,Responsável,Impacto,Ação,Status
+0,Fechamento x risco,Critérios/alçadas,Sup. Comercial Locação,Alto,Formalizar política,Pendente
+1,Atraso manutenção,SLA/fornecedores,Sup. Locação e Pessoas,Alto,Dashboard,Pendente
+2,Disputa encerramento,Checklist/vistoria,Encerramento,Alto,POP,Pendente
+3,Erro contas/rateios,Conferência,Contas,Alto,Dupla checagem,Pendente
+4,Lead sem contato,SLA/CRM,Sup. SDR,Médio,Dashboard,Pendente
+5,Erro financeiro,Checklist,Sup. RH/Financeiro,Alto,Fechamento padronizado,Pendente

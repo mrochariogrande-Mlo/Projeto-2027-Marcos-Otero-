@@ -1,0 +1,303 @@
+<PARSED TEXT FOR PAGE: 1 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+PROJETO 2027
+MARCOS OTERO IMÓVEIS
+BASE MESTRA — CHAT MESTRE
+Documento consolidado das informações disponíveis no histórico e contexto do projeto
+Atualização: 29/09/2026
+<PARSED TEXT FOR PAGE: 2 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+1. Finalidade do documento
+Este documento consolida, em uma única base, as informações disponíveis sobre o Projeto 2027 –
+Marcos Otero Imóveis. A finalidade é servir como documento mestre para continuidade do 
+planejamento, evitando perda de decisões, hipóteses, pendências e definições já discutidas.
+Quando uma informação não está fechada, ela é indicada como proposta, em desenvolvimento 
+ou pendente. Não foram inventados dados que não constam do material disponível.
+2. Diretrizes gerais do Projeto 2027
+ Reorganizar a empresa para 2027 com maior clareza de responsabilidades, processos, 
+indicadores e níveis de gestão.
+ Separar claramente projeto, atribuição, tarefa, processo e plano de carreira.
+ Construir organograma funcional e descrição de cargos.
+ Definir KPIs, checklists, scripts e rotinas por setor.
+ Reavaliar estrutura Comercial, Locação, Administrativo, Financeiro, RH e Jurídico.
+ Mapear custos, despesas fixas, despesas variáveis e fornecedores.
+ Criar mecanismos de crescimento de carteira e captação.
+ Usar referências de mercado e benchmarking para validar modelos quando necessário.
+ Transformar o material em uma base contínua, atualizável e utilizável pela gestão.
+3. Estrutura empresarial — panorama consolidado
+A estrutura discutida parte de uma empresa com aproximadamente 20 pessoas, distribuídas 
+entre áreas Comercial, Administrativo e Financeiro, com atuação jurídica e funções 
+especializadas dentro da operação.
+ Comercial.
+ Locação / Administrativo.
+ Financeiro.
+ RH / Pessoas.
+ Jurídico.
+ Manutenção e atendimento de chamados.
+ Contratos e rescisões.
+ Cobrança.
+ Contas a pagar.
+ Fornecedores e despesas.
+Há uma proposta de reorganização para reduzir sobreposição de funções e criar supervisões 
+mais claras.
+<PARSED TEXT FOR PAGE: 3 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+4. Estrutura atual/proposta de supervisão
+4.1 Supervisão Administrativa / Locação
+ Supervisão administrativa.
+ Cobrança.
+ Contratos.
+ Contas a pagar de terceiros, vinculadas à área financeira e à supervisão.
+ Manutenção de chamados de locatários.
+ Rotinas administrativas da carteira.
+4.2 Supervisão de Locação e Pessoas
+Foi destacada pelo usuário a necessidade de manter uma função específica de “Supervisora de 
+Locação e Pessoas”, que havia ficado ausente de uma versão anterior da base.
+ A função deverá ser preservada no desenho final.
+ Detalhamento de atribuições, indicadores e posição hierárquica ainda precisa ser fechado.
+4.3 Financeiro + RH
+Foi discutida uma estrutura integrada de Financeiro e RH, vinculada à supervisão, porque o 
+núcleo financeiro também vinha executando funções de pessoas e rotinas relacionadas ao 
+Comercial.
+ Lançamentos de vendas.
+ Rateio de vendas / contratos de venda.
+ Emissão de notas fiscais.
+ Despesas fixas da imobiliária.
+ Controle de fornecedores.
+ Contas a pagar.
+ Interface com o setor de Vendas.
+ Rotinas de RH, conforme desenho final do setor.
+O escopo definitivo e a divisão interna de responsabilidades ainda precisam ser formalizados.
+5. Comercial — reorganização proposta
+O Comercial é um dos principais focos de transformação do Projeto 2027.
+ Atualmente existem aproximadamente 3 pessoas no Comercial.
+ Atividades atuais: visitas, captação, porta, leads, e-mails, ficha, análise de crédito e escolha de 
+garantia.
+ CRM utilizado: Loft.
+ Garantias trabalhadas: CredPago, CredAluga, seguro-fiança e fiadores.
+<PARSED TEXT FOR PAGE: 4 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+ Há intenção de separar a análise de crédito e garantia da atuação direta do corretor, 
+reduzindo conflito de interesse entre fechamento e segurança da locação.
+5.1 Nova supervisão Comercial
+ Criar uma função de supervisor Comercial.
+ Meta de remuneração discutida: aproximadamente 5%, sem aumento do pool total do 
+Comercial.
+ A supervisão poderá assumir análise de crédito e análise de garantias.
+ Organizar agenda de captação.
+ Acompanhar leads convertidos.
+ Acompanhar leads esperados.
+ Acompanhar remarketing.
+ Conectar números de contratos e SDR semanalmente.
+ Poderá também atuar em captação.
+5.2 Modelo de comissão
+ Pool comercial atualmente mencionado: 22,5% do valor da taxa de contrato.
+ Divisão atual mencionada: 12,5% para captação + 10% para contrato efetivado.
+ Proposta: comissão individual somente após 5 contratos fechados.
+ Também foi discutida a existência de uma meta global.
+Esses percentuais são registros do modelo discutido e devem ser validados antes da implantação.
+5.3 Estrutura futura de canais
+ Estudar possível atendente específico para canal online.
+ Avaliar uso de equipamentos eletrônicos de medição.
+ Melhorar qualidade de filmagem e materiais para tráfego pago.
+ Acompanhar conversão de leads e remarketing por canal.
+6. Locação e Administração de carteira
+A operação administra aproximadamente 700 imóveis locados, segundo os números discutidos.
+6.1 Manutenção
+ Canal de chamados por Bitrix.
+ Dashboard de chamados.
+ Fluxo: locatário imobiliária proprietário fornecedores/orçamentos aprovação do → → → →
+proprietário execução acompanhamento. → →
+ A função de manutenção atua como mediadora entre as partes.
+ Necessidade identificada: criar indicador de satisfação pós-serviço.
+ Necessidade de padronizar prazo, retorno, acompanhamento e encerramento do chamado.
+<PARSED TEXT FOR PAGE: 5 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+6.2 Rescisão / entrega do imóvel
+ Recebimento de aviso de 30 dias ou devolução imediata das chaves, conforme situação 
+contratual.
+ Solicitação de vistoria em aproximadamente 48–72 horas.
+ Termo/resultado da vistoria.
+ Identificação de reparos de responsabilidade do locatário.
+ Execução por locatário ou fornecedor parceiro.
+ Apuração de dias de ocupação.
+ Apuração de água, energia, condomínio e demais encargos finais.
+ Emissão do boleto final.
+ Conciliação em Excel de imóveis ocupados/desocupados, com saldos positivos ou negativos.
+ Planilha de pagamentos a fornecedores.
+6.3 Contas a pagar / condomínio
+ Pagamento de condomínio.
+ Repasse/cobrança ao locatário ou proprietário conforme natureza da despesa.
+ Despesas extraordinárias e despesas legalmente atribuídas ao proprietário devem ser 
+segregadas.
+ Em imóveis em que o proprietário mantém a conta de água, existe rotina de 
+cobrança/controle do consumo.
+Foi identificada a necessidade de formalizar esses procedimentos no manual/contrato de 
+prestação de serviços ao proprietário.
+7. Financeiro e RH
+ Contas a pagar.
+ Despesas fixas.
+ Fornecedores.
+ Notas fiscais.
+ Lançamentos de vendas.
+ Rateios de vendas e contratos.
+ Interface com o Comercial.
+ Rotinas de RH e pessoas.
+ Controle e acompanhamento financeiro da operação.
+A divisão final entre Financeiro, RH e Supervisão deve ser definida no organograma e nas 
+descrições de cargo.
+<PARSED TEXT FOR PAGE: 6 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+8. Fornecedores, custos e despesas
+8.1 Despesas fixas
+A maior parte das despesas fixas já havia sido discutida/definida, mas o usuário informou que 
+ainda existiam itens a acrescentar antes do fechamento definitivo da matriz.
+8.2 Despesas variáveis
+O custo variável expressamente recuperado como já discutido é o vistoriador.
+ Vistoriador — custo variável relacionado às vistorias.
+Outras despesas variáveis precisam ser recuperadas/confirmadas antes de serem consideradas 
+fechadas.
+8.3 Fornecedores
+ Criar cadastro/matriz de fornecedores.
+ Classificar fornecedor por serviço.
+ Controlar custo, frequência, prazo e qualidade.
+ Definir responsável pela contratação/aprovação.
+ Criar critérios para avaliação de fornecedores.
+ Relacionar fornecedores às despesas fixas ou variáveis.
+9. Projeto de crescimento — parceiros autônomos
+Foi discutida uma campanha para 2027 voltada à geração de contratos de locação por meio de 
+parceiros autônomos do mercado imobiliário.
+ Parceiros indicam/entregam contratos de locação.
+ Remuneração recorrente vinculada ao valor da taxa de administração mensal.
+ Percentuais em estudo: 2%, 3% ou 4%.
+ Ticket médio mencionado: aproximadamente R$ 1.700 a R$ 2.000.
+ Participação de mercado mencionada: aproximadamente 25%.
+ Objetivo discutido: chegar a 40% mantendo o mesmo ticket médio.
+ Necessidade de pesquisar modelos de mercado, inclusive referências de YouTube, Instagram 
+e outros canais.
+Os percentuais, regras, duração do pagamento e critérios de elegibilidade ainda precisam ser 
+formalizados.
+10. Garantidoras e Seguro-Fiança
+ Garantias utilizadas/mencionadas: CredPago, CredAluga, seguro-fiança e fiadores.
+<PARSED TEXT FOR PAGE: 7 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+ A análise de garantia deverá migrar, na proposta Comercial, para uma função mais 
+técnica/supervisora.
+ Objetivo: reduzir o risco de conflito entre o interesse de fechar o contrato e a análise de 
+segurança.
+ Será criada uma Matriz de Garantidoras e Seguro-Fiança.
+Pendente: receber as orientações gerais de cada garantidora e seguradora para comparar regras, 
+coberturas, critérios, custos, limitações e procedimentos.
+11. Jurídico e gestão de risco
+ Existe setor jurídico na estrutura atual.
+ Foi mencionada parceria com escritório Correa & Pitrez para questões de despejo/evicção.
+ O projeto deve estabelecer fluxo claro entre Locação, Cobrança, Financeiro e Jurídico.
+ Documentar prazos, gatilhos de encaminhamento e responsabilidades.
+Casos jurídicos anteriores discutidos no histórico incluem questões de inadimplência, danos, 
+infiltrações, rescisões e responsabilidades entre locador e locatário; esses casos servem como 
+referência para criação de procedimentos, sem substituir análise jurídica específica.
+12. Indicadores e gestão por dados
+ KPIs por cargo e setor.
+ Checklists operacionais.
+ Scripts de atendimento.
+ Metas individuais e globais.
+ Indicadores de leads.
+ Leads convertidos.
+ Leads esperados.
+ Remarketing.
+ Contratos efetivados.
+ Captações.
+ Tempo de atendimento.
+ Tempo de resolução de manutenção.
+ Satisfação pós-serviço.
+ Controle de rescisões e tempo de entrega.
+ Controle financeiro e fornecedores.
+A lista definitiva de KPIs deverá ser construída por setor, com fórmula, fonte de dados, 
+periodicidade, responsável e meta.
+<PARSED TEXT FOR PAGE: 8 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+13. Pessoas, cargos e plano de carreira
+ Criar descrição de cada cargo.
+ Separar atribuições de tarefas.
+ Definir níveis de senioridade.
+ Criar critérios objetivos para evolução.
+ Definir indicadores associados a cada função.
+ Criar perfis de candidatos para futuras contratações/substituições.
+ Desenvolver trilhas de treinamento e integração.
+ Definir responsabilidades de supervisores e líderes.
+O plano de carreira ainda precisa ser detalhado cargo a cargo.
+14. Processos, checklists e scripts
+ Criar procedimento padrão para captação.
+ Criar procedimento de atendimento e qualificação de leads.
+ Criar procedimento de análise de crédito.
+ Criar procedimento de escolha/análise de garantia.
+ Criar procedimento de elaboração e conferência de contrato.
+ Criar procedimento de manutenção.
+ Criar procedimento de rescisão e entrega.
+ Criar procedimento de cobrança.
+ Criar procedimento de contas a pagar.
+ Criar procedimento de fornecedores.
+ Criar scripts de comunicação com locatários, proprietários, fornecedores e parceiros.
+15. Equipamentos e tecnologia
+ CRM: Loft.
+ Bitrix para canal/dashboard de manutenção.
+ Excel utilizado em conciliações e controles.
+ Equipamentos eletrônicos de medição disponíveis.
+ Necessidade de melhoria de filmagem para tráfego pago.
+ Estudar ferramentas/canais digitais para atendimento e captação.
+16. Missão, visão e valores
+A definição de missão, visão e valores foi identificada como etapa necessária do Projeto 2027.
+ Ainda não há, neste documento, uma versão final aprovada.
+ O usuário solicitou que esse tema seja retomado e cobrado na continuidade do projeto.
+<PARSED TEXT FOR PAGE: 9 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+ Os valores deverão refletir atendimento, patrimônio humano, rapidez, agilidade, eficácia e 
+posicionamento da empresa, conforme conceitos já utilizados em materiais anteriores, sem 
+considerar essa formulação como versão final.
+17. Base de cultura e comunicação interna
+ Valorizar o patrimônio humano.
+ Buscar atendimento rápido, ágil e eficaz.
+ Definir claramente missão, visão e valores.
+ Fortalecer comunicação entre Comercial, Locação, Financeiro, RH e Jurídico.
+ Criar reuniões periódicas com pauta e indicadores.
+Foi mencionado anteriormente o uso de reuniões do Comercial às quintas-feiras; a frequência e 
+estrutura das demais reuniões precisam ser formalizadas.
+18. Pendências prioritárias
+1. Enviar as atas/tabela com os vencimentos dos condomínios.
+2. Enviar as orientações gerais de cada garantidora e seguradora.
+3. Fechar a matriz de garantidoras e seguro-fiança.
+4. Retomar e completar a lista de despesas fixas.
+5. Completar a lista de despesas variáveis, além do vistoriador.
+6. Consolidar fornecedores e respectivos custos.
+7. Definir missão, visão e valores.
+8. Fechar organograma 2027.
+9. Fechar atribuições de cada cargo.
+10. Definir KPIs por setor.
+11. Definir checklists e scripts.
+12. Detalhar plano de carreira.
+13. Validar modelo de comissão do Comercial.
+14. Validar desenho da supervisão Comercial.
+15. Estudar e formalizar campanha de parceiros autônomos.
+16. Pesquisar benchmarks de mercado para os modelos de crescimento e remuneração.
+17. Criar matriz final de responsabilidades entre Financeiro, RH e Supervisão.
+18. Criar fluxo formal entre Locação, Cobrança, Financeiro e Jurídico.
+19. Status consolidado
+DEFINIDO / REGISTRADO: existência do Projeto 2027 como reorganização ampla; necessidade de 
+organograma; revisão do Comercial; existência de aproximadamente 700 imóveis na carteira; 
+uso de Loft e Bitrix; modelo atual de comissão de 22,5% da taxa de contrato, dividido em 12,5% 
+captação e 10% contrato efetivado; proposta de supervisão Comercial; integração Financeiro/RH; 
+<PARSED TEXT FOR PAGE: 10 / 10>
+Projeto 2027 – Marcos Otero Imóveis | Chat Mestre
+necessidade de Supervisão de Locação e Pessoas; manutenção, rescisões, contas a pagar e 
+fornecedores como processos prioritários.
+EM DESENVOLVIMENTO: estrutura definitiva de setores; responsabilidades; KPIs; plano de 
+carreira; processos; fornecedores; custos; modelo de parceiros; matriz de garantidoras; 
+supervisão Comercial.
+PENDENTE: materiais externos que o usuário ainda irá fornecer, especialmente vencimentos de 
+condomínios, regras das garantidoras/seguradoras e missão/visão/valores.
+20. Regra de continuidade do Chat Mestre
+Este documento deve ser tratado como uma base de trabalho do Projeto 2027. Novas decisões 
+devem ser incorporadas de maneira organizada, preservando o histórico e distinguindo 
+claramente o que foi aprovado, o que é proposta e o que ainda depende de informação.
+Sempre que houver atualização, recomenda-se registrar: data, assunto, decisão tomada, impacto 
+na estrutura, responsável, próximo passo e pendências.

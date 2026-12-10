@@ -1,0 +1,11 @@
+PROJETO 2027 — COMPLEMENTO DE RECUPERAÇÃO — 08/12/2026
+
+Este pacote é COMPLEMENTAR e PARCIAL. Não substitui os arquivos originais que não puderam ser exportados em bytes pela Biblioteca/Projeto do ChatGPT.
+
+Inclui:
+- Projeto_2027_Base_Mestra.docx: arquivo original recuperado em bytes (39.995 bytes).
+- Cinco arquivos .txt: extrações textuais disponibilizadas pelo sistema para os documentos DOCX/XLSX/PPTX correspondentes. São conteúdo textual de recuperação, NÃO são os arquivos originais e não preservam formatação, fórmulas, planilhas, slides ou objetos incorporados.
+
+Nove arquivos binários permaneceram inacessíveis para exportação em bytes nesta tentativa: três DOCX, um XLSX, um PPTX, duas imagens PNG e dois ZIPs. Seus nomes e tamanhos registrados constam em PENDENCIAS_ORIGINAIS.json. Nenhum arquivo do repositório GitHub foi alterado.
+
+O ZIP anterior PROJETO_2027_MARCOS_OTERO_PACOTE_RECUPERADO_PARCIAL.zip continua sendo outro pacote separado; não o confundir com este complemento.

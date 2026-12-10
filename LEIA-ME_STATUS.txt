@@ -1,0 +1,11 @@
+PACOTE RECUPERADO — PROJETO 2027 / MARCOS OTERO IMÓVEIS
+
+STATUS: PARCIAL. NÃO É A MIGRAÇÃO COMPLETA.
+
+Este pacote reúne os três ZIPs originais que puderam ser recuperados nesta sessão, seus conteúdos extraídos e os arquivos avulsos recuperados. Os originais-fonte foram preservados dentro de 01_PACOTES_ORIGINAIS.
+
+A Biblioteca não autorizou a extração dos bytes de alguns arquivos. Eles estão listados em 04_CONTROLE/PENDENCIAS_NAO_RECUPERADAS.csv. Não foram recriados, convertidos ou substituídos por versões de texto, pois isso não preservaria os originais.
+
+Os tamanhos e hashes SHA-256 dos arquivos incluídos constam em 04_CONTROLE/INVENTARIO_SHA256.csv.
+
+Não exclua nem substitua os arquivos já existentes no GitHub. Este pacote pode ser enviado como arquivo adicional, mas não comprova que a migração esteja completa.

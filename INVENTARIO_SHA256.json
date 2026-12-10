@@ -1,0 +1,38 @@
+[
+  {
+    "arquivo": "Projeto_2027_Base_Mestra.docx",
+    "bytes": 39995,
+    "sha256": "5cc45d38449c1e5ba60c0a26ae238333fa9e6af4c34825acb5b464ae17331234",
+    "tipo": "original recuperado"
+  },
+  {
+    "arquivo": "POP_01_RECEPCAO_PROJETO_2027.txt",
+    "bytes": 13473,
+    "sha256": "d5792194fc1bb4803197f66af444ccdc134c778f9fe5d28268b78ca0d5e2233d",
+    "tipo": "extração textual; não é o original"
+  },
+  {
+    "arquivo": "Projeto_2027_APRESENTACAO_CEO_ISO_9001_2026.txt",
+    "bytes": 2268,
+    "sha256": "948b48a7e340926aae3b1ac5cdc32c5d6dcfbaace40785d798ef52134d4b2b26",
+    "tipo": "extração textual; não é o original"
+  },
+  {
+    "arquivo": "Projeto_2027_Compilado_Mestre_2026-10-08.txt",
+    "bytes": 9529,
+    "sha256": "c21835a923ffbf98a46df6501f4f070424ac60db8c1f9c0c128ed21d1dc3316a",
+    "tipo": "extração textual; não é o original"
+  },
+  {
+    "arquivo": "Projeto_2027_MATRIZ_EXECUTIVA_ISO_9001_2026.txt",
+    "bytes": 5743,
+    "sha256": "a2005ae878bdf19832618bb6fc278098fd7a8e1b4d35c4ef3636290451971ea7",
+    "tipo": "extração textual; não é o original"
+  },
+  {
+    "arquivo": "Projeto_2027_Marcos_Otero_Imoveis_Base_Mestra_Chat_Mestre.txt",
+    "bytes": 16270,
+    "sha256": "ecd4ecfac5f6df4c39128337cf58cf2199c45f55db336a82e1ad8da77830a034",
+    "tipo": "extração textual; não é o original"
+  }
+]
