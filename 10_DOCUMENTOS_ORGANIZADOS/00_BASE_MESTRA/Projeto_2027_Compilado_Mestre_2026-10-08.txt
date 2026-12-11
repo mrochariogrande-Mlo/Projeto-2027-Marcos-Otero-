@@ -1,0 +1,236 @@
+<PARSED TEXT FOR PAGE: 1 / 5>
+PROJETO 2027 — MARCOS OTERO
+IMÓVEIS
+PACOTE CONSOLIDADO DE CONTINUIDADE — 08/10/2026
+
+Base recuperada das conversas, documentos e materiais disponíveis no Projeto/Biblioteca. Este
+documento não substitui os arquivos originais; funciona como índice e base-mestra de
+continuidade.
+
+
+
+1. OBJETIVO DO PROJETO
+Reorganizar a empresa de forma estratégica, organizacional, operacional e financeira,
+transformando decisões dispersas em um sistema de gestão por processos, com
+responsabilidades claras, fluxos, POPs, indicadores, evidências, controles e melhoria contínua,
+tendo como resultado final um Plano Diretor / Manual de Gestão 2027.
+
+
+
+2. DIRECIONADORES OFICIAIS
+Missão: Disponibilizar imóveis e serviços de excelência, buscando sempre maximizar a
+satisfação dos nossos clientes.
+
+Visão: Ser reconhecida pelo mercado como a melhor empresa de negócios imobiliários da região
+sul.
+
+Valores:
+• Satisfação dos clientes.
+• Respeito às pessoas e ao meio ambiente.
+• Confiança e credibilidade nas operações.
+• Investimento em capital humano.
+• Foco em resultados.
+
+
+
+3. ESTRUTURA ORGANIZACIONAL OFICIAL
+CEO
+├── Gerente Administrativo e Financeiro
+│ └── Supervisor RH/Financeiro
+│   └── Supervisor de Locação e Pessoas
+│     ├── Cobrança
+│     ├── Contas
+│     ├── Encerramento
+│     ├── Manutenção
+│     ├── Contratos
+│     └── Recepção
+│
+├── Supervisor de SDR
+<PARSED TEXT FOR PAGE: 2 / 5>
+│ └── Estagiário
+│
+├── Supervisor de Comercial de Locação — VAGA
+│ └── Comercial Locação 1–4
+│
+└── Gerente de Vendas
+  └── Supervisores de Vendas 1–5
+
+Correção oficial preservada: o Supervisor de Locação e Pessoas lidera exatamente
+COBRANÇA, CONTAS, ENCERRAMENTO, MANUTENÇÃO, CONTRATOS e RECEPÇÃO.
+
+
+
+4. PRINCIPAIS DIRETRIZES DE GESTÃO
+• Clareza de responsabilidades e redução de sobreposição.
+• Separação entre execução, conferência, aprovação e acompanhamento.
+• Processos e fluxos definidos antes da cobrança de resultados.
+• KPIs por área/função.
+• Valorização do patrimônio humano.
+• Operação ágil sem perda de controle, qualidade e segurança.
+• Gestão baseada em evidências e registros.
+• Melhoria contínua.
+• Nenhuma responsabilidade individual deve ser registrada nos POPs do projeto; quando
+aplicável, utilizar o nome do setor.
+
+
+
+5. JORNADA PONTA A PONTA DA LOCAÇÃO
+Captação → Lead → Qualificação → Visita → Proposta → Crédito → Garantia → Contrato →
+Vistoria → Entrega → Cobrança → Manutenção → Reajuste → Renovação → Rescisão →
+Vistoria final → Encerramento.
+
+
+
+6. COMERCIAL / LOCAÇÃO
+Diretriz central: retirar dos corretores a análise de crédito e a escolha da garantia, centralizando
+critérios e acompanhamento no Supervisor Comercial de Locação. Garantias citadas: CredPago,
+CredAluga, seguro-fiança e fiadores. Sistemas citados: Bitrix e Loft CRM.
+
+Indicadores e objetivos discutidos: leads, conversão, captação, visitas, propostas, contratos,
+tempo para locar, produtividade, remarketing e participação de mercado. Foi mencionado
+objetivo de crescimento de participação de mercado de aproximadamente 25% para 40%,
+mantendo o ticket médio.
+
+
+
+7. RECEPÇÃO / TRIAGEM — POP 01
+O POP de Recepção já foi estruturado. A Recepção atua como central de acolhimento e triagem,
+classificando demandas em Comercial, Atendimento Administrativo e Cliente Interno.
+<PARSED TEXT FOR PAGE: 3 / 5>
+Canais: presencial, telefone, indicação, WhatsApp, e-mail, site e Instagram. Bitrix é utilizado
+quando houver acompanhamento. A regra de encerramento exige providência realizada e,
+quando aplicável, confirmação/evidência registrada.
+
+O POP também contempla abertura e fechamento, chaves, placas, documentos, autoridades,
+visitantes, correspondências, achados e perdidos, materiais, motoboy, aniversários, digitalização,
+falhas de equipamentos, plantão de corretores e indicadores.
+
+
+
+8. SUPERVISOR DE LOCAÇÃO E PESSOAS
+É o núcleo operacional da carteira e lidera Cobrança, Contas, Encerramento, Manutenção,
+Contratos e Recepção. O projeto prevê dashboard, SLAs, registros no Bitrix, checklists e
+indicadores por processo.
+
+
+
+9. SETOR DE CONTAS
+Responsabilidades consolidadas: condomínios, água/consumos, rateios, conferência e
+lançamentos da locação.
+
+Condomínios: fontes incluem portais de administradoras, WhatsApp, e-mail e informações
+fornecidas pelo proprietário em casos de pequenos condomínios. Demonstrativos devem
+distinguir despesas do locatário e do proprietário; despesas extraordinárias ficam no lado do
+proprietário. Lançamentos são feitos no Vista Locação.
+
+Consumos de água/energia são obtidos nos portais das concessionárias e lançados diretamente
+ao locatário, sem rateio quando o consumo é individualizado.
+
+No início de contrato no meio do mês, foi definido uso da média dos três últimos meses para o
+primeiro rateio, com ajuste no segundo mês pelo valor real e diferença.
+
+O controle mensal utiliza Excel com 12 abas para rateio/total, conciliado com o Vista.
+Encerramentos devem identificar débitos pendentes junto à administradora; quando necessário,
+o proprietário deve ser acionado para obter informações dentro do prazo definido.
+
+
+
+10. MANUTENÇÃO
+Fluxo-base: chamado → triagem → comunicação ao proprietário → orçamento/fornecedor →
+autorização → acompanhamento → execução → conferência → satisfação/encerramento.
+Carteira mencionada: aproximadamente 700 imóveis alugados. Bitrix e dashboard são
+referências de controle.
+
+
+
+11. ENCERRAMENTO
+Fluxo-base: aviso → vistoria final → pendências/reparos → chaves/termo → apuração de água,
+energia, condomínio e demais valores → acerto → encerramento. Foi estabelecida referência de
+vistoria final em 48–72 horas quando operacionalmente possível. O processo deve possuir
+checklist e rastreabilidade.
+<PARSED TEXT FOR PAGE: 4 / 5>
+12. FINANCEIRO / RH
+A estrutura foi tratada como função integrada em razão do porte da empresa. Atividades
+identificadas incluem lançamentos de vendas, rateio de vendas, contratos de venda, emissão de
+notas fiscais, despesas fixas, fornecedores e contas a pagar. A distribuição definitiva e as
+alçadas ainda precisam ser formalizadas.
+
+
+
+13. ISO / SISTEMA DE GESTÃO
+O projeto adota lógica de gestão por processos: entrada → execução controlada → saída →
+evidência → indicador → melhoria.
+
+A estrutura executiva já criada organiza setores, processos, KPIs e riscos. A referência
+normativa foi apresentada no documento executivo de 01/10/2026 como ISO 9001:2026; a
+utilização do modelo não equivale a certificação.
+
+
+
+14. KPIs PRIORITÁRIOS
+• Taxa de ocupação.
+• Inadimplência.
+• SLA de primeiro contato SDR.
+• Conversão em contrato.
+• Tempo para locar.
+• Tempo de manutenção.
+• Satisfação do cliente.
+• Tempo de encerramento.
+• Retrabalho contratual.
+• Turnover.
+
+As metas numéricas definitivas devem ser estabelecidas após linha de base.
+
+
+
+15. RISCOS PRIORITÁRIOS
+• Conflito entre fechamento comercial e decisão de crédito/garantia → critérios e alçadas.
+• Atraso em manutenção → SLA, fornecedores e satisfação.
+• Disputas/atrasos no encerramento → checklist, vistoria e rastreabilidade.
+• Erros de contas/rateios → conferência e conciliação.
+• Leads sem contato → SLA e dashboard CRM.
+• Erros financeiros → checklist e dupla conferência.
+
+
+
+16. PENDÊNCIAS PRINCIPAIS
+1. Consolidar tabela/atas de vencimentos dos condomínios.
+2. Consolidar regras de garantidoras e seguradoras.
+3. Validar definitivamente o organograma e alçadas.
+4. Concluir POP de Cobrança.
+5. Replicar ficha-padrão e POPs para os demais setores.
+6. Fechar custos fixos e variáveis.
+<PARSED TEXT FOR PAGE: 5 / 5>
+7. Levantar/classificar fornecedores.
+8. Fechar fronteiras Contas × Financeiro.
+9. Definir KPIs e metas após linha de base.
+10. Desenhar fluxos de interação entre setores.
+11. Consolidar políticas, procedimentos, checklists e evidências.
+12. Transformar a base em Plano Diretor / Manual de Gestão 2027.
+
+
+
+17. ARQUIVOS-BASE LOCALIZADOS
+Os arquivos abaixo foram localizados na pasta do Projeto 2027 na Biblioteca. Os binários
+originais permanecem como arquivos da Biblioteca; nesta sessão, o sistema permitiu leitura, mas
+bloqueou a cópia dos bytes para um novo ZIP.
+
+   POP_01_RECEPCAO_PROJETO_2027.docx
+   Projeto_2027_Transcricao_Reconstruida_2026-10-01.txt
+   Projeto_2027_Base_Mestra_Recuperada_2026-10-01.zip
+   Projeto_2027_APRESENTACAO_CEO_ISO_9001_2026.pptx
+   Projeto_2027_MATRIZ_EXECUTIVA_ISO_9001_2026.xlsx
+   Projeto_2027_DOCUMENTO_EXECUTIVO_ISO_9001_2026.docx
+   Infográfico Corporativo de Processos Imobiliários.png
+   Estrutura Organizacional Marcos Otero Imóveis.png
+   Projeto_2027_Marcos_Otero_Imoveis_Base_Mestra_Chat_Mestre.docx
+   Projeto_2027_Relatorio_Completo_Consolidado.docx
+   Projeto_2027_Base_Mestra.docx
+
+
+
+18. NOTA SOBRE INTEGRIDADE DO PACOTE
+O pacote consolidado foi produzido sem inventar conteúdo ausente. Quando uma decisão já
+estava registrada no material recuperado, ela foi preservada; quando permanecia pendente, foi
+mantida como pendência. O arquivo não deve ser interpretado como exportação literal de todos
+os chats históricos.

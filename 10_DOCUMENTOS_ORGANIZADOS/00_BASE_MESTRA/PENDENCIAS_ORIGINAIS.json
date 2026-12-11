@@ -1,0 +1,15 @@
+{
+  "status": "pendente",
+  "observacao": "Tamanho conforme metadados da Biblioteca. A tentativa de exportação raw_file e também text falhou para imagens e ZIPs; raw_file falhou para os cinco documentos listados, embora cinco deles tenham permitido extração textual.",
+  "arquivos": {
+    "Projeto_2027_Compilado_Mestre_2026-10-08.docx": 40921,
+    "POP_01_RECEPCAO_PROJETO_2027.docx": 42947,
+    "Projeto_2027_Marcos_Otero_Imoveis_Base_Mestra_Chat_Mestre.docx": 43354,
+    "Projeto_2027_MATRIZ_EXECUTIVA_ISO_9001_2026.xlsx": 10078,
+    "Projeto_2027_APRESENTACAO_CEO_ISO_9001_2026.pptx": 73331,
+    "Estrutura Organizacional Marcos Otero Imóveis.png": 1905863,
+    "Infográfico Corporativo de Processos Imobiliários.png": 2009353,
+    "Projeto_2027_Base_Mestra_Recuperada_2026-10-01.zip": 44331,
+    "Projeto_2027_Pacote_Consolidado_2026-10-08.zip": 39906
+  }
+}

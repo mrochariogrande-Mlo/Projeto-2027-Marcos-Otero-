@@ -1,0 +1,19 @@
+PROJETO 2027 — PACOTE DE RECUPERAÇÃO E EXPORTAÇÃO PARA CLAUDE
+Data: 24/11/2026
+
+CONTEÚDO
+1. Projeto_2027_Base_Mestra_Recuperada_Claude_2026-11-24.json
+   Base JSON ampliada com decisões, contexto, exportações anteriores, conteúdo extraído dos documentos, fornecedores, pendências e manifesto.
+2. Arquivos originais recuperados
+   Documentos Word, PDFs, JSON, CSV, SVG e TXT preservados sem sobrescrever os arquivos anteriores.
+
+CRITÉRIO DE INTEGRIDADE
+- As fontes originais foram copiadas para este pacote.
+- Cada fonte consta do manifesto com tamanho e SHA-256.
+- Conteúdo extraído de DOCX e PDF foi incluído no JSON quando tecnicamente possível.
+- Versões antigas foram preservadas.
+- Propostas e itens pendentes não foram promovidos a decisões aprovadas.
+- A exportação não garante recuperação de conversas que não estejam mais acessíveis na Biblioteca/histórico.
+
+COMO USAR NO CLAUDE
+Envie primeiro o JSON principal e, em seguida, o ZIP completo. Instrua o Claude a ler o JSON e conferir os anexos originais antes de propor alterações.
