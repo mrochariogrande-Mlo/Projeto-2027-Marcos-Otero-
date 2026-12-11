@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto 2027 | Estrutura Organizacional</title>
+<style>
+:root{--navy:#153b5c;--blue:#27658a;--teal:#147d70;--bg:#f3f6f9;--ink:#203040;--muted:#617284;--line:#d7e0e8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:28px max(20px,calc((100% - 1180px)/2))}
+header h1{margin:0 0 5px;font-size:25px}header p{margin:0;color:#d9e7f2}
+main{max-width:1180px;margin:24px auto;padding:0 18px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+button{border:0;border-radius:8px;padding:10px 14px;background:var(--blue);color:#fff;font-weight:600;cursor:pointer}
+button.secondary{background:#e4edf4;color:var(--navy)}button:hover{filter:brightness(.96)}
+.notice{background:#fff8e8;border:1px solid #e9d59e;padding:12px 15px;border-radius:10px;margin:0 0 20px}
+.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);gap:18px}
+.panel{background:white;border:1px solid var(--line);border-radius:13px;padding:18px;box-shadow:0 2px 8px #18334b0b}
+h2{font-size:18px;margin:0 0 14px;color:var(--navy)}.org{display:flex;flex-direction:column;align-items:center;gap:12px}
+.node{width:min(100%,330px);border:1px solid #b9cedd;border-radius:10px;background:#f8fbfd;padding:12px;text-align:center;cursor:pointer;color:var(--navy)}
+.node strong{display:block;font-size:15px}.node small{color:var(--muted)}.node.top{background:#e7f0f8;border-color:var(--blue);font-weight:bold}
+.connector{height:14px;border-left:2px solid #9bb4c7}
+.branch{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative}
+.branch .node{width:100%}.subbranch{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.subbranch .node{width:100%;font-size:13px;padding:10px 5px}
+.node.selected{outline:3px solid #f2c66d;background:#fff8e8}
+.detail h3{margin:0 0 4px;color:var(--navy);font-size:20px}.detail .meta{color:var(--muted);margin-bottom:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.tabs button{font-size:12px;padding:8px 10px}.tabs button.active{background:var(--teal)}
+.detailBody{white-space:pre-wrap;min-height:130px;border:1px solid var(--line);border-radius:8px;padding:12px;background:#fbfcfd}
+.detailBody[contenteditable=true]{outline:2px solid #7aa9c5;background:#fff}
+.editing{color:#8a5b00;font-size:12px;margin:8px 0}
+.footer{color:var(--muted);font-size:12px;margin:18px 0}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.subbranch{grid-template-columns:1fr}.branch{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><h1>Projeto 2027 — Marcos Otero Imóveis</h1><p>Portal interativo da estrutura organizacional</p></header>
+<main>
+<div class="toolbar"><button id="editBtn">Ativar edição</button><button class="secondary" id="exportBtn">Exportar alterações (JSON)</button><button class="secondary" id="resetBtn">Restaurar conteúdo inicial</button></div>
+<div class="notice"><strong>Versão inicial para validação.</strong> A hierarquia abaixo segue as decisões já registradas. Campos ainda não definidos estão identificados como “A validar”. As alterações feitas nesta página podem ser exportadas em JSON; ainda não são gravadas automaticamente no GitHub.</div>
+<div class="layout">
+<section class="panel"><h2>Organograma — clique em um cargo</h2>
+<div class="org" id="org">
+<button class="node top" data-role="direcao"><strong>Direção</strong><small>Direção estratégica e decisões</small></button>
+<div class="connector"></div>
+<div class="branch">
+<button class="node" data-role="gaf"><strong>Gerência Administrativo-Financeira</strong><small>Gestão administrativa, financeira e qualidade</small></button>
+<button class="node" data-role="gc"><strong>Gerência Comercial</strong><small>Vendas de imóveis</small></button>
+</div>
+<div class="connector"></div>
+<div class="subbranch">
+<button class="node" data-role="sl"><strong>Supervisão de Locação</strong><small>Operação de locação</small></button>
+<button class="node" data-role="sfrh"><strong>Supervisão Financeiro e RH</strong><small>Financeiro e pessoas</small></button>
+<button class="node" data-role="scl"><strong>Supervisão Comercial de Locação</strong><small>Vaga prevista / contratação pendente</small></button>
+</div>
+<div class="connector"></div>
+<button class="node" data-role="contas"><strong>Setor de Contas</strong><small>Subordinado à Supervisão de Locação</small></button>
+</div>
+<p class="footer">Observação: as três supervisões estão subordinadas à Gerência Administrativo-Financeira. A Gerência Comercial e a Gerência Administrativo-Financeira são paralelas, ambas sob a Direção.</p>
+</section>
+<section class="panel detail"><h2>Ficha do cargo</h2><h3 id="roleName">Direção</h3><div class="meta" id="roleMeta">Selecione um cargo no organograma.</div>
+<div class="tabs" id="tabs"></div><div class="editing" id="editHint">Leitura. Ative a edição para alterar o conteúdo desta ficha.</div><div id="detailBody" class="detailBody"></div></section>
+</div>
+<p class="footer">Projeto 2027 · Material de trabalho. Não substitui aprovação formal da Direção nem os documentos oficiais controlados.</p>
+</main>
+<script>
+const initial={
+direcao:{name:"Direção",meta:"Nível estratégico · superior das duas gerências",sections:{
+"Atribuições":"Definir diretrizes estratégicas e tomar decisões reservadas à Direção. Detalhamento das alçadas e responsabilidades: A validar.",
+"POPs relacionados":"A validar — relacionar os procedimentos que exigem atuação ou aprovação da Direção.",
+"Requisitos de admissão":"A validar.",
+"Tarefas":"A validar — rotina estratégica, reuniões de análise e decisões.",
+"Indicadores":"A validar — indicadores estratégicos e metas corporativas."}},
+gaf:{name:"Gerência Administrativo-Financeira",meta:"Reporta-se à Direção · gerência paralela à Gerência Comercial",sections:{
+"Atribuições":"Gestão administrativa e financeira; controle do orçamento; aprovação de despesas dentro dos limites definidos pela Direção; coordenação do sistema da qualidade; interface com ações corretivas e reclamações; aprovação de documentos operacionais; centralização dos registros de avaliação de terceiros; supervisão das alterações de acesso. Também responde pela política comercial, metas, comissões e estratégia, com apoio da Gerência Comercial.",
+"POPs relacionados":"A validar — mapear POPs administrativos, financeiros, qualidade, controle documental e gestão de acessos.",
+"Requisitos de admissão":"A validar — formação, experiência, conhecimentos e competências.",
+"Tarefas":"A validar — transformar atribuições aprovadas em rotinas diárias, semanais e mensais.",
+"Indicadores":"A validar — orçamento, despesas, qualidade, prazos e desempenho dos processos."}},
+gc:{name:"Gerência Comercial",meta:"Reporta-se à Direção · gerência paralela à Gerência Administrativo-Financeira",sections:{
+"Atribuições":"Responsável pela venda de imóveis; gestão da equipe comercial de vendas, corretores, CRM, captação, propostas e fechamento. Presta orientação técnica à Supervisão Comercial de Locação, sem alterar a subordinação hierárquica desta à Gerência Administrativo-Financeira.",
+"POPs relacionados":"A validar — mapear POPs de vendas, captação, atendimento, propostas e fechamento.",
+"Requisitos de admissão":"A validar.",
+"Tarefas":"A validar — detalhar rotinas comerciais e acompanhamento da equipe.",
+"Indicadores":"A validar — vendas, captação, conversão, propostas e fechamento."}},
+sl:{name:"Supervisão de Locação",meta:"Subordinada à Gerência Administrativo-Financeira",sections:{
+"Atribuições":"Responsável pelas áreas de COBRANÇA, CONTAS, ENCERRAMENTO, MANUTENÇÃO, CONTRATOS e RECEPÇÃO. O Setor de Contas é subordinado a esta Supervisão.",
+"POPs relacionados":"POP de Recepção e POP do Setor de Contas já identificados no repositório. Demais POPs: conferir e vincular.",
+"Requisitos de admissão":"A validar.",
+"Tarefas":"A validar — organizar por frequência e por processo, sem presumir rotinas ainda não aprovadas.",
+"Indicadores":"A validar — prazos, pendências, qualidade e satisfação nos processos sob sua responsabilidade."}},
+sfrh:{name:"Supervisão Financeiro e RH",meta:"Subordinada à Gerência Administrativo-Financeira",sections:{
+"Atribuições":"Abrange os dois grupos de atividades financeiras definidos no projeto e as rotinas de RH: ponto, férias, admissões, desligamentos, treinamentos e avaliações, com apoio contábil quando necessário. A divisão detalhada de execução, conferência e aprovação deve ser validada.",
+"POPs relacionados":"A validar — mapear procedimentos financeiros e de RH.",
+"Requisitos de admissão":"A validar.",
+"Tarefas":"A validar — rotinas financeiras e de RH por frequência.",
+"Indicadores":"A validar — controles financeiros, prazos, conformidade e rotinas de pessoas."}},
+scl:{name:"Supervisão Comercial de Locação",meta:"Subordinada à Gerência Administrativo-Financeira · posição prevista, contratação pendente",sections:{
+"Atribuições":"A posição está prevista no desenho organizacional. Escopo detalhado e relação funcional com a Gerência Comercial ainda precisam de validação.",
+"POPs relacionados":"A validar.",
+"Requisitos de admissão":"A validar — definir perfil e requisitos antes do recrutamento.",
+"Tarefas":"A validar — detalhar após definição do escopo.",
+"Indicadores":"A validar — metas e indicadores de locação ainda precisam ser definidos."}},
+contas:{name:"Setor de Contas",meta:"Subordinado à Supervisão de Locação",sections:{
+"Atribuições":"Executar as rotinas do Setor de Contas conforme os procedimentos aprovados. A subordinação à Supervisão de Locação está definida.",
+"POPs relacionados":"POP_02_SETOR_DE_CONTAS_PROJETO_2027 — versão identificada como “para validação”; confirmar versão vigente antes de publicar.",
+"Requisitos de admissão":"A validar.",
+"Tarefas":"A validar — detalhar a partir do POP aprovado.",
+"Indicadores":"A validar — prazos, acurácia, pendências e cumprimento dos procedimentos."}}
+};
+let data=JSON.parse(JSON.stringify(initial)),selected="direcao",section="Atribuições",editing=false;
+const $=id=>document.getElementById(id);
+function render(){
+const r=data[selected];$("roleName").textContent=r.name;$("roleMeta").textContent=r.meta;
+$("tabs").innerHTML="";Object.keys(r.sections).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.className=k===section?"active":"";b.onclick=()=>{section=k;render()};$("tabs").appendChild(b)});
+$("detailBody").textContent=r.sections[section]||"";$("detailBody").contentEditable=editing?"true":"false";
+$("editHint").textContent=editing?"Edição ativa: clique no texto e altere. Exporte o JSON para guardar suas alterações.":"Leitura. Ative a edição para alterar o conteúdo desta ficha.";
+document.querySelectorAll(".node").forEach(n=>n.classList.toggle("selected",n.dataset.role===selected));
+}
+document.querySelectorAll(".node").forEach(n=>n.addEventListener("click",()=>{selected=n.dataset.role;section="Atribuições";render()}));
+$("editBtn").onclick=()=>{editing=!editing;$("editBtn").textContent=editing?"Concluir edição":"Ativar edição";render()};
+$("detailBody").addEventListener("input",()=>{data[selected].sections[section]=$("detailBody").textContent});
+$("exportBtn").onclick=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="projeto-2027-estrutura-cargos.json";a.click();URL.revokeObjectURL(a.href)};
+$("resetBtn").onclick=()=>{if(confirm("Restaurar o conteúdo inicial? As alterações desta sessão serão perdidas.")){data=JSON.parse(JSON.stringify(initial));editing=false;$("editBtn").textContent="Ativar edição";render()}};
+render();
+</script></body></html>
