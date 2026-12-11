@@ -25,7 +25,7 @@ h2{font-size:18px;margin:0 0 14px;color:var(--navy)}.org{display:flex;flex-direc
 .detail h3{margin:0 0 4px;color:var(--navy);font-size:20px}.detail .meta{color:var(--muted);margin-bottom:14px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.tabs button{font-size:12px;padding:8px 10px}.tabs button.active{background:var(--teal)}
 .detailBody{white-space:pre-wrap;min-height:130px;border:1px solid var(--line);border-radius:8px;padding:12px;background:#fbfcfd}
-.detailBody[contenteditable=true]{outline:2px solid #7aa9c5;background:#fff}
+.detailBody[contenteditable=true]{outline:2px solid #7aa9c5;background:#fff}.docLinks{display:flex;flex-direction:column;gap:8px;margin-top:12px}.docLinks a{display:block;padding:10px;border:1px solid var(--line);border-radius:8px;color:var(--blue);text-decoration:none;background:#f8fbfd}.docLinks a:hover{text-decoration:underline;background:#eef5fa}
 .editing{color:#8a5b00;font-size:12px;margin:8px 0}
 .footer{color:var(--muted);font-size:12px;margin:18px 0}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.subbranch{grid-template-columns:1fr}.branch{grid-template-columns:1fr}}
@@ -51,12 +51,16 @@ h2{font-size:18px;margin:0 0 14px;color:var(--navy)}.org{display:flex;flex-direc
 <button class="node" data-role="scl"><strong>Supervisão Comercial de Locação</strong><small>Vaga prevista / contratação pendente</small></button>
 </div>
 <div class="connector"></div>
-<button class="node" data-role="contas"><strong>Setor de Contas</strong><small>Subordinado à Supervisão de Locação</small></button>
+<div class="subbranch">
+<button class="node" data-role="cobranca"><strong>Setor de Cobrança</strong><small>Ficha anterior a recuperar</small></button>
+<button class="node" data-role="contas"><strong>Setor de Contas</strong><small>POP para validação</small></button>
+<button class="node" data-role="recepcao"><strong>Recepção</strong><small>POP e indicadores identificados</small></button>
+</div>
 </div>
 <p class="footer">Observação: as três supervisões estão subordinadas à Gerência Administrativo-Financeira. A Gerência Comercial e a Gerência Administrativo-Financeira são paralelas, ambas sob a Direção.</p>
 </section>
 <section class="panel detail"><h2>Ficha do cargo</h2><h3 id="roleName">Direção</h3><div class="meta" id="roleMeta">Selecione um cargo no organograma.</div>
-<div class="tabs" id="tabs"></div><div class="editing" id="editHint">Leitura. Ative a edição para alterar o conteúdo desta ficha.</div><div id="detailBody" class="detailBody"></div></section>
+<div class="tabs" id="tabs"></div><div class="editing" id="editHint">Leitura. Ative a edição para alterar o conteúdo desta ficha.</div><div id="detailBody" class="detailBody"></div><div id="docLinks" class="docLinks"></div></section>
 </div>
 <p class="footer">Projeto 2027 · Material de trabalho. Não substitui aprovação formal da Direção nem os documentos oficiais controlados.</p>
 </main>
@@ -85,7 +89,7 @@ sl:{name:"Supervisão de Locação",meta:"Subordinada à Gerência Administrativ
 "POPs relacionados":"POP de Recepção e POP do Setor de Contas já identificados no repositório. Demais POPs: conferir e vincular.",
 "Requisitos de admissão":"A validar.",
 "Tarefas":"A validar — organizar por frequência e por processo, sem presumir rotinas ainda não aprovadas.",
-"Indicadores":"A validar — prazos, pendências, qualidade e satisfação nos processos sob sua responsabilidade."}},
+"Indicadores":"A validar — prazos, pendências, qualidade e satisfação nos processos sob sua responsabilidade."},documents:[["Decisões da estrutura organizacional","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/01_ORGANOGRAMA_E_CARGOS/Decisoes_Estrutura_Organizacional_2026-10-26.txt"]]},
 sfrh:{name:"Supervisão Financeiro e RH",meta:"Subordinada à Gerência Administrativo-Financeira",sections:{
 "Atribuições":"Abrange os dois grupos de atividades financeiras definidos no projeto e as rotinas de RH: ponto, férias, admissões, desligamentos, treinamentos e avaliações, com apoio contábil quando necessário. A divisão detalhada de execução, conferência e aprovação deve ser validada.",
 "POPs relacionados":"A validar — mapear procedimentos financeiros e de RH.",
@@ -103,14 +107,26 @@ contas:{name:"Setor de Contas",meta:"Subordinado à Supervisão de Locação",se
 "POPs relacionados":"POP_02_SETOR_DE_CONTAS_PROJETO_2027 — versão identificada como “para validação”; confirmar versão vigente antes de publicar.",
 "Requisitos de admissão":"A validar.",
 "Tarefas":"A validar — detalhar a partir do POP aprovado.",
-"Indicadores":"A validar — prazos, acurácia, pendências e cumprimento dos procedimentos."}}
+"Indicadores":"Propostas no POP: lançamentos antes do vencimento; taxa de correções; tempo para obter demonstrativos; reconferência mensal; pendências documentadas no encerramento. Todas as metas estão A VALIDAR."},documents:[["POP 02 — Setor de Contas (PDF para validação)","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/10_DOCUMENTOS_ORGANIZADOS/02_POPs/POP_02_SETOR_DE_CONTAS_PROJETO_2027_PARA_VALIDACAO%20(9).pdf"],["Ficha funcional do Setor de Contas","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/portal-estrutura/cargos/setor-de-contas.md"],["Texto extraído para consulta","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/99_FONTES_ORIGINAIS/POP_02_SETOR_DE_CONTAS_EXTRAIDO.txt"]]},
+recepcao:{name:"Recepção",meta:"Função operacional · vinculada à Supervisão de Locação",sections:{
+"Atribuições":"Acolher, identificar, classificar e encaminhar demandas comerciais, administrativas e internas. Registrar no Bitrix quando aplicável; controlar chaves e placas; receber e encaminhar documentos e materiais; controlar visitantes e acesso; executar abertura/fechamento; registrar excepcionalidades. Não assume decisões técnicas de outros setores.",
+"POPs relacionados":"POP-01-REC — POP 01 – Recepção, versão 1.0. Confirmar aprovação/vigência no controle mestre antes de tratá-lo como oficial.",
+"Requisitos de admissão":"A validar. O POP localizado não define formação, experiência mínima ou requisitos formais.",
+"Tarefas":"Triagem e encaminhamento; registros no Bitrix; protocolos e planilhas de chaves/placas; checklists de abertura às 8h30 e fechamento; controle de visitantes, materiais, motoboy e excepcionalidades.",
+"Indicadores":"Telefone até 3 toques: meta 95%. Satisfação: acima de 90%. Precisão dos registros: menos de 3% de erros. SLA primeira resposta: urgente 15 min; prioridade 1 hora; rotina 4 horas úteis. Confirmar metas e método de apuração."},documents:[["POP 01 — Recepção (texto extraído)","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/99_FONTES_ORIGINAIS/POP_01_RECEPCAO_PROJETO_2027_EXTRAIDO.txt"],["Ficha funcional da Recepção","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/portal-estrutura/cargos/recepcao.md"]]},
+cobranca:{name:"Setor de Cobrança",meta:"Área operacional sob a Supervisão de Locação · ficha parcial",sections:{
+"Atribuições":"A Base Mestra registra trabalho anterior avançado: missão, atribuições operacionais e de acompanhamento, processos, pontos de controle, integração com Financeiro, Contas, Administrativo, Comercial e proprietários. O detalhamento integral precisa ser recuperado.",
+"POPs relacionados":"POP específico de Cobrança não localizado na árvore atual do repositório.",
+"Requisitos de admissão":"Perfil e competências foram trabalhados anteriormente, mas a ficha completa ainda precisa ser recuperada. Não preencher por suposição.",
+"Tarefas":"A confirmar a partir da ficha completa. Há referência à participação na reconferência mensal entre os dias 20 e 30, junto com Contas e Supervisão.",
+"Indicadores":"A Base Mestra confirma que KPIs foram trabalhados, mas os nomes, fórmulas e metas não estão no arquivo recuperado. Recuperação pendente."},documents:[["Base Mestra — resumo do trabalho de Cobrança","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/99_FONTES_ORIGINAIS/Projeto_2027_Base_Mestra_EXTRAIDO.txt"],["Ficha preliminar de Cobrança","https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/blob/organizacao/estrutura-inicial-2026-12-11/portal-estrutura/cargos/cobranca.md"]]}}
 };
 let data=JSON.parse(JSON.stringify(initial)),selected="direcao",section="Atribuições",editing=false;
 const $=id=>document.getElementById(id);
 function render(){
 const r=data[selected];$("roleName").textContent=r.name;$("roleMeta").textContent=r.meta;
 $("tabs").innerHTML="";Object.keys(r.sections).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.className=k===section?"active":"";b.onclick=()=>{section=k;render()};$("tabs").appendChild(b)});
-$("detailBody").textContent=r.sections[section]||"";$("detailBody").contentEditable=editing?"true":"false";
+$("detailBody").textContent=r.sections[section]||"";$("detailBody").contentEditable=editing?"true":"false";\n$("docLinks").innerHTML="";(r.documents||[]).forEach(([label,url])=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="↗ "+label;$("docLinks").appendChild(a)});
 $("editHint").textContent=editing?"Edição ativa: clique no texto e altere. Exporte o JSON para guardar suas alterações.":"Leitura. Ative a edição para alterar o conteúdo desta ficha.";
 document.querySelectorAll(".node").forEach(n=>n.classList.toggle("selected",n.dataset.role===selected));
 }
