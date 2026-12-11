@@ -29,12 +29,36 @@ h2{font-size:18px;margin:0 0 14px;color:var(--navy)}.org{display:flex;flex-direc
 .editing{color:#8a5b00;font-size:12px;margin:8px 0}
 .footer{color:var(--muted);font-size:12px;margin:18px 0}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.subbranch{grid-template-columns:1fr}.branch{grid-template-columns:1fr}}
+
+.dashboard{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px;margin:0 0 18px;box-shadow:0 2px 8px #18334b0b}
+.dashhead{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.dashstats{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.stat{background:#eef3f7;border-radius:8px;padding:8px 12px;font-size:13px}
+.stat strong{font-size:18px;display:block;color:var(--navy)}
+.taskgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.task{border:1px solid var(--line);border-radius:9px;padding:11px;background:#fbfcfd;cursor:pointer;text-align:left;color:var(--ink);width:100%}
+.task:hover{border-color:var(--blue);background:#f2f7fb}
+.task strong{display:block;color:var(--navy);margin-bottom:4px}
+.status{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.3px;border-radius:20px;padding:3px 8px;background:#fff0d5;color:#805500}
+.task.done .status{background:#e2f3e9;color:#17633b}
+.task small{display:block;color:var(--muted);margin-top:5px}
+@media(max-width:850px){.taskgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.taskgrid{grid-template-columns:1fr}}
+
 </style></head>
 <body>
 <header><h1>Projeto 2027 — Marcos Otero Imóveis</h1><p>Portal interativo da estrutura organizacional</p></header>
 <main>
 <div class="toolbar"><button id="editBtn">Ativar edição</button><button class="secondary" id="exportBtn">Exportar alterações (JSON)</button><button class="secondary" id="resetBtn">Restaurar conteúdo inicial</button></div>
 <div class="notice"><strong>Versão inicial para validação.</strong> A hierarquia abaixo segue as decisões já registradas. Campos ainda não definidos estão identificados como “A validar”. As alterações feitas nesta página podem ser exportadas em JSON; ainda não são gravadas automaticamente no GitHub.</div>
+
+<section class="dashboard">
+ <div class="dashhead"><h2 style="margin:0">Painel de conclusão — Projeto 2027</h2><span class="status">ACOMPANHAMENTO</span></div>
+ <p style="margin:7px 0;color:var(--muted)">Clique em uma frente para abrir sua pasta de trabalho e consultar o que precisa ser concluído. “A CONCLUIR” significa que o conteúdo ainda precisa ser criado, recuperado, validado ou aprovado — não significa que esteja esquecido.</p>
+ <div class="dashstats"><div class="stat"><strong id="todoCount">0</strong>frentes a concluir</div><div class="stat"><strong id="doneCount">0</strong>frentes com material localizado</div><div class="stat"><strong>1</strong>branch de revisão</div></div>
+ <div class="taskgrid" id="taskGrid"></div>
+</section>
+
 <div class="layout">
 <section class="panel"><h2>Organograma — clique em um cargo</h2>
 <div class="org" id="org">
@@ -137,4 +161,33 @@ $("detailBody").addEventListener("input",()=>{data[selected].sections[section]=$
 $("exportBtn").onclick=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="projeto-2027-estrutura-cargos.json";a.click();URL.revokeObjectURL(a.href)};
 $("resetBtn").onclick=()=>{if(confirm("Restaurar o conteúdo inicial? As alterações desta sessão serão perdidas.")){data=JSON.parse(JSON.stringify(initial));editing=false;$("editBtn").textContent="Ativar edição";render()}};
 render();
+
+const dashboardItems=[
+ {title:"Organograma e fichas de cargos",status:"EM ORGANIZAÇÃO",desc:"Estrutura-base e três fichas táticas iniciadas; demais cargos e validações pendentes.",path:"01_ORGANOGRAMA_E_CARGOS",done:true},
+ {title:"POPs — Recepção",status:"A CONCLUIR",desc:"POP localizado; confirmar aprovação, vigência, versão e ficha completa.",path:"02_POPs/01_RECEPCAO"},
+ {title:"POPs — Setor de Contas",status:"A CONCLUIR",desc:"POP em versão para validação; concluir revisão, aprovação e publicação.",path:"02_POPs/02_SETOR_DE_CONTAS"},
+ {title:"POPs — Cobrança",status:"A CONCLUIR",desc:"Recuperar ficha completa, KPIs, fórmulas, metas e elaborar/confirmar POP.",path:"02_POPs/03_COBRANCA"},
+ {title:"POPs — Encerramento",status:"A CONCLUIR",desc:"Criar e validar procedimento, controles, responsabilidades e indicadores.",path:"02_POPs/04_ENCERRAMENTO"},
+ {title:"POPs — Manutenção",status:"A CONCLUIR",desc:"Criar e validar procedimento, fluxos, prazos e evidências no Bitrix.",path:"02_POPs/05_MANUTENCAO"},
+ {title:"POPs — Contratos",status:"A CONCLUIR",desc:"Mapear e concluir procedimentos de elaboração, conferência, assinatura e guarda.",path:"02_POPs/06_CONTRATOS"},
+ {title:"POPs — Financeiro",status:"A CONCLUIR",desc:"Consolidar rotinas financeiras, alçadas, conferências e controles.",path:"02_POPs/07_FINANCEIRO"},
+ {title:"POPs — RH",status:"A CONCLUIR",desc:"Concluir rotinas de ponto, férias, admissão, desligamento, treinamento e avaliação.",path:"02_POPs/08_RH"},
+ {title:"POPs — Comercial de vendas",status:"A CONCLUIR",desc:"Mapear captação, atendimento, CRM, propostas, negociação e fechamento.",path:"02_POPs/09_COMERCIAL_VENDAS"},
+ {title:"POPs — Comercial de locação",status:"A CONCLUIR",desc:"Definir escopo da supervisão prevista, fluxos, interfaces e indicadores.",path:"02_POPs/10_COMERCIAL_LOCACAO"},
+ {title:"Sistema de Gestão da Qualidade / ISO 9001",status:"A CONCLUIR",desc:"Concluir manual, controle documental, registros, auditorias e ações corretivas.",path:"03_ISO_9001"},
+ {title:"Fornecedores e despesas",status:"A CONCLUIR",desc:"Concluir cadastro, avaliação, documentação, despesas e controles.",path:"04_FORNECEDORES_E_DESPESAS"},
+ {title:"Pendências e cronograma",status:"A CONCLUIR",desc:"Consolidar responsáveis, prioridades, prazos, dependências e decisões.",path:"05_PENDENCIAS_E_CRONOGRAMA"}
+];
+const grid=document.getElementById("taskGrid");
+if(grid){
+ dashboardItems.forEach(item=>{
+  const b=document.createElement("button");b.className="task"+(item.done?" done":"");
+  b.innerHTML="<strong>"+item.title+"</strong><span class='status'>"+item.status+"</span><small>"+item.desc+"</small>";
+  b.addEventListener("click",()=>{window.open("https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/tree/organizacao/estrutura-inicial-2026-12-11/"+item.path,"_blank","noopener")});
+  grid.appendChild(b);
+ });
+ document.getElementById("todoCount").textContent=dashboardItems.filter(x=>!x.done).length;
+ document.getElementById("doneCount").textContent=dashboardItems.filter(x=>x.done).length;
+}
+
 </script></body></html>
