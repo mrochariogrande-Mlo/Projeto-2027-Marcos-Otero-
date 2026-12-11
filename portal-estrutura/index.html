@@ -126,7 +126,8 @@ const $=id=>document.getElementById(id);
 function render(){
 const r=data[selected];$("roleName").textContent=r.name;$("roleMeta").textContent=r.meta;
 $("tabs").innerHTML="";Object.keys(r.sections).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.className=k===section?"active":"";b.onclick=()=>{section=k;render()};$("tabs").appendChild(b)});
-$("detailBody").textContent=r.sections[section]||"";$("detailBody").contentEditable=editing?"true":"false";\n$("docLinks").innerHTML="";(r.documents||[]).forEach(([label,url])=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="↗ "+label;$("docLinks").appendChild(a)});
+$("detailBody").textContent=r.sections[section]||"";$("detailBody").contentEditable=editing?"true":"false";
+$("docLinks").innerHTML="";(r.documents||[]).forEach(([label,url])=>{const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent="↗ "+label;$("docLinks").appendChild(a)});
 $("editHint").textContent=editing?"Edição ativa: clique no texto e altere. Exporte o JSON para guardar suas alterações.":"Leitura. Ative a edição para alterar o conteúdo desta ficha.";
 document.querySelectorAll(".node").forEach(n=>n.classList.toggle("selected",n.dataset.role===selected));
 }
