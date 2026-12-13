@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<defs><style>
+.title{font:700 30px Arial;fill:#fff}.sub{font:18px Arial;fill:#dceafa}.head{font:700 20px Arial;fill:#fff}.body{font:18px Arial;fill:#263746}.small{font:15px Arial;fill:#394b59}.box{fill:#fff;stroke:#285d7c;stroke-width:3}.blue{fill:#174a70}.teal{fill:#167b72}.gray{fill:#f1f5f8;stroke:#6c8292;stroke-width:2}.line{fill:none;stroke:#52758c;stroke-width:4}
+</style></defs>
+<rect width="1600" height="1100" fill="#f4f7fa"/>
+<rect width="1600" height="115" fill="#123b60"/>
+<text x="800" y="48" text-anchor="middle" class="title">PROJETO 2027 — MARCOS OTERO IMÓVEIS</text>
+<text x="800" y="82" text-anchor="middle" class="sub">ORGANOGRAMA HIERÁRQUICO — VERSÃO DE TRABALHO PARA VALIDAÇÃO</text>
+<rect x="570" y="150" width="460" height="85" rx="14" class="blue"/>
+<text x="800" y="185" text-anchor="middle" class="head">DIREÇÃO</text><text x="800" y="213" text-anchor="middle" class="sub">Decisões estratégicas e aprovações</text>
+<path d="M800 235 V275 H430 V320 M800 275 H1170 V320" class="line"/>
+<rect x="130" y="320" width="600" height="120" rx="14" class="box"/>
+<rect x="130" y="320" width="600" height="48" rx="12" class="blue"/>
+<text x="430" y="352" text-anchor="middle" class="head">GERÊNCIA ADMINISTRATIVO-FINANCEIRA</text>
+<text x="155" y="400" class="body">Gestão administrativa, financeira, controles e qualidade</text>
+<rect x="870" y="320" width="600" height="120" rx="14" class="box"/>
+<rect x="870" y="320" width="600" height="48" rx="12" class="blue"/>
+<text x="1170" y="352" text-anchor="middle" class="head">GERÊNCIA COMERCIAL</text>
+<text x="895" y="400" class="body">Gestão de vendas de imóveis e equipe comercial</text>
+<path d="M430 440 V500 H270 V545 M430 500 H670 V545 M430 500 H1070 V545" class="line"/>
+<rect x="70" y="545" width="400" height="150" rx="14" class="box"/>
+<rect x="70" y="545" width="400" height="50" rx="12" class="teal"/>
+<text x="270" y="578" text-anchor="middle" class="head">SUPERVISÃO DE LOCAÇÃO E PESSOAS</text>
+<text x="95" y="630" class="body">Cobrança • Contas • Encerramento</text><text x="95" y="662" class="body">Manutenção • Contratos • Recepção</text>
+<rect x="470" y="545" width="400" height="150" rx="14" class="box"/>
+<rect x="470" y="545" width="400" height="50" rx="12" class="teal"/>
+<text x="670" y="578" text-anchor="middle" class="head">SUPERVISÃO FINANCEIRO E RH</text>
+<text x="495" y="630" class="body">Financeiro da empresa e da locação</text><text x="495" y="662" class="body">Rotinas de pessoas e RH</text>
+<rect x="870" y="545" width="400" height="150" rx="14" class="box"/>
+<rect x="870" y="545" width="400" height="50" rx="12" class="teal"/>
+<text x="1070" y="578" text-anchor="middle" class="head">SUPERVISÃO COMERCIAL DE LOCAÇÃO</text>
+<text x="895" y="630" class="body">Captação • Atendimento • Conversão</text><text x="895" y="662" class="body">Vaga prevista — A CONTRATAR</text>
+<path d="M1170 440 V480 H1370 V545" class="line" stroke-dasharray="10 8"/>
+<rect x="1300" y="545" width="250" height="150" rx="14" class="gray"/>
+<text x="1425" y="580" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#354b5b">INTERFACE</text>
+<text x="1320" y="620" class="small">Orientação técnica</text><text x="1320" y="645" class="small">à Supervisão Comercial</text><text x="1320" y="670" class="small">de Locação — a definir</text>
+<path d="M270 695 V750" class="line"/>
+<rect x="70" y="750" width="400" height="100" rx="12" class="gray"/>
+<text x="270" y="790" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#354b5b">SETOR DE CONTAS</text>
+<text x="270" y="820" text-anchor="middle" class="small">Subordinado à Supervisão de Locação</text>
+<rect x="70" y="900" width="1460" height="145" rx="14" fill="#fff4dd" stroke="#d29b31" stroke-width="2"/>
+<text x="100" y="940" font-family="Arial" font-size="19" font-weight="700" fill="#73520d">OBSERVAÇÕES E PONTOS A VALIDAR</text>
+<text x="100" y="975" class="body">• Gerência Comercial e Gerência Administrativo-Financeira são paralelas e subordinadas à Direção.</text>
+<text x="100" y="1008" class="body">• Supervisão Comercial de Locação permanece hierarquicamente subordinada à Gerência Administrativo-Financeira.</text>
+<text x="100" y="1038" class="small">A relação funcional com a Gerência Comercial, sem alteração hierárquica, ainda depende de definição formal.</text>
+</svg>
