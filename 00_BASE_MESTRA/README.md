@@ -2,6 +2,13 @@
 
 Esta pasta reúne os documentos de referência e recuperação. Comece pelos documentos legíveis abaixo; os arquivos JSON são dados estruturados, não manuais diagramados.
 
+## Arquivo-base consolidado
+
+- [Base Mestra Consolidada (Markdown)](./BASE_MESTRA_CONSOLIDADA.md) — compilação de consulta com fontes textuais, caminhos de origem, hashes e duplicatas idênticas.
+- [Base Mestra Consolidada (Word)](./BASE_MESTRA_CONSOLIDADA.docx) — cópia em formato Word.
+
+Esses arquivos não substituem nem aprovam os documentos de origem. Fontes binárias e arquivos com conteúdo diferente foram mantidos separados e preservados.
+
 ## Documentos de trabalho — leitura e edição
 
 - [Projeto 2027 — Base Mestra (DOCX)](./02_DOCUMENTOS_DE_TRABALHO/Projeto_2027_Base_Mestra.docx)

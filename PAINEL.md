@@ -16,6 +16,8 @@
 | Painel de gestão | [07_PAINEL_DE_GESTAO](https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/tree/main/07_PAINEL_DE_GESTAO) | Estrutura do painel e instruções |
 | Fontes originais | [99_FONTES_ORIGINAIS](https://github.com/mrochariogrande-Mlo/Projeto-2027-Marcos-Otero-/tree/main/99_FONTES_ORIGINAIS) | Preservação das fontes |
 
+**Consulta compilada:** [Markdown](./00_BASE_MESTRA/BASE_MESTRA_CONSOLIDADA.md) | [Word](./00_BASE_MESTRA/BASE_MESTRA_CONSOLIDADA.docx). As fontes originais continuam preservadas.
+
 ## Como navegar por cargo
 
 1. Abra **Organograma e cargos**.

@@ -2,6 +2,8 @@
 
 Repositório mestre para preservar decisões, documentos, procedimentos e histórico do Projeto 2027.
 
+**Arquivo-base consolidado:** [Markdown](./00_BASE_MESTRA/BASE_MESTRA_CONSOLIDADA.md) | [Word](./00_BASE_MESTRA/BASE_MESTRA_CONSOLIDADA.docx). Reúne fontes textuais com indicação de origem e lista duplicatas exatas; os originais permanecem preservados.
+
 ## Regra de integridade
 - Não apagar versões antigas: registrar novas versões e manter o histórico.
 - Diferenciar decisão aprovada, proposta, hipótese e pendência.
